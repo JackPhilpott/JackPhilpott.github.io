@@ -1,5 +1,5 @@
 ---
-title: "A 32,000-household needs assessment under access constraints"
+title: "A 30,000-household needs assessment under access constraints"
 subtitle: "Northern Nigeria Multi-Sector Needs Assessment, 2026 · IMPACT Initiatives (REACH)"
 pagetitle: "Nigeria needs assessment"
 ---
@@ -7,22 +7,22 @@ pagetitle: "Nigeria needs assessment"
 ```{=html}
 <dl class="dataplate">
   <div><dt>My role</dt><dd>Research lead for the assessment; led and supported a team of three</dd></div>
-  <div><dt>Scale</dt><dd>32,000 households · 11 states · 176 LGAs</dd></div>
-  <div><dt>Partners</dt><dd>20+ organisations · up to 1,000 interviews a day</dd></div>
+  <div><dt>Scale</dt><dd>30,544 interviews (27,333 after cleaning) · 11 states · 170 LGAs</dd></div>
+  <div><dt>Partners</dt><dd>22 organisations · 1,000+ interviews a day at peak</dd></div>
   <div><dt>Tools</dt><dd>R · Python · KoboToolbox · R Shiny</dd></div>
 </dl>
 ```
 
 ## The challenge
 
-A Multi-Sector Needs Assessment (MSNA) is a large household survey whose findings help decide where humanitarian aid goes. In 2026 the northern Nigeria MSNA had to reach displaced people, refugees and host communities across 11 states, where insecurity put large areas out of reach, with more than 20 partners collecting up to 1,000 interviews a day.
+A Multi-Sector Needs Assessment (MSNA) is a large household survey whose findings help decide where humanitarian aid goes. In 2026 the northern Nigeria MSNA had to reach displaced people, refugees and host communities across 11 states, where insecurity put large areas out of reach, with 22 partners collecting more than 1,000 interviews a day at peak.
 
 ## What I did
 
 - **Sampling:** designed a two-stage cluster sample that kept coverage despite insecurity, and a resampling process that replaced unreachable clusters during fieldwork without breaking the design.
-- **Monitoring and cleaning:** built an automated R and Python system that checked up to 1,000 submissions a day, with cleaning logs, a follow-up list for each partner and a live progress dashboard.
-- **Coordination:** coordinated data collection with more than 20 partners and worked with Nigeria's National Bureau of Statistics.
-- **The full cycle:** took the assessment from secondary data review and methodology to analysis and reporting.
+- **Monitoring and cleaning:** built an automated R and Python system that checked every submission, with peaks of more than 1,000 a day, with cleaning logs, a follow-up list for each partner and a live progress dashboard.
+- **Partners and government:** worked with 22 data-collecting organisations on access, resampling and data quality; the assessment ran in coordination with Nigeria's National Bureau of Statistics.
+- **The full cycle:** took the assessment from secondary data review and methodology to analysis and published results.
 
 ## Outcome
 

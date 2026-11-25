@@ -1,4 +1,4 @@
-- title: A 32,000-household needs assessment under access constraints
+- title: A 30,000-household needs assessment under access constraints
   subtitle: IMPACT Initiatives (REACH) · Nigeria · 2026
   description: Sampling, daily monitoring and automated cleaning for the 2026 northern Nigeria MSNA, with 20+ partners.
   categories:
@@ -183,8 +183,8 @@
   image: ../images/thumbs/msna-monitoring.webp
   image-alt: ''
 - title: methane-s5p-explorer
-  subtitle: GitHub · 2026 · in progress
-  description: Exploring Sentinel-5P methane over Turkmenistan with Earth Engine. In progress.
+  subtitle: GitHub · 2026
+  description: Sentinel-5P methane over western Turkmenistan, 2023–2025, with the Earth Engine Python API.
   categories:
   - Code
   path: https://github.com/JackPhilpott/methane-s5p-explorer
