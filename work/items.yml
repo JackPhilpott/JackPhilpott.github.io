@@ -40,7 +40,7 @@
   image-alt: ''
 - title: Flood frequency, 2019–2021
   subtitle: IMPACT Initiatives (REACH) · South Sudan · 2022
-  description: How often each area flooded in 2019, 2020 and 2021. Shocks Monitoring Index.
+  description: How often each area flooded in 2019, 2020 and 2021, from VIIRS data analysed by UNOSAT. Shocks Monitoring Index.
   categories:
   - Map
   path: https://repository.impact-initiatives.org/document/impact/c24a7620/REACH_SSD_Map_SMI_FloodFrequency2019_20_21_31JAN2022_A4-2.pdf
