@@ -42,7 +42,7 @@ South Sudan had successive years of severe flooding from 2019 to 2021, with drou
 </ul>
 ```
 
-An open-data rebuild of this monitoring is in progress and will be added to the [Work](index.qmd) page.
+An open-data rebuild of this monitoring is now public: [south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor).
 
 ```{=html}
 <div class="next-link">
