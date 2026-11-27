@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
-    <lastmod>2026-11-25T23:30:53.282Z</lastmod>
+    <loc>https://jackphilpott.github.io/about.html</loc>
+    <lastmod>2026-11-27T22:30:59.872Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
-    <lastmod>2026-11-25T23:30:53.282Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/about.html</loc>
-    <lastmod>2026-11-25T23:30:53.277Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/index.html</loc>
-    <lastmod>2026-11-25T23:30:53.281Z</lastmod>
+    <lastmod>2026-11-27T22:30:59.875Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/index.html</loc>
-    <lastmod>2026-11-25T23:30:53.282Z</lastmod>
+    <lastmod>2026-11-27T22:30:59.875Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
+    <lastmod>2026-11-27T22:30:59.875Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
+    <lastmod>2026-11-27T22:30:59.875Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/index.html</loc>
+    <lastmod>2026-11-27T22:30:59.874Z</lastmod>
   </url>
 </urlset>
