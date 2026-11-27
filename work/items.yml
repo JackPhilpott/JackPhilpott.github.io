@@ -191,6 +191,14 @@
   path: methane-s5p.qmd
   image: ../images/thumbs/methane.webp
   image-alt: ''
+- title: south-sudan-flood-drought-monitor
+  subtitle: GitHub · 2026
+  description: "Monthly rainfall, vegetation and open-water indicators for South Sudan's 79 counties, 2019–2025: an open-data rebuild of a system I ran at REACH."
+  categories:
+  - Code
+  path: https://github.com/JackPhilpott/south-sudan-flood-drought-monitor
+  image: ../images/thumbs/flood-monitor.webp
+  image-alt: ''
 - title: south-sudan-aok-pipeline
   subtitle: GitHub · IMPACT Initiatives (REACH) · 2020
   description: The Area of Knowledge data pipeline as at 2020, which I then ran for two years.
