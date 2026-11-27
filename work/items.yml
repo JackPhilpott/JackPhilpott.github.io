@@ -187,7 +187,8 @@
   description: Sentinel-5P methane over western Turkmenistan, 2023–2025, with the Earth Engine Python API.
   categories:
   - Code
-  path: https://github.com/JackPhilpott/methane-s5p-explorer
+  - Map
+  path: methane-s5p.qmd
   image: ../images/thumbs/methane.webp
   image-alt: ''
 - title: south-sudan-aok-pipeline
