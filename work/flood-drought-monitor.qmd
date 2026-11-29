@@ -1,0 +1,27 @@
+---
+title: "Flood and drought indicators for South Sudan's 79 counties"
+subtitle: "south-sudan-flood-drought-monitor · Google Earth Engine Python API · 2026"
+pagetitle: "South Sudan flood and drought monitor"
+---
+
+From late 2019 to 2022 I designed and ran a flood and drought monitoring system for IMPACT Initiatives (REACH) in South Sudan ([case study](south-sudan-climate.qmd)). This is an open-data rebuild of its monitoring part: monthly rainfall, vegetation and open-water indicators for each of the 79 counties, 2019–2025, from open satellite data with the Google Earth Engine Python API. Against JRC's Landsat water maps for 2019–2021 it has a recall of 0.565 and a precision of 0.363, and its flood flag caught 93 of 168 OCHA-listed flood-affected county-years, against 70.4 expected by chance: better than chance, but modest. It maps open water only, so flooding under vegetation isn't detected.
+
+```{=html}
+<figure class="map-embed dashboard-embed column-page">
+  <iframe src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html"
+          title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025"
+          loading="lazy"></iframe>
+</figure>
+```
+
+## Links
+
+- [Full-screen dashboard](https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html)
+- [south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor): the code, method, validation and limitations
+- [The original system](south-sudan-climate.qmd): the case study
+
+```{=html}
+<div class="next-link">
+  <a href="index.html">← All work</a>
+</div>
+```

@@ -234,12 +234,13 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
 .output-list .meta { display: block; font-family: var(--jp-mono); font-size: 0.78rem; color: var(--jp-muted); margin-top: 0.15rem; }
 .output-list .note { display: block; font-size: 0.93rem; color: var(--jp-muted); }
 
-// Embedded interactive map (work/methane-s5p.qmd). The map page sizes its map from the frame's
+// Embedded interactive maps (work/methane-s5p.qmd, work/flood-drought-monitor.qmd). The map page sizes its map from the frame's
 // height, so the frame gets a fixed height: map and monthly chart on wide screens. On phones it
 // stays shorter than the screen, so the page can still be scrolled past the map; the rest of the
 // map page scrolls inside the frame.
 .map-embed iframe { display: block; width: 100%; height: 1250px; border: 1px solid var(--jp-rule); border-radius: 4px; background: #fcfcfb; }
-@media (max-width: 575.98px) { .map-embed iframe { height: min(640px, 80vh); } }
+.map-embed.dashboard-embed iframe { height: 1120px; }
+@media (max-width: 575.98px) { .map-embed iframe, .map-embed.dashboard-embed iframe { height: min(640px, 80vh); } }
 
 .repo-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 @media (max-width: 760px) { .repo-list { grid-template-columns: 1fr; } }

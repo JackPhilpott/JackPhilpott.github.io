@@ -196,7 +196,8 @@
   description: "Monthly rainfall, vegetation and open-water indicators for South Sudan's 79 counties, 2019–2025: an open-data rebuild of a system I ran at REACH."
   categories:
   - Code
-  path: https://github.com/JackPhilpott/south-sudan-flood-drought-monitor
+  - Map
+  path: flood-drought-monitor.qmd
   image: ../images/thumbs/flood-monitor.webp
   image-alt: ''
 - title: south-sudan-aok-pipeline
