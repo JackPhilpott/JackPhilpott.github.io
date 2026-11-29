@@ -1,0 +1,27 @@
+---
+title: "Flood extent of the October 2024 Valencia floods from Sentinel-1"
+subtitle: "valencia-2024-flood-mapping · Google Earth Engine Python API · 2026"
+pagetitle: "Valencia 2024 flood mapping"
+---
+
+On 29 October 2024 a cut-off low, locally called a DANA, brought torrential rain to Valencia province ([Rombeek, Hrachowitz & Uijlenhoet, 2025](https://doi.org/10.5194/hess-29-6715-2025)), and flash floods swept through L'Horta Sud and the Ribera, south and west of Valencia city. At least 232 people died, according to the official count of the judge leading the court investigation ([Ara, September 2026](https://en.ara.cat/society/the-judge-of-the-dana-raises-to-232-the-number-of-deaths-in-the-catastrophe_1_5839154.html)), and homes, roads and businesses were destroyed. Using the Google Earth Engine Python API, I mapped the flood extent in the first Sentinel-1 radar pass after the event (31 October, 19:02 local time) with rules fixed in advance, and validated it against the Copernicus Emergency Management Service (CEMS) delineations: outside built-up areas almost everything it flags is flooded in CEMS's Sentinel-2 mapping (precision 0.993), but it finds about half of that area (recall 0.481), and the towns show little, because much of the water there had drained and radar cannot see water among buildings. The results show flood extent at image time, not damage.
+
+```{=html}
+<figure class="map-embed webmap-embed column-page">
+  <iframe src="https://jackphilpott.github.io/valencia-2024-flood-mapping/"
+          title="Interactive map of Sentinel-1 radar before and after the 29 October 2024 Valencia floods, with the detected flood extent and the Copernicus EMS outline"
+          loading="lazy"></iframe>
+</figure>
+```
+
+## Links
+
+- [Full-screen map](https://jackphilpott.github.io/valencia-2024-flood-mapping/)
+- [valencia-2024-flood-mapping](https://github.com/JackPhilpott/valencia-2024-flood-mapping): the code, method, validation, recession series, building-model tests and limitations
+- [A4 map sheet (PDF)](https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/flood_map_sheet.pdf) and [one-page analyst brief (PDF)](https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/analyst_brief.pdf), both marked as portfolio demonstrations, not official products
+
+```{=html}
+<div class="next-link">
+  <a href="index.html">← All work</a>
+</div>
+```

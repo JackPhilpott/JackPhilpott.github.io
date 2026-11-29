@@ -200,6 +200,15 @@
   path: flood-drought-monitor.qmd
   image: ../images/thumbs/flood-monitor.webp
   image-alt: ''
+- title: valencia-2024-flood-mapping
+  subtitle: GitHub · 2026
+  description: Sentinel-1 flood extent of the October 2024 Valencia floods, validated against Copernicus EMS, with a recession series, building-model tests and a web map.
+  categories:
+  - Code
+  - Map
+  path: valencia-2024-flood-mapping.qmd
+  image: ../images/thumbs/valencia-flood.webp
+  image-alt: ''
 - title: south-sudan-aok-pipeline
   subtitle: GitHub · IMPACT Initiatives (REACH) · 2020
   description: The Area of Knowledge data pipeline as at 2020, which I then ran for two years.

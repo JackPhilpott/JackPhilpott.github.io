@@ -47,7 +47,7 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
   <a href="work/index.html#category=Code">All code →</a>
 </div>
 
-<div class="feature-grid two">
+<div class="feature-grid">
   <article class="feature">
     <a class="thumb" href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor" tabindex="-1" aria-hidden="true">
       <img src="images/thumbs/flood-monitor.webp" alt="" loading="lazy">
@@ -69,6 +69,18 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
       <h3><a href="work/methane-s5p.html">Methane over western Turkmenistan from Sentinel-5P</a></h3>
       <p>Three years of Sentinel-5P methane, 2023–2025, mapped against the regional median with the Earth Engine Python API.</p>
       <div class="links"><a href="work/methane-s5p.html">Interactive map</a><a href="https://github.com/JackPhilpott/methane-s5p-explorer">Code</a></div>
+    </div>
+  </article>
+
+  <article class="feature">
+    <a class="thumb" href="work/valencia-2024-flood-mapping.html" tabindex="-1" aria-hidden="true">
+      <img src="images/thumbs/valencia-flood.webp" alt="" loading="lazy">
+    </a>
+    <div class="body">
+      <p class="eyebrow">Earth Engine · Spain · 2026</p>
+      <h3><a href="work/valencia-2024-flood-mapping.html">Flood extent of the October 2024 Valencia floods from Sentinel-1</a></h3>
+      <p>The flood extent in the first radar pass after the floods, validated against Copernicus EMS, with a recession series and tests of building-extraction models.</p>
+      <div class="links"><a href="work/valencia-2024-flood-mapping.html">Interactive map</a><a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping">Code</a></div>
     </div>
   </article>
 </div>
