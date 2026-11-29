@@ -1,6 +1,6 @@
 ---
 title: "Flood and drought monitoring from satellite data"
-subtitle: "Climate monitoring system, South Sudan, 2020–2022 · IMPACT Initiatives (REACH)"
+subtitle: "Climate monitoring system, South Sudan, late 2019 – 2022 · IMPACT Initiatives (REACH)"
 pagetitle: "South Sudan flood and drought monitoring"
 ---
 
