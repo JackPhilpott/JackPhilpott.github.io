@@ -96,7 +96,7 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
       <img src="images/thumbs/south-sudan-climate.webp" alt="" loading="lazy">
     </a>
     <div class="body">
-      <p class="eyebrow">Remote sensing · South Sudan · 2020–22</p>
+      <p class="eyebrow">Remote sensing · South Sudan · late 2019 – 2022</p>
       <h3><a href="work/south-sudan-climate.html">Flood and drought monitoring from satellite data</a></h3>
       <p>A Google Earth Engine system run for more than two years and checked on the ground after extreme floods.</p>
       <div class="links"><a href="work/south-sudan-climate.html">Case study</a></div>
