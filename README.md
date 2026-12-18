@@ -11,7 +11,7 @@ Source for my portfolio website, built with [Quarto](https://quarto.org) and pub
 - `_extensions/`: the [closeread](https://closeread.dev) extension for scroll-driven pages
 - `_scripts/`: data preparation; `build_ssd_review_data.py` rebuilds `work/ssd-review/ssd-review-data.json` from the flood monitor's tables
 
-To add an item to the Work gallery, add an entry to `work/items.yml` (title, description, categories, path, image) and a thumbnail to `images/thumbs/`.
+To add an item to the Work gallery, add an entry to `work/items.yml` (title, description, categories, path, image) and a thumbnail to `images/thumbs/`. Its categories are a type (Case study, Map, Report, Dashboard or Code) and at least one topic (IM & displacement, EO & climate, Surveys & statistics or Evaluation); the Work page's filter buttons combine the two.
 
 To preview locally: `quarto preview`. Pushing to `main` renders the site and publishes it to the `gh-pages` branch.
 
