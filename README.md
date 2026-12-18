@@ -9,6 +9,7 @@ Source for my portfolio website, built with [Quarto](https://quarto.org) and pub
 - `images/`: images; `images/thumbs/` holds the 800 × 418 WebP thumbnails for the Work gallery, and `images/og/` the 1200 × 627 link-preview cards (Open Graph, LinkedIn), one per page
 - `files/`: the downloadable CV (web version, no email address)
 - `_extensions/`: the [closeread](https://closeread.dev) extension for scroll-driven pages
+- `_includes/`: HTML added to every page; `a11y-fixes.html` fixes an accessibility issue in the navbar that Quarto generates
 - `_scripts/`: data preparation; `build_ssd_review_data.py` rebuilds `work/ssd-review/ssd-review-data.json` from the flood monitor's tables, and `make_og_cards.py` draws each page's link-preview card and sets `image:` and `image-alt:` in its front matter (needs Pillow; `--page <file>` for one page, `--check` fails if a page has no card)
 
 To add a page, give it a card with `python _scripts/make_og_cards.py --page <file>.qmd`.

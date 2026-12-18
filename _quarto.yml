@@ -53,3 +53,4 @@ format:
     link-external-icon: false
     anchor-sections: false
     fig-cap-location: bottom
+    include-after-body: _includes/a11y-fixes.html

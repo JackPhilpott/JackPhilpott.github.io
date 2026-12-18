@@ -4,6 +4,8 @@ image: ../images/og/work/index.jpg
 image-alt: "Preview card for “Work”: thumbnails of nine items from the Work gallery."
 page-layout: full
 body-classes: page-work
+# no maths on this page: stops Quarto loading MathJax and a polyfill for the listing
+html-math-method: plain
 listing:
   id: work
   contents: items.yml
@@ -105,6 +107,18 @@ Case studies, maps, reports, dashboards and code. Most items were published by I
   window.addEventListener('hashchange', () => { readHash(); apply(false); });
   window.addEventListener('popstate', () => { readHash(); apply(false); });
   readHash(); apply(false);
+  // Once the page has loaded: the card images are decorative (each card's link text is its
+  // title), but Quarto leaves out an empty image-alt, so give them alt=""; and the card titles are
+  // h5 under the page's h1, so make them h2 to keep the heading levels in order.
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('#listing-work img.card-img:not([alt])').forEach(i => i.setAttribute('alt', ''));
+    document.querySelectorAll('#listing-work h5.card-title').forEach(h => {
+      const h2 = document.createElement('h2');
+      h2.className = h.className;
+      h2.innerHTML = h.innerHTML;
+      h.replaceWith(h2);
+    });
+  });
 })();
 </script>
 ```
