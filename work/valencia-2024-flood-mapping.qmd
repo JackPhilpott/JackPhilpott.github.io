@@ -9,6 +9,44 @@ image-alt: "Preview card for “Flood extent of the October 2024 Valencia floods
 On 29 October 2024 a cut-off low, locally called a DANA, brought torrential rain to Valencia province ([Rombeek, Hrachowitz & Uijlenhoet, 2025](https://doi.org/10.5194/hess-29-6715-2025)), and flash floods swept through L'Horta Sud and the Ribera, south and west of Valencia city. At least 232 people died, according to the official count of the judge leading the court investigation ([Ara, September 2026](https://en.ara.cat/society/the-judge-of-the-dana-raises-to-232-the-number-of-deaths-in-the-catastrophe_1_5839154.html)), and homes, roads and businesses were destroyed. Using the Google Earth Engine Python API, I mapped the flood extent in the first Sentinel-1 radar pass after the event (31 October, 19:02 local time) with rules fixed in advance, and validated it against the Copernicus Emergency Management Service (CEMS) delineations: outside built-up areas almost everything it flags is flooded in CEMS's Sentinel-2 mapping (precision 0.993), but it finds about half of that area (recall 0.481), and the towns show little, because much of the water there had drained and radar cannot see water among buildings. The results show flood extent at image time, not damage.
 
 ```{=html}
+<figure class="ab-compare" id="radar-compare" style="--pos: 50%">
+  <div class="ab-frame">
+    <img class="ab-after" src="../images/valencia/s1_after.webp" width="800" height="1103" loading="lazy"
+         alt="Sentinel-1 radar image of the study area on 31 October 2024, after the floods: large dark, smooth areas surround the Albufera lake and run south along the coast.">
+    <img class="ab-before" src="../images/valencia/s1_before.webp" width="800" height="1103" loading="lazy"
+         alt="Sentinel-1 radar image of the study area before the floods, median of 25 September to 19 October 2024: mostly grey land, with the Albufera lake as the one large dark area.">
+    <div class="ab-divider" aria-hidden="true"></div>
+    <p class="ab-tag ab-tag-before" aria-hidden="true">Before</p>
+    <p class="ab-tag ab-tag-after" aria-hidden="true">After</p>
+  </div>
+  <div class="ab-control">
+    <label for="radar-swipe">Before ↔ after</label>
+    <input type="range" id="radar-swipe" min="0" max="100" step="1" value="50">
+  </div>
+  <figcaption>Sentinel-1 radar over the study area before the floods (left: median of 25 September to 19 October 2024) and after them (right: 31 October 2024, 19:02 local time). Open water is smooth and shows dark; the Albufera rice paddies are also flooded on purpose in late autumn. Contains modified Copernicus Sentinel data (2023-2024).</figcaption>
+</figure>
+<script>
+(function () {
+  const fig = document.getElementById('radar-compare');
+  const input = document.getElementById('radar-swipe');
+  const frame = fig.querySelector('.ab-frame');
+  const set = (v) => {
+    v = Math.max(0, Math.min(100, Math.round(v)));
+    input.value = String(v);
+    fig.style.setProperty('--pos', v + '%');
+    input.setAttribute('aria-valuetext', `Before image across ${v}% of the width, after image across the rest`);
+  };
+  input.addEventListener('input', () => set(+input.value));
+  // Dragging on the images moves the handle too (the slider stays the keyboard control).
+  let dragging = false;
+  const at = (e) => { const r = frame.getBoundingClientRect(); set(((e.clientX - r.left) / r.width) * 100); };
+  frame.addEventListener('pointerdown', (e) => { dragging = true; frame.setPointerCapture(e.pointerId); at(e); });
+  frame.addEventListener('pointermove', (e) => { if (dragging) at(e); });
+  ['pointerup', 'pointercancel'].forEach((t) => frame.addEventListener(t, () => { dragging = false; }));
+  set(+input.value);
+})();
+</script>
+
 <figure class="map-embed webmap-embed column-page">
   <iframe src="https://jackphilpott.github.io/valencia-2024-flood-mapping/"
           title="Interactive map of Sentinel-1 radar before and after the 29 October 2024 Valencia floods, with the detected flood extent and the Copernicus EMS outline"

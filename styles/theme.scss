@@ -274,6 +274,25 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
 .map-embed.webmap-embed iframe { height: min(720px, 85vh); }
 @media (max-width: 575.98px) { .map-embed iframe, .map-embed.dashboard-embed iframe, .map-embed.webmap-embed iframe { height: min(640px, 80vh); } }
 
+// Before/after image comparison (work/valencia-2024-flood-mapping.qmd): the "before" image sits on
+// top, clipped to the left of --pos; a range input under the images is the keyboard control.
+.ab-compare { max-width: 30rem; margin: 1.8rem auto; }
+.ab-frame { position: relative; aspect-ratio: 800 / 1103; touch-action: pan-y; cursor: ew-resize; user-select: none; }
+.ab-compare .ab-frame img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border: none; border-radius: 0; }
+.ab-compare .ab-before { clip-path: inset(0 calc(100% - var(--pos, 50%)) 0 0); }
+.ab-divider { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; margin-left: -1px; background: var(--jp-accent); pointer-events: none; }
+.ab-tag {
+  position: absolute; top: 0.4rem; margin: 0; padding: 0.1rem 0.45rem;
+  font-family: var(--jp-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--jp-fg); background: var(--jp-surface); border: 1px solid var(--jp-rule); border-radius: 3px;
+  pointer-events: none;
+}
+.ab-tag-before { left: 0.4rem; }
+.ab-tag-after { right: 0.4rem; }
+.ab-control { display: flex; align-items: center; gap: 0.8rem; margin-top: 0.5rem; }
+.ab-control label { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--jp-muted); white-space: nowrap; }
+.ab-control input { flex: 1; min-width: 0; height: 2.75rem; accent-color: var(--jp-accent); cursor: pointer; }
+
 .repo-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 @media (max-width: 760px) { .repo-list { grid-template-columns: 1fr; } }
 .repo {
