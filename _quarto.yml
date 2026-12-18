@@ -11,6 +11,8 @@ website:
   favicon: images/favicon.svg
   open-graph:
     image: images/og_card.jpg
+  twitter-card:
+    card-style: summary_large_image
   search: false
   page-navigation: false
   navbar:

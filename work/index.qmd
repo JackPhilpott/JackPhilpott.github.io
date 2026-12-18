@@ -1,5 +1,7 @@
 ---
 title: "Work"
+image: ../images/og/work/index.jpg
+image-alt: "Preview card for “Work”: thumbnails of nine items from the Work gallery."
 page-layout: full
 body-classes: page-work
 listing:

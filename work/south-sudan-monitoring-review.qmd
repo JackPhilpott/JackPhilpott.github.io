@@ -2,6 +2,8 @@
 title: "Did it work?"
 subtitle: "In 2019 I built a satellite flood and drought monitor for South Sudan. In 2026 I went back to check it against the OECD-DAC criteria."
 pagetitle: "South Sudan monitoring system: retrospective review"
+image: ../images/og/work/south-sudan-monitoring-review.jpg
+image-alt: "Preview card for “Did it work?”: a map of new open water by county in South Sudan, September 2022."
 page-layout: article
 format:
   closeread-html:

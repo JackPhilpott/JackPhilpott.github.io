@@ -1,6 +1,8 @@
 ---
 pagetitle: "Jack Philpott"
 description: "GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing."
+image: images/og/index.jpg
+image-alt: "Preview card for “Jack Philpott”: thumbnails of six projects on the home page."
 page-layout: article
 ---
 

@@ -2,6 +2,8 @@
 title: "Flood and drought indicators for South Sudan's 79 counties"
 subtitle: "south-sudan-flood-drought-monitor · Google Earth Engine Python API · 2026"
 pagetitle: "South Sudan flood and drought monitor"
+image: ../images/og/work/flood-drought-monitor.jpg
+image-alt: "Preview card for “Flood and drought indicators for South Sudan's 79 counties”: a map of open water across South Sudan from the open rebuild."
 ---
 
 From late 2019 to 2022 I designed and ran a flood and drought monitoring system for IMPACT Initiatives (REACH) in South Sudan ([case study](south-sudan-climate.qmd)). This is an open-data rebuild of its monitoring part: monthly rainfall, vegetation and open-water indicators for each of the 79 counties, 2019–2025, from open satellite data with the Google Earth Engine Python API. Against JRC's Landsat water maps for 2019–2021 it has a recall of 0.565 and a precision of 0.363, and its flood flag caught 93 of 168 OCHA-listed flood-affected county-years, against 70.4 expected by chance: better than chance, but modest. It maps open water only, so flooding under vegetation isn't detected.

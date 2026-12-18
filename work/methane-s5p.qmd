@@ -2,6 +2,8 @@
 title: "Methane over western Turkmenistan from Sentinel-5P"
 subtitle: "methane-s5p-explorer · Google Earth Engine Python API · 2026"
 pagetitle: "Methane over western Turkmenistan"
+image: ../images/og/work/methane-s5p.jpg
+image-alt: "Preview card for “Methane over western Turkmenistan from Sentinel-5P”: a map of the methane column over western Turkmenistan relative to the regional median."
 ---
 
 The west coast of Turkmenistan, on the Caspian Sea, is described as one of the world's largest methane hotspot regions ([Irakulis-Loitxate et al., 2022](https://doi.org/10.1021/acs.est.1c04873)). Using the Google Earth Engine Python API, I averaged three years (2023–2025) of Sentinel-5P TROPOMI methane retrievals (XCH4) on a 0.05° grid and mapped each cell's difference from the regional median, leaving out cells with too few valid retrievals. The strongest column enhancement is a band along the Caspian coastal plain, up to +52.2 ppb above the median, and a land-only check keeps the band. It is a column enhancement relative to the regional median, not an emission estimate or a source attribution.

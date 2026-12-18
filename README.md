@@ -6,10 +6,12 @@ Source for my portfolio website, built with [Quarto](https://quarto.org) and pub
 - `work/`: the Work gallery (`index.qmd` reads `items.yml`) and the case studies
 - `about.qmd`: about, education, languages and contact
 - `styles/`: light and dark themes; `styles/viz/` holds the house style for charts and maps (CSS, JavaScript and R, see its README)
-- `images/`: images; `images/thumbs/` holds the 800 × 418 WebP thumbnails for the Work gallery
+- `images/`: images; `images/thumbs/` holds the 800 × 418 WebP thumbnails for the Work gallery, and `images/og/` the 1200 × 627 link-preview cards (Open Graph, LinkedIn), one per page
 - `files/`: the downloadable CV (web version, no email address)
 - `_extensions/`: the [closeread](https://closeread.dev) extension for scroll-driven pages
-- `_scripts/`: data preparation; `build_ssd_review_data.py` rebuilds `work/ssd-review/ssd-review-data.json` from the flood monitor's tables
+- `_scripts/`: data preparation; `build_ssd_review_data.py` rebuilds `work/ssd-review/ssd-review-data.json` from the flood monitor's tables, and `make_og_cards.py` draws each page's link-preview card and sets `image:` and `image-alt:` in its front matter (needs Pillow; `--page <file>` for one page, `--check` fails if a page has no card)
+
+To add a page, give it a card with `python _scripts/make_og_cards.py --page <file>.qmd`.
 
 To add an item to the Work gallery, add an entry to `work/items.yml` (title, description, categories, path, image) and a thumbnail to `images/thumbs/`. Its categories are a type (Case study, Map, Report, Dashboard or Code) and at least one topic (IM & displacement, EO & climate, Surveys & statistics or Evaluation); the Work page's filter buttons combine the two.
 
