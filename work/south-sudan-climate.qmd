@@ -44,9 +44,12 @@ South Sudan had successive years of severe flooding from 2019 to 2021, with drou
 
 An open-data rebuild of this monitoring is now public: [south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor).
 
+A retrospective review of this system against the OECD-DAC criteria: [Did it work?](south-sudan-monitoring-review.qmd)
+
 ```{=html}
 <div class="next-link">
   <a href="nigeria-msna.html">← Previous case study</a>
   <a href="index.html">All work →</a>
+  <a href="south-sudan-monitoring-review.html">Next: Did it work? A review of this system →</a>
 </div>
 ```

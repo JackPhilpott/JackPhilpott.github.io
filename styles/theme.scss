@@ -226,6 +226,27 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
 
 .next-link { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--jp-rule); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-weight: 600; }
 
+// Phones only:
+// - a table wider than the column scrolls inside its own box, so the page does not scroll sideways.
+//   A faint shadow marks each side that has more to scroll: the two covers (page background) move
+//   with the content and hide the shadows, which stay at the box edges. Both colours come from
+//   theme variables, so this works in the light and the dark theme.
+// - the links at the bottom of a page stack one per line.
+@media (max-width: 767.98px) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    background:
+      linear-gradient(to right, var(--jp-bg) 30%, transparent) left center / 40px 100% no-repeat,
+      linear-gradient(to left, var(--jp-bg) 30%, transparent) right center / 40px 100% no-repeat,
+      linear-gradient(to right, rgba(var(--bs-body-color-rgb), 0.16), transparent) left center / 14px 100% no-repeat,
+      linear-gradient(to left, rgba(var(--bs-body-color-rgb), 0.16), transparent) right center / 14px 100% no-repeat;
+    background-attachment: local, local, scroll, scroll;
+  }
+  .next-link { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+}
+
 // ---------- Published work and code ----------
 .output-list { list-style: none; padding: 0; margin: 0.6rem 0 0; border-top: 1px solid var(--jp-rule); }
 .output-list li { padding: 0.65rem 0; border-bottom: 1px solid var(--jp-rule); }

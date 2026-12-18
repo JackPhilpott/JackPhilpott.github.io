@@ -1,0 +1,146 @@
+---
+title: "Did it work? A retrospective review of a satellite flood and drought monitoring system"
+subtitle: "South Sudan, 2019–2022 · a self-review against the OECD-DAC evaluation criteria"
+pagetitle: "South Sudan monitoring system: retrospective review"
+format:
+  html:
+    mermaid:
+      theme: neutral
+---
+
+```{=html}
+<dl class="dataplate">
+  <div><dt>My role</dt><dd>Designed and ran the system (REACH, South Sudan)</dd></div>
+  <div><dt>Period</dt><dd>Late 2019 – Sep 2022 (reviewed Dec 2026)</dd></div>
+  <div><dt>Method</dt><dd>Self-review, OECD-DAC criteria</dd></div>
+  <div><dt>Tools</dt><dd>Earth Engine, CHIRPS, MODIS, Sentinel-1/2, Landsat</dd></div>
+</dl>
+```
+
+::: {.callout-note appearance="simple"}
+## Summary
+
+**Purpose:** learn what worked in a monitoring system I designed and ran for REACH in South Sudan, and what I would change.<br>
+**Scope:** national satellite monitoring of rainfall, vegetation and flood extent, reported by county, from late 2019 to September 2022.<br>
+**Method:** a self-review against the [OECD-DAC evaluation criteria](https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html) (2019), following the [UNEG Norms and Standards](https://www.unevaluation.org/node/995) (2016) where a self-review can. Evidence: REACH's published outputs, three post-flood field assessments and my own records. Each finding is rated for the strength of its evidence.
+
+**Findings**
+
+1. It was used as intended: early-warning flags were followed by rapid needs assessments, including Canal-Pigi (October 2021), whose findings reached the wider response within days.
+2. It worked well in drier areas and less well in the Sudd wetlands, where water under vegetation and frequent cloud limited detection.
+3. Once built, it ran on 2–3 hours of staff time a month, but continuity rested on one person and a single handover.
+
+**Recommendations**
+
+1. Measure how long a shock takes to show up in needs, and how its timing and duration change the effect.
+2. Estimate water in wetlands and under vegetation, not just open-water extent.
+3. Analyse and publish below county level where the data allow.
+:::
+
+## What the system was meant to do
+
+I set the system up in late 2019 at a donor's request. It had three aims:
+
+- monitor climate shocks across the country;
+- support emergency response to large floods;
+- understand how shocks drive needs, for example how drought and flooding cut crop production and food security.
+
+It later fed REACH's Shocks Monitoring Index (SMI) and Integrated Needs Tracking (INT), which flagged areas of concern for the inter-agency Needs Analysis Working Group.
+
+```{mermaid}
+%%| fig-align: center
+%%{init: {"themeVariables": {"fontSize": "15px", "lineColor": "#7a7a7a", "nodeBorder": "#7a7a7a"}, "flowchart": {"wrappingWidth": 360}}}%%
+flowchart TB
+  A["<b>Inputs</b><br/>CHIRPS rainfall · MODIS vegetation (NDVI)<br/>Sentinel-1 radar<br/>Sentinel-2 and Landsat optical"]
+  B["<b>Processing</b><br/>monthly in Earth Engine<br/>supervised flood classification<br/>county indicators"]
+  C["<b>Outputs</b><br/>monthly data · quarterly factsheets<br/>dashboard and maps · early-warning flags"]
+  D["<b>Outcomes</b><br/>rapid assessments triggered<br/>flood preparedness and planning<br/>cluster prioritisation · feeds SMI and INT"]
+  E["<b>Intended impact</b><br/>earlier, better-targeted response<br/>to floods and drought"]
+  A --> B --> C --> D --> E
+  linkStyle default stroke-width:2px
+  classDef default stroke-width:2px
+```
+
+The design assumed that satellites see the ground often enough, that users act on early flags, and that county-level results are fine-grained enough to target a response.
+
+## Evaluation matrix
+
+| Criterion | Question | Evidence | Source |
+|---|---|---|---|
+| Relevance | Did it meet users' need for timely information on shocks? | Purpose and design; uptake by response actors | SMI terms of reference (2021); my records |
+| Coherence | Did it fit the wider analysis system? | Links to SMI, INT and the Needs Analysis Working Group; use of other agencies' data | SMI terms of reference; INT and SMI factsheets |
+| Effectiveness | Did it flag events early and accurately enough to act on? | Assessments that followed flags; ground checks | Rapid assessment briefs (2021); Fangak verification mission |
+| Efficiency | Was the cost proportionate? | Staff time; data and tool costs | My records |
+| Impact | Did it change response decisions? | Response after the Canal-Pigi assessment | My account; no counterfactual |
+| Sustainability | Did it outlast its builder? | Handover; open rebuild | My records; GitHub |
+
+## Findings
+
+**Relevance (strong evidence).** The system filled a gap REACH had identified: its 2021 terms of reference noted that no analytical system in South Sudan brought multiple data sources together to monitor the severity and frequency of shocks. OCHA, the clusters and partners used it for flood preparedness, response planning and early-warning reports.
+
+**Coherence (moderate evidence).** It fed the SMI and INT, which were built to flag areas for the Needs Analysis Working Group, so its signals entered the inter-agency process rather than standing alone. It was also combined with other agencies' data: the published flood-frequency maps, which I produced, used VIIRS flood extent analysed by UNOSAT.
+
+**Effectiveness (moderate evidence).** The INT and SMI factsheet for January 2021 carried early-warning pages for Fangak and Canal-Pigi, and for Greater Tonj. Rapid assessments followed in all three areas in 2021: the Fangak verification mission (May–June), Tonj North and Tonj South & East (September) and Canal-Pigi (October), then northern Cueibet (November). In my account these were triggered by the system's flags, and the published sequence is consistent with that.
+
+Accuracy varied by place:
+
+- **Drier areas away from the Nile:** the flood extent matched what teams found on the ground and could be used with confidence.
+- **The Sudd and the floodplains east of the Nile:** results were mixed. Much of the water sits in swamp or under vegetation, where satellites detect it poorly.
+- **Cloud cover:** it left gaps in some months, because the whole country had to be covered every month.
+
+**Efficiency (moderate evidence, self-reported).** Building and testing took about a week a month for six months; after that, the system ran on 2–3 hours a month. Free data and Google Earth Engine kept direct costs near zero, and automation kept the monthly effort small.
+
+**Impact (limited evidence).** The clearest case is Canal-Pigi. After the system flagged extreme flooding, I carried out a two-week rapid assessment. It found communities displaced from flooded lowlands to new highlands, and showed that the response had not caught up with these movements. I presented the findings to the wider response within days of returning, and in my account assistance was then redirected to the area. I have found no public record of the scale of that change, and there is no counterfactual, so the evidence for impact is limited.
+
+**Sustainability (limited evidence).** I handed the system over to a climate specialist during 2022. REACH published a 2019–2022 flood-frequency map I had built shortly after I left, but I don't know whether the monitoring continued. Continuity rested on one person at a time.
+
+## What the ground checks showed
+
+Three post-flood field assessments, including the Fangak verification mission and Canal-Pigi, checked the mapping on the ground. They confirmed it in drier areas and showed its limits in wetlands. Key-informant follow-ups went back to communities after floods to ask about continuing stresses, plans to move again, and whether assistance had arrived and helped.
+
+## Lessons and management response
+
+| Recommendation | What happened | Status |
+|---|---|---|
+| Measure the lag between shocks and needs: how long after a flood food insecurity follows, how much the season matters, and how prolonged flooding compares with short events | Not done while the system ran | Open |
+| Estimate water in wetlands and under vegetation, and water volume or depth, not just open-water extent | Not done; the open rebuild confirms the gap | Open |
+| Analyse below county level and add local case studies | Field assessments were local, but published products stayed at county level | Partly addressed |
+| Reduce dependence on one person | Handover in 2022; an open, documented and tested rebuild in 2026 | Addressed for the method |
+| Close cloud gaps with radar | The open rebuild combines Sentinel-1 radar with cloud-masked Sentinel-2 and sees more than 90% of the country every month | Addressed in the rebuild |
+
+## The open rebuild
+
+In 2026 I rebuilt the monitoring from open data ([south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor)). It uses documented threshold rules instead of the original supervised classification, whose training data aren't open. Its agreement with JRC's independent Landsat water maps for 2019–2021 is modest (recall 0.57, precision 0.36), and it shares the original system's main weakness: flooded vegetation and swamp don't register as open water.
+
+::: {.column-page}
+![Rainfall as % of the 1991–2020 normal (top) and open water outside permanent water, split into persistent and new water (bottom), South Sudan, by month, 2019–2025.](../images/ssd-review/national_monthly.webp){loading="lazy" fig-alt="Two-panel chart. Top: monthly rainfall, mostly 75–140% of normal, rising to 239% in November 2023. Bottom: persistent and new open water, under 2,500 km² until mid-2021 and peaking at 7,051 km² in August 2025, with persistent water growing every year since 2020."}
+:::
+
+## Limitations
+
+This is a self-review by the person who built the system, so it has a conflict of interest and relies on published outputs and my own records. It includes no interviews with users, no review of decision records and no counterfactual.
+
+An independent evaluation would:
+
+- interview OCHA, cluster and partner staff;
+- trace decisions back to the system's flags;
+- compare its alerts with other early-warning sources;
+- ask who was missed;
+- be carried out by someone with no stake in the result.
+
+## Sources
+
+- REACH (2021). [Shocks Monitoring Index: research terms of reference](https://reliefweb.int/report/south-sudan/south-sudan-research-terms-reference-shocks-monitoring-index-smi-research-cycle)
+- REACH (2021). [Integrated Needs Tracking & Shocks Monitoring Index factsheet, January 2021](https://reliefweb.int/report/south-sudan/south-sudan-integrated-needs-tracking-shocks-monitoring-index-factsheet-january)
+- REACH (2021). [SMI Fangak verification mission: methodology note](https://reliefweb.int/report/south-sudan/research-methodology-note-shocks-monitoring-index-smi-fangak-verification-mission) and [factsheet](https://repository.impact-initiatives.org/document/impact/7a4c9e26/REACH_SSD_Factsheet_Fangak_shocksverification_Nov2021_.pdf)
+- REACH (2021). Rapid assessments: [Tonj North](https://reliefweb.int/report/south-sudan/tonj-north-rapid-assessment-warrap-state-south-sudan-september-2021), [Tonj South & East](https://reliefweb.int/report/south-sudan/tonj-south-east-rapid-assessment-warrap-state-south-sudan-september-2021), [Canal-Pigi](https://repository.impact-initiatives.org/document/impact/1853a2e8/REACH_SSD_Brief_Rapid_Assessment_Canal-Pigi_Oct2021.pdf), [northern Cueibet](https://reliefweb.int/report/south-sudan/northern-cueibet-county-rapid-assessment-lakes-state-south-sudan-november-2021)
+- REACH (2022). [Flood frequency 2019–2021 map](https://reliefweb.int/map/south-sudan/south-sudan-flood-frequency-2019-2021-31-january-2022) and [2019–2022 map](https://reliefweb.int/map/south-sudan/south-sudan-flood-frequency-2019-2022-28-october-2022)
+- OECD DAC (2019). [Better Criteria for Better Evaluation](https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html)
+- UNEG (2016). [Norms and Standards for Evaluation](https://www.unevaluation.org/node/995)
+
+```{=html}
+<div class="next-link">
+  <a href="south-sudan-climate.html">← Back to the South Sudan climate case study</a>
+  <a href="index.html">All work →</a>
+</div>
+```

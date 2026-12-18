@@ -14,6 +14,15 @@
   path: south-sudan-climate.qmd
   image: ../images/thumbs/south-sudan-climate.webp
   image-alt: ''
+- title: 'Did it work? A retrospective review of a satellite flood and drought monitoring system'
+  subtitle: Self-review · South Sudan · 2026
+  description: 'What worked in the South Sudan monitoring system I ran at REACH, and what I would change: a self-review against the OECD-DAC criteria.'
+  categories:
+  - Evaluation
+  - Remote sensing
+  path: south-sudan-monitoring-review.qmd
+  image: ../images/thumbs/ssd-review.webp
+  image-alt: ''
 - title: Survey monitoring dashboard (public demo)
   subtitle: Public demo · Nigeria · 2026
   description: The dashboard used on the 2026 Nigeria MSNA, running on synthetic data. R Shiny.

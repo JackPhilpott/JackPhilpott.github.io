@@ -19,6 +19,7 @@ From late 2019 to 2022 I designed and ran a flood and drought monitoring system 
 - [Full-screen dashboard](https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html)
 - [south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor): the code, method, validation and limitations
 - [The original system](south-sudan-climate.qmd): the case study
+- [Did it work?](south-sudan-monitoring-review.qmd): a retrospective review of the original system against the OECD-DAC criteria
 
 ```{=html}
 <div class="next-link">
