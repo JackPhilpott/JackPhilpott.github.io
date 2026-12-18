@@ -166,6 +166,16 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 .feature h3 a:hover { color: var(--jp-accent); text-decoration: underline; }
 .feature p { margin: 0; font-size: 0.97rem; color: var(--jp-muted); }
 .feature .links { margin-top: auto; padding-top: 0.5rem; display: flex; gap: 1rem; flex-wrap: wrap; font-weight: 600; font-size: 0.95rem; }
+// A featured card across the whole grid: thumbnail left, text right (stacks like the others below 900 px)
+@media (min-width: 900.02px) {
+  .feature.feature-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+  // the thumbnail fills the card's height, centred on its own background colour (the light page's)
+  .feature.feature-wide .thumb { aspect-ratio: auto; display: flex; align-items: center; background: #F6F8F8; border-bottom: none; border-right: 1px solid var(--jp-rule); }
+  .feature.feature-wide .thumb img { height: auto; }
+  .feature.feature-wide .body { justify-content: center; padding: 1.2rem 1.4rem; }
+  .feature.feature-wide h3 { font-size: 1.3rem; }
+  .feature.feature-wide .links { margin-top: 0.4rem; }
+}
 
 // Experience list (home and about)
 .cv-list { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 1px solid var(--jp-rule); }
