@@ -51,14 +51,14 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
 
 <div class="feature-grid">
   <article class="feature">
-    <a class="thumb" href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor" tabindex="-1" aria-hidden="true">
+    <a class="thumb" href="work/flood-drought-monitor.html" tabindex="-1" aria-hidden="true">
       <img src="images/thumbs/flood-monitor.webp" alt="" loading="lazy">
     </a>
     <div class="body">
       <p class="eyebrow">Earth Engine · South Sudan · 2026</p>
-      <h3><a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">Flood and drought indicators for South Sudan's 79 counties</a></h3>
+      <h3><a href="work/flood-drought-monitor.html">Flood and drought indicators for South Sudan's 79 counties</a></h3>
       <p>Monthly rainfall, vegetation and open-water indicators, 2019–2025, from open satellite data: an open-data rebuild of a system I ran at REACH.</p>
-      <div class="links"><a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">Code and results</a><a href="work/south-sudan-climate.html">The original system</a></div>
+      <div class="links"><a href="work/flood-drought-monitor.html">Results</a><a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">Code</a><a href="work/south-sudan-climate.html">The original system</a></div>
     </div>
   </article>
 
@@ -70,7 +70,7 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
       <p class="eyebrow">Earth Engine · Turkmenistan · 2026</p>
       <h3><a href="work/methane-s5p.html">Methane over western Turkmenistan from Sentinel-5P</a></h3>
       <p>Three years of Sentinel-5P methane, 2023–2025, mapped against the regional median with the Earth Engine Python API.</p>
-      <div class="links"><a href="work/methane-s5p.html">Interactive map</a><a href="https://github.com/JackPhilpott/methane-s5p-explorer">Code</a></div>
+      <div class="links"><a href="work/methane-s5p.html">Is it real?</a><a href="https://github.com/JackPhilpott/methane-s5p-explorer">Code</a></div>
     </div>
   </article>
 
