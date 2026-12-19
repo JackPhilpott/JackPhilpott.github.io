@@ -42,7 +42,7 @@ FG, MUTED, ACCENT = (0xDC, 0xE6, 0xE8), (0x93, 0xA8, 0xAE), (0x7C, 0xC3, 0xD2)
 # Light chart colours from styles/viz/jp-viz.css, for the map drawn on a light panel
 VIZ = {
     "surface": (0xF6, 0xF8, 0xF8), "ink": (0x16, 0x25, 0x2B), "ink2": (0x50, 0x63, 0x6A), "nodata": (0xED, 0xF1, 0xF2),
-    "water": ["#daeef3", "#b3dae6", "#86c4d9", "#59a9c7", "#278ab0", "#046990", "#01496b"],
+    "water": ["#daeef3", "#a4d3e2", "#70b6d0", "#4198bb", "#1c7ea4", "#036389", "#01496b"],
 }
 
 FONT_URL = "https://github.com/google/fonts/raw/main/ofl/"

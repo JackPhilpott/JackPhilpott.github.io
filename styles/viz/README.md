@@ -19,7 +19,8 @@ ramps change lightness evenly from end to end.
   (`cat-4`) is below 3:1 contrast on the light page, so it always carries a label.
 - **Highlight**: the orange (`cat-2`), for the one thing a figure is about.
 - **Sequential** (`water-1` to `water-7`): light to dark for less to more on the light page,
-  and dark to light on the dark page.
+  and dark to light on the dark page. `water-4` is the fill for a single series, and it
+  clears 3:1 contrast on both page colours.
 - **Diverging** (`rain-1` to `rain-7`, `veg-1` to `veg-7`): drier or browner below the grey
   midpoint (step 4), wetter or greener above it.
 - **Page and text**: `surface`, `ink`, `ink-2`, `grid`, `axis`, `border`, `faded` (context that

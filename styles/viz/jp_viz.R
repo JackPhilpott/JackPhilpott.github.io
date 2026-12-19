@@ -29,7 +29,7 @@ jp_colours <- list(
     surface = "#F6F8F8", ink = "#16252B", ink2 = "#50636A", grid = "#DCE5E7",
     axis = "#A3B3B8", border = "#D6E1E3", faded = "#DDE3E4", nodata = "#EDF1F2",
     cat = c("#007a9f", "#dd6f23", "#c65491", "#d8a020", "#7d5abc", "#3f9c53"),
-    water = c("#daeef3", "#b3dae6", "#86c4d9", "#59a9c7", "#278ab0", "#046990", "#01496b"),
+    water = c("#daeef3", "#a4d3e2", "#70b6d0", "#4198bb", "#1c7ea4", "#036389", "#01496b"),
     rain = c("#895522", "#bc8237", "#d9b887", "#e0e3e5", "#93c7d9", "#3f9bbe", "#076c92"),
     veg = c("#8c5329", "#c17e3e", "#ddb689", "#e1e3e1", "#a8ca96", "#66a159", "#357339")
   ),
