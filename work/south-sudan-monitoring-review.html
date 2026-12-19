@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -44,9 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e6c0003b1206fa71376c29e6fce9d97e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-87a8878c905987f362e352f2de4fa923.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e6c0003b1206fa71376c29e6fce9d97e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9dbb7984bbc5de9583082d7c45a81538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
+<script src="../site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
+<script src="../site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -63,14 +101,17 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="mermaid-theme" content="neutral">
-<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+<meta cr-debug-mode="false">
+<meta cr-remove-header-space="false">
 
 
+<link rel="stylesheet" href="../site_libs/quarto-contrib/quarto-project/qmd-lab/closeread/closeread.css">
+<link rel="stylesheet" href="../styles/viz/jp-viz.css">
+<link rel="stylesheet" href="ssd-review/ssd-review.css">
 <meta property="og:title" content="South Sudan monitoring system: retrospective review">
-<meta property="og:description" content="South Sudan, 2019–2022 · a self-review against the OECD-DAC evaluation criteria">
+<meta property="og:description" content="In 2019 I built a satellite flood and drought monitor for South Sudan. In 2026 I went back to check it against the OECD-DAC criteria.">
 <meta property="og:image" content="https://jackphilpott.github.io/images/og_card.jpg">
 <meta property="og:site_name" content="Jack Philpott">
 <meta property="og:image:height" content="627">
@@ -314,11 +355,21 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
+      <!-- user-provided yaml closeread style options -->
+      <style>
+        :root {
+          --cr-section-background-color: transparent;
+--cr-narrative-background-color-sidebar: transparent;
+--cr-narrative-font-family: var(–bs-body-font-family);
+--cr-narrative-font-size: 1.12rem;
+        }
+      </style>
+    
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Did it work? A retrospective review of a satellite flood and drought monitoring system</h1>
-<p class="subtitle lead">South Sudan, 2019–2022 · a self-review against the OECD-DAC evaluation criteria</p>
+<h1 class="title">Did it work?</h1>
+<p class="subtitle lead">In 2019 I built a satellite flood and drought monitor for South Sudan. In 2026 I went back to check it against the OECD-DAC criteria.</p>
 </div>
 
 
@@ -335,39 +386,184 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<dl class="dataplate">
-  <div><dt>My role</dt><dd>Designed and ran the system (REACH, South Sudan)</dd></div>
-  <div><dt>Period</dt><dd>Late 2019 – Sep 2022 (reviewed Dec 2026)</dd></div>
-  <div><dt>Method</dt><dd>Self-review, OECD-DAC criteria</dd></div>
-  <div><dt>Tools</dt><dd>Earth Engine, CHIRPS, MODIS, Sentinel-1/2, Landsat</dd></div>
-</dl>
-<div class="callout callout-style-simple callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<p class="spoiler"><strong>Short answer:</strong> its flags got assessment teams moving, it saw floods well on dry ground and badly in the swamps, and it leaned too hard on one person (me). <a href="#verdict">Jump to the verdict&nbsp;↓</a></p>
+
+<figure class="ssd-hero column-page figure" id="hero">
+  <div class="hero-map map-frame" id="hero-map">
+    <p class="viz-tag map-tag"><a href="#credits">Maps: open rebuild data</a></p>
+  </div>
+  <div class="hero-side">
+    <p class="hero-month" id="hero-month" aria-hidden="true">&nbsp;</p>
+    <p class="hero-total" id="hero-total" aria-hidden="true">&nbsp;</p>
+    <div class="hero-controls">
+      <button type="button" class="hero-play" id="hero-play" aria-label="Play" aria-pressed="false"><svg viewbox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4 2.5v11l9-5.5z"></path><path class="i-pause" d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"></path></svg></button>
+      <input type="range" class="hero-slider" id="hero-slider" min="0" max="83" step="1" value="0" aria-label="Month">
+    </div>
+    <div class="hero-legend" id="hero-legend"></div>
+    <figcaption>Month by month, 2019–2025.</figcaption>
+  </div>
+</figure>
+<div class="cr-section cr-column-screen sidebar-left">
+<div class="narrative-col">
+<div class="progress-block">
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>2019. A donor asks REACH for a way to watch floods and drought across South Sudan: 79&nbsp;counties, in a country bigger than France. <span class="visually-hidden map-alt"></span></p>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Summary
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>Every month, satellites measured rainfall, vegetation and flood water in every county. <span class="visually-hidden map-alt"></span></p>
 </div>
 </div>
-<div class="callout-body-container callout-body">
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>And the water kept coming. In September 2022, 4,176&nbsp;km² of land was newly under water. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>January 2021: the system flags Fangak, Canal-Pigi and Greater Tonj. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>Teams went to look. Rapid assessments followed in all three areas that year, and in northern Cueibet. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>Did the satellites see what the teams saw? On drier ground, yes. In the Sudd, water hides under vegetation, and cloud blanked out some months. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>Canal-Pigi, October 2021: families had moved from flooded lowlands to new high ground, and aid hadn’t followed. By my account, it was then redirected. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>2022: I handed it over to a climate specialist. Whether it kept running, I don’t know. <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-map">
+<div class="story-step narrative">
+<p>2026: I rebuilt it from open data, to see what still holds up. <a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">The rebuild&nbsp;→</a> <span class="visually-hidden map-alt"></span></p>
+</div>
+</div>
+</div>
+</div>
+<div class="sticky-col">
+<div class="sticky-col-stack">
+<div id="cr-map" class="sticky">
+<div class="story-stage" id="story-stage">
+  <div class="story-head"><div class="story-legend" id="story-legend"></div></div>
+  <div class="story-map map-frame" id="story-map"></div>
+  <div class="story-panels" id="story-panels" aria-hidden="true"></div>
+  <p class="viz-tag map-tag"><a href="#credits">Maps: open rebuild data</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="ssd-verdict" id="verdict" aria-labelledby="verdict-h">
+  <h2 id="verdict-h">So, did it work?</h2>
+  <p class="rc-legend"><span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span> Dots show the strength of evidence, not a score.</p>
+  <div class="rc-grid" id="rc-grid">
+    <button type="button" class="rc-tile" data-finding="finding-relevance" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Relevance</span>
+      <span class="dots" role="img" aria-label="Evidence: strong"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+      <span class="rc-line">Nothing else brought the shock data together nationally.</span>
+    </button>
+    <button type="button" class="rc-tile" data-finding="finding-coherence" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Coherence</span>
+      <span class="dots" role="img" aria-label="Evidence: moderate"><i class="on"></i><i class="on"></i><i></i></span>
+      <span class="rc-line">Fed the SMI, INT and the Needs Analysis Working Group.</span>
+    </button>
+    <button type="button" class="rc-tile" data-finding="finding-effectiveness" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Effectiveness</span>
+      <span class="dots" role="img" aria-label="Evidence: moderate"><i class="on"></i><i class="on"></i><i></i></span>
+      <span class="rc-line">Flags were followed by assessments; accuracy varied by place.</span>
+    </button>
+    <button type="button" class="rc-tile" data-finding="finding-efficiency" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Efficiency</span>
+      <span class="dots" role="img" aria-label="Evidence: moderate, self-reported"><i class="on"></i><i class="on"></i><i></i><small aria-hidden="true">(self-reported)</small></span>
+      <span class="rc-line">2–3 hours a month once built.</span>
+    </button>
+    <button type="button" class="rc-tile" data-finding="finding-impact" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Impact</span>
+      <span class="dots" role="img" aria-label="Evidence: limited"><i class="on"></i><i></i><i></i></span>
+      <span class="rc-line">One clear case, Canal-Pigi; no counterfactual.</span>
+    </button>
+    <button type="button" class="rc-tile" data-finding="finding-sustainability" aria-expanded="false" aria-controls="rc-panel">
+      <span class="rc-name">Sustainability</span>
+      <span class="dots" role="img" aria-label="Evidence: limited"><i class="on"></i><i></i><i></i></span>
+      <span class="rc-line">Ran on one person at a time.</span>
+    </button>
+    <div class="rc-panel" id="rc-panel" role="region" aria-label="Finding" hidden=""></div>
+  </div>
+</section>
+
+<section class="ssd-toc" id="theory-of-change" aria-labelledby="tc-h">
+  <h2 id="tc-h">The theory of change, tested</h2>
+  <div class="tc-chain">
+    <div class="tc-bracket">
+      <button type="button" class="tc-marker partly" aria-expanded="false" aria-controls="tc-pop-1"><span class="m-icon" aria-hidden="true"></span>Partly held</button>
+      <p class="tc-pop" id="tc-pop-1" hidden=""><strong>Satellites see the ground often enough.</strong> Cloud and swamp vegetation hid water.</p>
+    </div>
+    <div class="tc-step s1"><span>Inputs</span></div>
+    <div class="tc-link l1" aria-hidden="true"></div>
+    <div class="tc-step s2"><span>Processing</span></div>
+    <div class="tc-link l2" aria-hidden="true"></div>
+    <div class="tc-step s3"><span>Outputs</span></div>
+    <div class="tc-link l3">
+      <button type="button" class="tc-marker held" aria-expanded="false" aria-controls="tc-pop-2"><span class="m-icon" aria-hidden="true"></span>Held</button>
+      <p class="tc-pop" id="tc-pop-2" hidden=""><strong>People act on early flags.</strong> Assessments followed the flags in 2021.</p>
+    </div>
+    <div class="tc-step s4"><span>Outcomes</span></div>
+    <div class="tc-link l4">
+      <button type="button" class="tc-marker partly" aria-expanded="false" aria-controls="tc-pop-3"><span class="m-icon" aria-hidden="true"></span>Partly held</button>
+      <p class="tc-pop" id="tc-pop-3" hidden=""><strong>County level is detailed enough to target.</strong> Teams worked locally; products stayed at county level.</p>
+    </div>
+    <div class="tc-step s5"><span>Impact</span></div>
+  </div>
+</section>
+
+<section class="ssd-trail" id="paper-trail" aria-labelledby="trail-h">
+  <h2 id="trail-h">The paper trail</h2>
+  <p class="trail-lead">REACH outputs published while the system ran.</p>
+  <ul class="trail-strip">
+    <li><a href="https://reliefweb.int/attachments/e36a9eb4-7656-339f-aaf8-3c84a2ffac2c/REACH_SSD_INT-Quarterly-FS_30July2021.pdf#page=7"><img src="../images/ssd-review/trail-int-factsheet-jan2021.webp" width="480" height="340" loading="lazy" alt="The early-warning page for Fangak and Canal/Pigi in REACH's January 2021 INT and SMI factsheet"><span>INT &amp; SMI factsheet, January 2021: early-warning page</span></a></li>
+    <li><a href="https://reliefweb.int/attachments/63bf3ebb-481e-34d1-acc3-4210976b9d8b/REACH_SSD_Factsheet_Fangak_shocksverification_Nov2021__compressed.pdf"><img src="../images/ssd-review/trail-fangak-factsheet.webp" width="480" height="340" loading="lazy" alt="First page of REACH's Fangak shocks verification mission factsheet"><span>Fangak verification mission factsheet, 2021</span></a></li>
+    <li><a href="https://reliefweb.int/attachments/1d0a09bd-e630-3e75-8024-520f987d30b0/REACH_SSD_Brief_Rapid_Assessment_Canal-Pigi_Oct2021.pdf"><img src="../images/ssd-review/trail-canal-pigi-brief.webp" width="480" height="340" loading="lazy" alt="First page of REACH's Canal-Pigi county rapid assessment brief"><span>Canal-Pigi rapid assessment brief, October 2021</span></a></li>
+    <li><a href="https://reliefweb.int/attachments/d8559cf4-dba4-446a-933d-17705b8ca68a/REACH_SSD_Map_SMI_FloodFrequency2019_2022_28OCT2022_A4.pdf"><img src="../images/ssd-review/trail-flood-frequency-2019-2022.webp" width="480" height="340" loading="lazy" alt="REACH map of flood frequency in South Sudan, 2019 to 2022"><span>Flood frequency map, 2019–2022 (flood extent: VIIRS data analysed by UNOSAT)</span></a></li>
+  </ul>
+</section>
+
+<figure class="ssd-chart column-page figure" id="chart" aria-labelledby="chart-cap">
+  <div class="chart-plots viz-plot" id="chart-plots"><p class="chart-wait">Loading the chart…</p></div>
+  <figcaption id="chart-cap">Rainfall and flood water, 2019–2025 (open rebuild); markers show what happened when.</figcaption>
+  <details class="chart-table" id="chart-table"><summary>The chart's data as a table</summary><div class="chart-table-body"></div></details>
+</figure>
+
+<section class="ssd-change" id="what-id-change" aria-labelledby="change-h">
+  <h2 id="change-h">What I'd change</h2>
+  <ul class="change-cards">
+    <li><p>Measure how long shocks take to show up in needs</p><span class="chip open"><i aria-hidden="true"></i>Open</span></li>
+    <li><p>Estimate water in wetlands and under vegetation</p><span class="chip open"><i aria-hidden="true"></i>Open</span></li>
+    <li><p>Analyse below county level</p><span class="chip partly"><i aria-hidden="true"></i>Partly</span></li>
+    <li><p>Don't rely on one person</p><span class="chip done"><i aria-hidden="true"></i>Addressed (open, tested rebuild)</span></li>
+    <li><p>Close cloud gaps with radar</p><span class="chip done"><i aria-hidden="true"></i>Addressed in the rebuild</span></li>
+  </ul>
+</section>
+
+<section class="ssd-honest" aria-label="About this review">
+  <p class="honest-line">A self-review by the person who built it, so read it with that in mind. The method, evidence and caveats are below.</p>
+  <details class="notes" id="notes">
+    <summary>Evaluator's notes</summary>
+    <div class="notes-body">
 <p><strong>Purpose:</strong> learn what worked in a monitoring system I designed and ran for REACH in South Sudan, and what I would change.<br> <strong>Scope:</strong> national satellite monitoring of rainfall, vegetation and flood extent, reported by county, from late 2019 to September 2022.<br> <strong>Method:</strong> a self-review against the <a href="https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html">OECD-DAC evaluation criteria</a> (2019), following the <a href="https://www.unevaluation.org/node/995">UNEG Norms and Standards</a> (2016) where a self-review can. Evidence: REACH’s published outputs, three post-flood field assessments and my own records. Each finding is rated for the strength of its evidence.</p>
-<p><strong>Findings</strong></p>
-<ol type="1">
-<li>It was used as intended: early-warning flags were followed by rapid needs assessments, including Canal-Pigi (October 2021), whose findings reached the wider response within days.</li>
-<li>It worked well in drier areas and less well in the Sudd wetlands, where water under vegetation and frequent cloud limited detection.</li>
-<li>Once built, it ran on 2–3 hours of staff time a month, but continuity rested on one person and a single handover.</li>
-</ol>
-<p><strong>Recommendations</strong></p>
-<ol type="1">
-<li>Measure how long a shock takes to show up in needs, and how its timing and duration change the effect.</li>
-<li>Estimate water in wetlands and under vegetation, not just open-water extent.</li>
-<li>Analyse and publish below county level where the data allow.</li>
-</ol>
-</div>
-</div>
-<section id="what-the-system-was-meant-to-do" class="level2">
-<h2 data-anchor-id="what-the-system-was-meant-to-do">What the system was meant to do</h2>
+<h3>What the system was meant to do</h3>
 <p>I set the system up in late 2019 at a donor’s request. It had three aims:</p>
 <ul>
 <li>monitor climate shocks across the country;</li>
@@ -375,32 +571,8 @@ ul.task-list li input[type="checkbox"] {
 <li>understand how shocks drive needs, for example how drought and flooding cut crop production and food security.</li>
 </ul>
 <p>It later fed REACH’s Shocks Monitoring Index (SMI) and Integrated Needs Tracking (INT), which flagged areas of concern for the inter-agency Needs Analysis Working Group.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-
-<pre class="mermaid mermaid-js">%%{init: {"themeVariables": {"fontSize": "15px", "lineColor": "#7a7a7a", "nodeBorder": "#7a7a7a"}, "flowchart": {"wrappingWidth": 360}}}%%
-flowchart TB
-  A["&lt;b&gt;Inputs&lt;/b&gt;&lt;br/&gt;CHIRPS rainfall · MODIS vegetation (NDVI)&lt;br/&gt;Sentinel-1 radar&lt;br/&gt;Sentinel-2 and Landsat optical"]
-  B["&lt;b&gt;Processing&lt;/b&gt;&lt;br/&gt;monthly in Earth Engine&lt;br/&gt;supervised flood classification&lt;br/&gt;county indicators"]
-  C["&lt;b&gt;Outputs&lt;/b&gt;&lt;br/&gt;monthly data · quarterly factsheets&lt;br/&gt;dashboard and maps · early-warning flags"]
-  D["&lt;b&gt;Outcomes&lt;/b&gt;&lt;br/&gt;rapid assessments triggered&lt;br/&gt;flood preparedness and planning&lt;br/&gt;cluster prioritisation · feeds SMI and INT"]
-  E["&lt;b&gt;Intended impact&lt;/b&gt;&lt;br/&gt;earlier, better-targeted response&lt;br/&gt;to floods and drought"]
-  A --&gt; B --&gt; C --&gt; D --&gt; E
-  linkStyle default stroke-width:2px
-  classDef default stroke-width:2px
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
 <p>The design assumed that satellites see the ground often enough, that users act on early flags, and that county-level results are fine-grained enough to target a response.</p>
-</section>
-<section id="evaluation-matrix" class="level2">
-<h2 data-anchor-id="evaluation-matrix">Evaluation matrix</h2>
+<h3>Evaluation matrix</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -455,11 +627,14 @@ flowchart TB
 </tr>
 </tbody>
 </table>
-</section>
-<section id="findings" class="level2">
-<h2 data-anchor-id="findings">Findings</h2>
+<h3>Findings</h3>
+<div id="finding-relevance" class="finding">
 <p><strong>Relevance (strong evidence).</strong> The system filled a gap REACH had identified: its 2021 terms of reference noted that no analytical system in South Sudan brought multiple data sources together to monitor the severity and frequency of shocks. OCHA, the clusters and partners used it for flood preparedness, response planning and early-warning reports.</p>
+</div>
+<div id="finding-coherence" class="finding">
 <p><strong>Coherence (moderate evidence).</strong> It fed the SMI and INT, which were built to flag areas for the Needs Analysis Working Group, so its signals entered the inter-agency process rather than standing alone. It was also combined with other agencies’ data: the published flood-frequency maps, which I produced, used VIIRS flood extent analysed by UNOSAT.</p>
+</div>
+<div id="finding-effectiveness" class="finding">
 <p><strong>Effectiveness (moderate evidence).</strong> The INT and SMI factsheet for January 2021 carried early-warning pages for Fangak and Canal-Pigi, and for Greater Tonj. Rapid assessments followed in all three areas in 2021: the Fangak verification mission (May–June), Tonj North and Tonj South &amp; East (September) and Canal-Pigi (October), then northern Cueibet (November). In my account these were triggered by the system’s flags, and the published sequence is consistent with that.</p>
 <p>Accuracy varied by place:</p>
 <ul>
@@ -467,72 +642,19 @@ flowchart TB
 <li><strong>The Sudd and the floodplains east of the Nile:</strong> results were mixed. Much of the water sits in swamp or under vegetation, where satellites detect it poorly.</li>
 <li><strong>Cloud cover:</strong> it left gaps in some months, because the whole country had to be covered every month.</li>
 </ul>
+</div>
+<div id="finding-efficiency" class="finding">
 <p><strong>Efficiency (moderate evidence, self-reported).</strong> Building and testing took about a week a month for six months; after that, the system ran on 2–3 hours a month. Free data and Google Earth Engine kept direct costs near zero, and automation kept the monthly effort small.</p>
+</div>
+<div id="finding-impact" class="finding">
 <p><strong>Impact (limited evidence).</strong> The clearest case is Canal-Pigi. After the system flagged extreme flooding, I carried out a two-week rapid assessment. It found communities displaced from flooded lowlands to new highlands, and showed that the response had not caught up with these movements. I presented the findings to the wider response within days of returning, and in my account assistance was then redirected to the area. I have found no public record of the scale of that change, and there is no counterfactual, so the evidence for impact is limited.</p>
+</div>
+<div id="finding-sustainability" class="finding">
 <p><strong>Sustainability (limited evidence).</strong> I handed the system over to a climate specialist during 2022. REACH published a 2019–2022 flood-frequency map I had built shortly after I left, but I don’t know whether the monitoring continued. Continuity rested on one person at a time.</p>
-</section>
-<section id="what-the-ground-checks-showed" class="level2">
-<h2 data-anchor-id="what-the-ground-checks-showed">What the ground checks showed</h2>
+</div>
+<h3>What the ground checks showed</h3>
 <p>Three post-flood field assessments, including the Fangak verification mission and Canal-Pigi, checked the mapping on the ground. They confirmed it in drier areas and showed its limits in wetlands. Key-informant follow-ups went back to communities after floods to ask about continuing stresses, plans to move again, and whether assistance had arrived and helped.</p>
-</section>
-<section id="lessons-and-management-response" class="level2">
-<h2 data-anchor-id="lessons-and-management-response">Lessons and management response</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Recommendation</th>
-<th>What happened</th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Measure the lag between shocks and needs: how long after a flood food insecurity follows, how much the season matters, and how prolonged flooding compares with short events</td>
-<td>Not done while the system ran</td>
-<td>Open</td>
-</tr>
-<tr class="even">
-<td>Estimate water in wetlands and under vegetation, and water volume or depth, not just open-water extent</td>
-<td>Not done; the open rebuild confirms the gap</td>
-<td>Open</td>
-</tr>
-<tr class="odd">
-<td>Analyse below county level and add local case studies</td>
-<td>Field assessments were local, but published products stayed at county level</td>
-<td>Partly addressed</td>
-</tr>
-<tr class="even">
-<td>Reduce dependence on one person</td>
-<td>Handover in 2022; an open, documented and tested rebuild in 2026</td>
-<td>Addressed for the method</td>
-</tr>
-<tr class="odd">
-<td>Close cloud gaps with radar</td>
-<td>The open rebuild combines Sentinel-1 radar with cloud-masked Sentinel-2 and sees more than 90% of the country every month</td>
-<td>Addressed in the rebuild</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="the-open-rebuild" class="level2 page-columns page-full">
-<h2 data-anchor-id="the-open-rebuild">The open rebuild</h2>
-<p>In 2026 I rebuilt the monitoring from open data (<a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">south-sudan-flood-drought-monitor</a>). It uses documented threshold rules instead of the original supervised classification, whose training data aren’t open. Its agreement with JRC’s independent Landsat water maps for 2019–2021 is modest (recall 0.57, precision 0.36), and it shares the original system’s main weakness: flooded vegetation and swamp don’t register as open water.</p>
-<div class="page-columns page-full">
-<div class="quarto-figure quarto-figure-center page-columns page-full">
-<figure class="figure page-columns page-full">
-<p class="page-columns page-full"><img src="../images/ssd-review/national_monthly.webp" class="img-fluid figure-img column-page" loading="lazy" alt="Two-panel chart. Top: monthly rainfall, mostly 75–140% of normal, rising to 239% in November 2023. Bottom: persistent and new open water, under 2,500 km² until mid-2021 and peaking at 7,051 km² in August 2025, with persistent water growing every year since 2020."></p>
-<figcaption>Rainfall as % of the 1991–2020 normal (top) and open water outside permanent water, split into persistent and new water (bottom), South Sudan, by month, 2019–2025.</figcaption>
-</figure>
-</div>
-</div>
-</section>
-<section id="limitations" class="level2">
-<h2 data-anchor-id="limitations">Limitations</h2>
+<h3>Limitations</h3>
 <p>This is a self-review by the person who built the system, so it has a conflict of interest and relies on published outputs and my own records. It includes no interviews with users, no review of decision records and no counterfactual.</p>
 <p>An independent evaluation would:</p>
 <ul>
@@ -542,9 +664,9 @@ flowchart TB
 <li>ask who was missed;</li>
 <li>be carried out by someone with no stake in the result.</li>
 </ul>
-</section>
-<section id="sources" class="level2">
-<h2 data-anchor-id="sources">Sources</h2>
+<h3>The rebuild's agreement with JRC</h3>
+<p>Compared pixel by pixel with JRC’s independent Landsat water maps, in all 79 counties and every month of 2019–2021 (wherever Landsat had a view, leaving out permanent water and steep slopes), the open rebuild’s flood layer has a recall of 0.57 (the share of JRC’s water that it also flags) and a precision of 0.36 (the share of its flagged area that JRC also calls water). This is agreement with JRC, not accuracy, and it describes the rebuild, not the original system.</p>
+<h3>Sources</h3>
 <ul>
 <li>REACH (2021). <a href="https://reliefweb.int/report/south-sudan/south-sudan-research-terms-reference-shocks-monitoring-index-smi-research-cycle">Shocks Monitoring Index: research terms of reference</a></li>
 <li>REACH (2021). <a href="https://reliefweb.int/report/south-sudan/south-sudan-integrated-needs-tracking-shocks-monitoring-index-factsheet-january">Integrated Needs Tracking &amp; Shocks Monitoring Index factsheet, January 2021</a></li>
@@ -554,15 +676,60 @@ flowchart TB
 <li>OECD DAC (2019). <a href="https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html">Better Criteria for Better Evaluation</a></li>
 <li>UNEG (2016). <a href="https://www.unevaluation.org/node/995">Norms and Standards for Evaluation</a></li>
 </ul>
+    </div>
+  </details>
+  <details class="notes credits" id="credits">
+    <summary>Data and credits</summary>
+    <div class="notes-body">
+<p><strong>Maps and chart.</strong> The open rebuild’s tables (<a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">south-sudan-flood-drought-monitor</a> v1.0), released under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. They are derived from CHIRPS pentads (UCSB Climate Hazards Center; public domain; Funk et al.&nbsp;2015); MODIS MOD13Q1 v6.1 NDVI and MCD64A1 v6.1 burned area (NASA LP DAAC; Didan 2021, Giglio et al.&nbsp;2021); Sentinel-1 GRD and Sentinel-2 surface reflectance (Copernicus, ESA: contains modified Copernicus Sentinel data 2019–2025); Cloud Score+ (Google; CC BY 4.0; Pasquarella et al.&nbsp;2023); JRC Global Surface Water v1.4 (source: EC JRC/Google; Pekel et al.&nbsp;2016); MERIT Hydro v1.0.1 (used under ODbL 1.0; Yamazaki et al.&nbsp;2019); ESA WorldCover 2021 v200 (CC BY 4.0; Zanaga et al.&nbsp;2022); and the HydroSHEDS void-filled DEM (WWF; HydroSHEDS licence; Lehner et al.&nbsp;2008). Every county and month is in the rebuild’s <a href="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html">interactive dashboard</a>.</p>
+<p><strong>County boundaries.</strong> <a href="https://data.humdata.org/dataset/cod-ab-ssd">OCHA Common Operational Dataset of administrative boundaries (COD-AB) for South Sudan</a>, via HDX (sources: South Sudan IMWG, NBS, IOM and OCHA), <a href="https://creativecommons.org/licenses/by/3.0/igo/legalcode">CC BY-IGO</a>, simplified. The boundaries and names shown and the designations used do not imply official endorsement or acceptance by the United Nations. Final status of the Abyei area is not yet determined.</p>
+<p><strong>Flags and assessments.</strong> The counties flagged in January 2021 and the 2021 rapid assessments are drawn at county level from the REACH documents in the paper trail and the sources. The paper-trail thumbnails are REACH publications via ReliefWeb; they belong to their publisher and link to the originals.</p>
+<p><strong>Code.</strong> <a href="https://github.com/qmd-lab/closeread">closeread</a> 1.0.1 (MIT), <a href="https://github.com/d3/d3-geo">d3-geo</a> 3.1.2 (ISC), <a href="https://github.com/topojson/topojson-client">topojson-client</a> 3.1.0 (ISC) and <a href="https://github.com/observablehq/plot">Observable Plot</a> 0.6.19 (ISC), with Quarto’s Observable JS runtime. The page’s data file is built by <code>_scripts/build_ssd_review_data.py</code> in this site’s repository.</p>
+    </div>
+  </details>
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Quarto</li><li>closeread scrollytelling</li><li>Observable JS</li><li>D3 maps</li><li>Observable Plot</li><li>TopoJSON</li><li>HTML/SVG/CSS</li><li>Python data prep</li>
+    </ul>
+  </div>
+</section>
+
 <div class="next-link">
   <a href="south-sudan-climate.html">← Back to the South Sudan climate case study</a>
   <a href="index.html">All work →</a>
 </div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="348" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 347;"><span id="cb1-348"><a href="#cb1-348" aria-hidden="true" tabindex="-1"></a>ssdReview <span class="op">=</span> <span class="im">import</span>(<span class="kw">new</span> <span class="fu">URL</span>(<span class="st">"ssd-review/ssd-review.js"</span><span class="op">,</span> <span class="bu">document</span><span class="op">.</span><span class="at">baseURI</span>)<span class="op">.</span><span class="at">href</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="354" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 353;"><span id="cb2-354"><a href="#cb2-354" aria-hidden="true" tabindex="-1"></a>ssdReview<span class="op">.</span><span class="fu">setStep</span>(crTriggerIndex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
 
 
-</section>
 
 </main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InNzZFJldmlldyA9IGltcG9ydChuZXcgVVJMKFwic3NkLXJldmlldy9zc2QtcmV2aWV3LmpzXCIsIGRvY3VtZW50LmJhc2VVUkkpLmhyZWYpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJzc2RSZXZpZXcuc2V0U3RlcChjclRyaWdnZXJJbmRleClcbiJ9XX0=
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../work";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
