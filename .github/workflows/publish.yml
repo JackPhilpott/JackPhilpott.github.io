@@ -14,6 +14,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Check every page has a preview card
+        run: python3 _scripts/make_og_cards.py --check
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
