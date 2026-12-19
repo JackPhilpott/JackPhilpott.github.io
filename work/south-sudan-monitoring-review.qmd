@@ -48,7 +48,7 @@ resources:
       <input type="range" class="hero-slider" id="hero-slider" min="0" max="83" step="1" value="0" aria-label="Month">
     </div>
     <div class="hero-legend" id="hero-legend"></div>
-    <figcaption>New flood water by county, month by month (open rebuild data, 2019–2025).</figcaption>
+    <figcaption>Month by month, 2019–2025.</figcaption>
   </div>
 </figure>
 ```
