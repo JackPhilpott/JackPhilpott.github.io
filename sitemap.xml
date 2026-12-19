@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jackphilpott.github.io/index.html</loc>
-    <lastmod>2026-12-19T12:21:35.655Z</lastmod>
-  </url>
-  <url>
     <loc>https://jackphilpott.github.io/work/index.html</loc>
-    <lastmod>2026-12-19T12:21:35.655Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
-    <lastmod>2026-12-19T12:21:35.656Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
-    <lastmod>2026-12-19T12:21:35.657Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/about.html</loc>
-    <lastmod>2026-12-19T12:21:35.643Z</lastmod>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/flood-drought-monitor.html</loc>
-    <lastmod>2026-12-19T12:21:35.655Z</lastmod>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
-    <lastmod>2026-12-19T12:21:35.655Z</lastmod>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
   </url>
   <url>
-    <loc>https://jackphilpott.github.io/work/south-sudan-monitoring-review.html</loc>
-    <lastmod>2026-12-19T12:21:35.656Z</lastmod>
+    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
+    <lastmod>2026-12-19T12:24:25.527Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/about.html</loc>
+    <lastmod>2026-12-19T12:24:25.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/index.html</loc>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
-    <lastmod>2026-12-19T12:21:35.656Z</lastmod>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/south-sudan-monitoring-review.html</loc>
+    <lastmod>2026-12-19T12:24:25.526Z</lastmod>
   </url>
 </urlset>
