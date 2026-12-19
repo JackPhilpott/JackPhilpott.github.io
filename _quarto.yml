@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: _scripts/inline_icons.py   # icon font glyphs -> inline SVG
   resources:
     - files/
 
