@@ -1,7 +1,11 @@
 ---
 title: "Work"
+image: ../images/og/work/index.jpg
+image-alt: "Preview card for “Work”: thumbnails of nine items from the Work gallery."
 page-layout: full
 body-classes: page-work
+# no maths on this page: stops Quarto loading MathJax and a polyfill for the listing
+html-math-method: plain
 listing:
   id: work
   contents: items.yml
@@ -21,26 +25,100 @@ listing:
 Case studies, maps, reports, dashboards and code. Most items were published by IMPACT Initiatives (REACH) and FAO as team work; I produced or contributed to each.
 
 ```{=html}
-<div class="type-filter" role="group" aria-label="Filter work by type">
-  <button type="button" data-cat="" aria-pressed="true">All</button>
-  <button type="button" data-cat="Case study" aria-pressed="false">Case studies</button>
-  <button type="button" data-cat="Map" aria-pressed="false">Maps</button>
-  <button type="button" data-cat="Report" aria-pressed="false">Reports</button>
-  <button type="button" data-cat="Dashboard" aria-pressed="false">Dashboards</button>
-  <button type="button" data-cat="Code" aria-pressed="false">Code</button>
+<div class="work-filters">
+  <div class="type-filter" role="group" aria-labelledby="filter-type-label">
+    <span class="filter-label" id="filter-type-label">Type</span>
+    <button type="button" data-group="type" data-cat="" aria-pressed="true">All types</button>
+    <button type="button" data-group="type" data-cat="Case study" aria-pressed="false">Case studies</button>
+    <button type="button" data-group="type" data-cat="Map" aria-pressed="false">Maps</button>
+    <button type="button" data-group="type" data-cat="Report" aria-pressed="false">Reports</button>
+    <button type="button" data-group="type" data-cat="Dashboard" aria-pressed="false">Dashboards</button>
+    <button type="button" data-group="type" data-cat="Code" aria-pressed="false">Code</button>
+  </div>
+  <div class="type-filter" role="group" aria-labelledby="filter-topic-label">
+    <span class="filter-label" id="filter-topic-label">Topic</span>
+    <button type="button" data-group="topic" data-cat="" aria-pressed="true">All topics</button>
+    <button type="button" data-group="topic" data-cat="IM &amp; displacement" aria-pressed="false">IM &amp; displacement</button>
+    <button type="button" data-group="topic" data-cat="EO &amp; climate" aria-pressed="false">EO &amp; climate</button>
+    <button type="button" data-group="topic" data-cat="Surveys &amp; statistics" aria-pressed="false">Surveys &amp; statistics</button>
+    <button type="button" data-group="topic" data-cat="Evaluation" aria-pressed="false">Evaluation</button>
+  </div>
+  <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
 </div>
 <script>
+// Type and topic filters. Both are categories in items.yml; a topic is a category named by a
+// topic button. The two combine (type AND topic). The address keeps the choice:
+// work/#category=Map&topic=EO%20%26%20climate (#category= alone still works, as before).
 (function () {
-  const buttons = Array.from(document.querySelectorAll('.type-filter button'));
-  const mark = (cat) => buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+  const buttons = Array.from(document.querySelectorAll('.work-filters button'));
+  const topics = buttons.filter(b => b.dataset.group === 'topic' && b.dataset.cat).map(b => b.dataset.cat);
+  const state = { type: '', topic: '' };
+  const status = document.getElementById('filter-status');
+  const list = () => (window['quarto-listings'] || {})['listing-work'];
+  const catsOf = (item) => {
+    const v = item.values().categories;
+    return v ? decodeURIComponent(atob(v)).split(',') : [];
+  };
+  function apply(push) {
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === state[b.dataset.group])));
+    const l = list();
+    if (l) {
+      if (!state.type && !state.topic) l.filter();
+      else l.filter(item => {
+        const c = catsOf(item);
+        return (!state.type || c.includes(state.type)) && (!state.topic || c.includes(state.topic));
+      });
+      const n = l.visibleItems.length, all = l.items.length;
+      status.textContent = (state.type || state.topic) ? `Showing ${n} of ${all} items` : '';
+    }
+    if (push) {
+      const parts = [];
+      if (state.type) parts.push('category=' + encodeURIComponent(state.type));
+      if (state.topic) parts.push('topic=' + encodeURIComponent(state.topic));
+      history.pushState(null, '', parts.length ? '#' + parts.join('&') : location.pathname + location.search);
+    }
+  }
+  function readHash() {
+    state.type = ''; state.topic = '';
+    location.hash.slice(1).split('&').forEach(kv => {
+      const [k, v] = kv.split('=');
+      if (v === undefined) return;
+      const val = decodeURIComponent(v);
+      if (k === 'topic' || (k === 'category' && topics.includes(val))) state.topic = val;
+      else if (k === 'category') state.type = val;
+    });
+  }
   buttons.forEach(b => b.addEventListener('click', () => {
-    const cat = b.dataset.cat;
-    if (window.quartoListingCategory) window.quartoListingCategory(btoa(encodeURIComponent(cat)));
-    mark(cat);
+    state[b.dataset.group] = b.dataset.cat;
+    apply(true);
   }));
-  // Reflect a category already in the address (e.g. work/#category=Map)
-  const m = decodeURIComponent(location.hash).match(/category=([^&]*)/);
-  if (m) mark(decodeURIComponent(m[1]));
+  // Category tags on the cards: route them to the matching group instead of Quarto's single filter.
+  window.quartoListingCategory = (b64) => {
+    const cat = decodeURIComponent(atob(b64));
+    state[topics.includes(cat) ? 'topic' : 'type'] = cat;
+    apply(true);
+  };
+  // Run after Quarto's listing has been built and has applied the address.
+  const prev = window['quarto-listing-loaded'];
+  window['quarto-listing-loaded'] = function () {
+    if (prev) prev.apply(this, arguments);
+    readHash(); apply(false);
+  };
+  window.addEventListener('hashchange', () => { readHash(); apply(false); });
+  window.addEventListener('popstate', () => { readHash(); apply(false); });
+  readHash(); apply(false);
+  // Once the page has loaded: the card images are decorative (each card's link text is its
+  // title), but Quarto leaves out an empty image-alt, so give them alt=""; and the card titles are
+  // h5 under the page's h1, so make them h2 to keep the heading levels in order.
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('#listing-work img.card-img:not([alt])').forEach(i => i.setAttribute('alt', ''));
+    document.querySelectorAll('#listing-work h5.card-title').forEach(h => {
+      const h2 = document.createElement('h2');
+      h2.className = h.className;
+      h2.innerHTML = h.innerHTML;
+      h.replaceWith(h2);
+    });
+  });
 })();
 </script>
 ```

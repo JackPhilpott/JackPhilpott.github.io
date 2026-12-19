@@ -2,6 +2,8 @@
 title: "Flood and drought monitoring from satellite data"
 subtitle: "Climate monitoring system, South Sudan, late 2019 – 2022 · IMPACT Initiatives (REACH)"
 pagetitle: "South Sudan flood and drought monitoring"
+image: ../images/og/work/south-sudan-climate.jpg
+image-alt: "Preview card for “Flood and drought monitoring from satellite data”: a diagram of rainfall, vegetation and flood extent feeding monthly processing in Earth Engine."
 ---
 
 ```{=html}

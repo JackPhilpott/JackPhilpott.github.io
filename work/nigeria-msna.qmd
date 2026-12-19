@@ -2,6 +2,8 @@
 title: "A 30,000-household needs assessment under access constraints"
 subtitle: "Northern Nigeria Multi-Sector Needs Assessment, 2026 · IMPACT Initiatives (REACH)"
 pagetitle: "Nigeria needs assessment"
+image: ../images/og/work/nigeria-msna.jpg
+image-alt: "Preview card for “A 30,000-household needs assessment under access constraints”: a map of sampled, replacement and inaccessible clusters (synthetic data)."
 ---
 
 ```{=html}

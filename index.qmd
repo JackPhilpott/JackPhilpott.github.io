@@ -1,6 +1,8 @@
 ---
 pagetitle: "Jack Philpott"
 description: "GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing."
+image: images/og/index.jpg
+image-alt: "Preview card for “Jack Philpott”: thumbnails of six projects on the home page."
 page-layout: article
 ---
 
@@ -91,6 +93,18 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
 </div>
 
 <div class="feature-grid">
+  <article class="feature feature-wide">
+    <a class="thumb" href="work/south-sudan-monitoring-review.html" tabindex="-1" aria-hidden="true">
+      <img src="images/thumbs/ssd-review.webp" alt="" loading="lazy">
+    </a>
+    <div class="body">
+      <p class="eyebrow">Self-review · South Sudan · 2026</p>
+      <h3><a href="work/south-sudan-monitoring-review.html">Did it work? A retrospective review of a satellite flood and drought monitoring system</a></h3>
+      <p>What worked in the South Sudan monitoring system I ran at REACH, and what I would change: a self-review against the OECD-DAC criteria.</p>
+      <div class="links"><a href="work/south-sudan-monitoring-review.html">The review</a><a href="work/south-sudan-climate.html">The original system</a></div>
+    </div>
+  </article>
+
   <article class="feature">
     <a class="thumb" href="work/nigeria-msna.html" tabindex="-1" aria-hidden="true">
       <img src="images/thumbs/nigeria-msna.webp" alt="" loading="lazy">

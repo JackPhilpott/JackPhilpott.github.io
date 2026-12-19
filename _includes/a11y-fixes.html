@@ -1,0 +1,10 @@
+<script>
+// Accessibility fix for markup Quarto generates, on every page: a navbar icon beside visible
+// text (the "CV" link) is decorative, but Quarto marks it role="img" with no name.
+document.querySelectorAll('.navbar a i.bi[role="img"]').forEach((icon) => {
+  if (icon.closest('a').textContent.trim()) {
+    icon.removeAttribute('role');
+    icon.setAttribute('aria-hidden', 'true');
+  }
+});
+</script>

@@ -1,5 +1,7 @@
 ---
 title: "About"
+image: images/og/about.jpg
+image-alt: "Preview card for “About”: a photo of Jack Philpott presenting the GLEAM dashboard at FAO's World Food Forum."
 ---
 
 ```{=html}
