@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Methane over western Turkmenistan – Jack Philpott</title>
+<title>Methane over western Turkmenistan: is it real? – Jack Philpott</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,9 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-9dbb7984bbc5de9583082d7c45a81538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3362599f13592c34041d46ed9874de04.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -65,12 +65,20 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<meta property="og:title" content="Methane over western Turkmenistan">
-<meta property="og:description" content="methane-s5p-explorer · Google Earth Engine Python API · 2026">
-<meta property="og:image" content="https://jackphilpott.github.io/images/og_card.jpg">
+<link rel="stylesheet" href="../styles/viz/jp-viz.css">
+<link rel="stylesheet" href="methane/methane.css">
+<meta property="og:title" content="Methane over western Turkmenistan: is it real?">
+<meta property="og:description" content="GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing.">
+<meta property="og:image" content="https://jackphilpott.github.io/images/og/work/methane-s5p.jpg">
 <meta property="og:site_name" content="Jack Philpott">
 <meta property="og:image:height" content="627">
 <meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Preview card for “Hunting a methane hotspot from space, and trying to prove myself wrong”: a map of the methane column over western Turkmenistan relative to the regional median.">
+<meta name="twitter:title" content="Methane over western Turkmenistan: is it real?">
+<meta name="twitter:description" content="GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing.">
+<meta name="twitter:image" content="https://jackphilpott.github.io/images/og/work/methane-s5p.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Preview card for “Hunting a methane hotspot from space, and trying to prove myself wrong”: a map of the methane column over western Turkmenistan relative to the regional median.">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -308,13 +316,12 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Methane over western Turkmenistan from Sentinel-5P</h1>
-<p class="subtitle lead">methane-s5p-explorer · Google Earth Engine Python API · 2026</p>
+<h1 class="title">Hunting a methane hotspot from space, and trying to prove myself wrong</h1>
 </div>
 
 
@@ -331,24 +338,231 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>The west coast of Turkmenistan, on the Caspian Sea, is described as one of the world’s largest methane hotspot regions (<a href="https://doi.org/10.1021/acs.est.1c04873">Irakulis-Loitxate et al., 2022</a>). Using the Google Earth Engine Python API, I averaged three years (2023–2025) of Sentinel-5P TROPOMI methane retrievals (XCH4) on a 0.05° grid and mapped each cell’s difference from the regional median, leaving out cells with too few valid retrievals. The strongest column enhancement is a band along the Caspian coastal plain, up to +52.2 ppb above the median, and a land-only check keeps the band. It is a column enhancement relative to the regional median, not an emission estimate or a source attribution.</p>
-<figure class="map-embed figure">
-  <iframe src="https://jackphilpott.github.io/methane-s5p-explorer/map.html" title="Interactive map of the mean methane column over western Turkmenistan, 2023–2025, relative to the regional median" loading="lazy"></iframe>
-</figure>
-<section id="links" class="level2">
-<h2 data-anchor-id="links">Links</h2>
-<ul>
-<li><a href="https://jackphilpott.github.io/methane-s5p-explorer/map.html">Full-screen map</a></li>
-<li><a href="https://github.com/JackPhilpott/methane-s5p-explorer">methane-s5p-explorer</a>: the code, method, tests and limitations</li>
-</ul>
-<div class="next-link">
-  <a href="index.html">← All work</a>
+<div class="spoiler">
+<p><strong>Spoiler:</strong> A band along Turkmenistan’s Caspian coast stands out by up to +52&nbsp;ppb, and it survived three attempts to explain it away. What it can’t tell you: how much, or who.</p>
 </div>
+<figure class="m-hero column-page figure" id="hero" aria-labelledby="hero-cap">
+  <div class="hero-stage" id="hero-stage">
+    <div class="hero-poster" id="hero-poster">
+      <picture class="poster-light">
+        <source media="(max-width: 599.98px)" srcset="../images/methane/hero-3d-tall-light.webp" width="674" height="1016">
+        <img src="../images/methane/hero-3d-wide-light.webp" width="1383" height="822" loading="lazy" decoding="async" alt="" class="figure-img">
+      </picture>
+      <picture class="poster-dark">
+        <source media="(max-width: 599.98px)" srcset="../images/methane/hero-3d-tall-dark.webp" width="674" height="1016">
+        <img src="../images/methane/hero-3d-wide-dark.webp" width="1383" height="822" loading="lazy" decoding="async" alt="" class="figure-img">
+      </picture>
+    </div>
+    <div class="hero-map" id="hero-map" hidden=""></div>
+    <p class="hero-status" id="hero-status" role="status"></p>
+    <p class="viz-tag map-tag"><a href="#credits">Map: data and credits</a></p>
+  </div>
+  <div class="hero-bar">
+    <div class="hero-buttons">
+      <button type="button" class="m-btn primary" id="hero-explore" aria-controls="hero-map">Tilt and turn in 3D</button>
+      <button type="button" class="m-btn" id="hero-fly" aria-controls="hero-map">Fly along the coast</button>
+    </div>
+    <div class="hero-legend" id="hero-legend"></div>
+  </div>
+  <figcaption id="hero-cap">Mean methane column, 2023–2025, against the regional median, over the terrain (height ×2).</figcaption>
+  <p class="visually-hidden">A 3D view of western Turkmenistan from the Caspian Sea. Cells above the regional median, in orange and red, form a band along the low coastal plain south-east of Turkmenbashi; higher ground inland reads below the median, in blue.</p>
+</figure>
+<div class="m-lede">
+<p>Sentinel-5P measures methane over almost the whole planet every day. Researchers call western Turkmenistan one of the world’s largest methane hotspot regions. Can you see it yourself with free data?</p>
+</div>
+<div id="signal" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">Signal from noise</span></p>
+<p>A month gives each cell only 4 to 23 valid readings on average. Three years give the median cell 369, and a band appears.</p>
+</div>
+<div class="m-fig">
+<figure class="m-chart figure" id="bars-fig" aria-labelledby="bars-cap">
+  <p class="m-chart-title" id="bars-cap">Valid readings per cell, each month</p>
+  <div class="m-chart-body" id="bars"></div>
+  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="bars-table"></div></details>
+  <p class="m-placeholder" id="slider-placeholder">Coming next: a slider that averages 1 to 36 monthly maps.</p>
+</figure>
+</div>
+</div>
+<div id="finding" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">The finding</span></p>
+<p><span class="m-hero-figure">+52 ppb</span></p>
+<p>That’s the band’s peak above the regional median of 1,938&nbsp;ppb: about 2.7% more methane, averaged over the whole column of air.</p>
+</div>
+<div class="m-fig">
+<figure class="m-map figure" aria-labelledby="map-finding-cap">
+  <div class="m-legend" id="legend-finding"></div>
+  <div class="gm-host" id="map-finding" role="img" aria-label="Map of the 0.05-degree cells over western Turkmenistan, coloured by their difference from the regional median. A band of cells above +20 ppb runs along the Caspian coastal plain from south-east of Turkmenbashi to the southern edge; the ringed peak cell is +52.2 ppb."></div>
+  <figcaption id="map-finding-cap">Each square is a 0.05° cell. Ringed: the peak.</figcaption>
+</figure>
+</div>
+</div>
+<div id="terrain" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">Suspect 1: terrain</span></p>
+<p>High ground reads low: its column holds less lower air and more methane-poor upper air (ρ&nbsp;=&nbsp;−0.81). Yet on low ground only, coastal cells sit at +10.6&nbsp;ppb and inland ones at −0.3.</p>
+<p><span class="verdict survives">Survives</span></p>
+</div>
+<div class="m-fig">
+<figure class="m-chart figure" aria-labelledby="scatter-cap">
+  <div class="m-controls">
+    <button type="button" class="m-switch" id="scatter-toggle" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Low-lying land only (below 100&nbsp;m)</button>
+  </div>
+  <div class="m-legend" id="scatter-legend"></div>
+  <div class="m-chart-body" id="scatter" role="img" aria-label="Scatter plot of each kept cell's anomaly against its elevation. Anomalies fall as elevation rises. Among land cells below 100 m, the coastal ones sit higher than the inland ones."></div>
+  <figcaption id="scatter-cap">One dot per kept cell. Elevations: open terrain tiles; ρ and medians: the repo's SRTM run.</figcaption>
+  <details class="m-table"><summary>The numbers as a table</summary>
+    <div class="m-table-body">
+      
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Cells</th>
+<th data-quarto-table-cell-role="th" scope="col">Median elevation</th>
+<th data-quarto-table-cell-role="th" scope="col">Median anomaly</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Land below 100&nbsp;m, within 50&nbsp;km of the sea</th>
+<td>−11&nbsp;m</td>
+<td>+10.6&nbsp;ppb</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Land below 100&nbsp;m, further inland</th>
+<td>31&nbsp;m</td>
+<td>−0.3&nbsp;ppb</td>
+</tr>
+</tbody>
+</table>
 
-
+      <p>Across all 2,500 kept cells: Spearman ρ = −0.81, Pearson r = −0.61 (SRTM).</p>
+    </div>
+  </details>
+</figure>
+</div>
+</div>
+<div id="coastline" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">Suspect 2: the coastline</span></p>
+<p>Readings over water and part-water cells can mislead. Keep land cells only: the band stays, and the peak, +53.6&nbsp;ppb, is in the same cell.</p>
+<p><span class="verdict survives">Survives</span></p>
+</div>
+<div class="m-fig">
+<figure class="m-map figure" aria-labelledby="map-swipe-cap">
+  <div class="m-legend" id="legend-swipe"></div>
+  <div class="gm-host swipe" id="map-swipe" role="img" aria-label="Two versions of the anomaly map side by side, split by a slider: all kept cells, and only cells that are at least 90% land. The coastal band appears in both, with the peak in the same cell: +52.2 ppb on the full map, +53.6 ppb on the land-only map."></div>
+  <div class="swipe-row">
+    <span aria-hidden="true">Full map</span>
+    <input type="range" class="swipe-range" id="swipe-range" min="0" max="100" step="1" value="50" aria-label="Swipe between the full map, on the left, and the land-only map, on the right" aria-valuetext="Divider at the middle">
+    <span aria-hidden="true">Land only</span>
+  </div>
+  <figcaption id="map-swipe-cap">Left of the line: all kept cells; right: cells at least 90% land.</figcaption>
+</figure>
+</div>
+</div>
+<div id="blind-spots" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">Suspect 3: blind spots</span></p>
+<p>Rough terrain and water fail the quality filter, so some places have almost no readings. I masked them rather than guess.</p>
+<p><span class="verdict accounted">Accounted for</span></p>
+</div>
+<div class="m-fig">
+<figure class="m-map figure" aria-labelledby="map-cover-cap">
+  <div class="m-controls">
+    <button type="button" class="m-switch" id="cover-toggle" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Show data coverage</button>
+  </div>
+  <div class="m-legend" id="legend-cover"></div>
+  <div class="gm-host" id="map-cover" role="img" aria-label="The anomaly map with its masked cells hatched: most of the Caspian Sea and a strip over the Great Balkhan range north of Balkanabat. With data coverage switched on, the map shows the number of valid readings per cell: a few over the sea and the Great Balkhan range, several hundred over most land."></div>
+  <figcaption id="map-cover-cap">Masked: cells with under a quarter of the median cell's 369 readings.</figcaption>
+</figure>
+</div>
+</div>
+<div id="context" class="m-step m-quiet">
+<p><span class="eyebrow">Context</span></p>
+<p>The band is consistent with oil and gas production areas, and coincides with the highest density of point sources found by <a href="https://doi.org/10.1021/acs.est.1c04873">Irakulis-Loitxate et&nbsp;al.&nbsp;(2022)</a>. That’s a coincidence of place, not proof of source.</p>
+</div>
+<div id="rising" class="m-step">
+<div class="m-text">
+<p><span class="eyebrow">The whole region is rising</span></p>
+<p>The regional average rose about 24&nbsp;ppb in two years. Not a trend estimate: it mixes the global rise, the seasons and which cells had data.</p>
+</div>
+<div class="m-fig">
+<figure class="m-chart figure" aria-labelledby="steps-cap">
+  <p class="m-chart-title" id="steps-cap">Regional mean methane column, ppb</p>
+  <div class="m-legend" id="steps-legend"></div>
+  <div class="m-chart-body" id="steps"></div>
+  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="steps-table"></div></details>
+</figure>
+</div>
+</div>
+<section class="m-cant" id="limits" aria-labelledby="limits-h">
+  <p class="eyebrow" id="limits-h">What it can't tell you</p>
+  <ul class="cant-cards">
+    <li><span class="cant-k">How much</span><span>No emission rates: that needs wind data and a mass balance or inversion.</span></li>
+    <li><span class="cant-k">Who</span><span>No source attribution: that needs high-resolution imagery.</span></li>
+    <li><span class="cant-k">Single plumes</span><span>Pixels about 7&nbsp;×&nbsp;5.5&nbsp;km dilute plumes that are usually tens to hundreds of metres wide.</span></li>
+  </ul>
 </section>
 
+<section class="m-next" id="next" aria-labelledby="next-h">
+  <p class="eyebrow" id="next-h">Next: Part 2</p>
+  <p>Find single plumes with high-resolution satellites such as Sentinel-2, whose pixels are tens of metres across.</p>
+</section>
+
+<section class="m-footer" aria-label="About this page">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Python</li><li>Earth Engine API</li><li>TROPOMI bias-corrected XCH4</li><li>QA filtering</li><li>0.05° grid</li><li>pytest</li><li>Docker</li><li>GitHub Actions CI</li><li>MapLibre 3D terrain</li><li>Canvas and SVG</li>
+    </ul>
+  </div>
+  <details class="notes" id="notes">
+    <summary>Notes for the curious</summary>
+    <div class="notes-body">
+<p><strong>What was measured.</strong> <a href="https://sentinels.copernicus.eu/web/sentinel/missions/sentinel-5p">TROPOMI</a>, the spectrometer on Sentinel-5P, measures sunlight reflected in the shortwave infrared, where methane absorbs. The retrieval gives XCH4, the column-averaged dry-air mole fraction of methane: the average methane concentration in the whole column of air, in parts per billion (ppb). The pixels are about 7 × 5.5&nbsp;km at nadir (<a href="https://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane">7.0 × 5.5&nbsp;km across × along track since 6 August 2019</a>).</p>
+<p><strong>Method.</strong> The <a href="https://github.com/JackPhilpott/methane-s5p-explorer">methane-s5p-explorer</a> scripts read Earth Engine’s Level 3 product (<code>COPERNICUS/S5P/OFFL/L3_CH4</code>, retrievals with a quality value of at least 0.5) and its albedo-bias-corrected band, for January 2023 to December 2025 over 52.5–55.5°E, 37.5–40.5°N. They average every valid retrieval on a 0.05° grid, count how many went into each cell, leave out cells with fewer than 25% of the median cell’s count, and subtract the median of the rest (1,938.3&nbsp;ppb). The peak cell, at 39.475°N, 53.675°E, is +52.2&nbsp;ppb.</p>
+<p><strong>The counting caveat.</strong> 1,100 of the 3,600 cells had fewer than 92.2 valid retrievals, a quarter of the median cell’s 369. 1,040 of them are at least 90% water. Counts are taken on the 0.05° grid, where a retrieval that covers only part of a cell counts once, so they run somewhat higher than counts at the product’s 0.01° resolution, most of all next to masked areas.</p>
+<p><strong>The three checks.</strong> <em>Terrain:</em> across the 2,500 kept cells the anomaly falls with SRTM elevation (Spearman ρ = −0.81, Pearson r = −0.61). Land cells below 100&nbsp;m within 50&nbsp;km of the sea have a median anomaly of +10.6&nbsp;ppb (median elevation −11&nbsp;m), against −0.3&nbsp;ppb further inland (31&nbsp;m). <em>Coastline:</em> recomputed over cells at least 90% land, the map keeps 2,227 of the 2,500 cells and peaks at +53.6&nbsp;ppb in the same cell; 198 cells stay above +20&nbsp;ppb, against 297 on the full map. <em>Blind spots:</em> the hatched strip north of Balkanabat is the Great Balkhan range: its 24 cells have a median of 7 valid retrievals, and 16 are masked.</p>
+<p><strong>The annual means.</strong> Each is the mean of that year’s 12 monthly values, and each monthly value is the mean XCH4 over the same kept cells as the map: 1,922.9&nbsp;ppb in 2023, 1,939.9 in 2024 and 1,946.5 in 2025. The monthly mean ranged from 1,908.4&nbsp;ppb (February 2023) to 1,968.1&nbsp;ppb (August 2025).</p>
+<p><strong>Elevation on this page.</strong> The repo’s elevations come from SRTM in Earth Engine and are not among its saved outputs. The scatter’s dots use cell averages from the open AWS Terrain Tiles (SRTM over land at the zoom used), and the 3D map uses the same tiles. The statistics quoted are the repo’s.</p>
+<p><strong>Limitations.</strong> This is a column enhancement relative to the regional median, not an emission estimate or a source attribution. A cell above the median may be near a source, but it can also reflect wind carrying methane in or out, retrieval artefacts, or the choice of box. Quality filtering is a coarse screen: single overpasses can show stripes of erroneous values, and averaging dilutes them but does not remove errors that repeat. The albedo correction removes most, not all, of the surface-brightness bias, and dust can bias XCH4 too. The three years span five processor versions (2.4.0 to 2.9.1). The full list is in the <a href="https://github.com/JackPhilpott/methane-s5p-explorer#limitations">repo’s limitations</a>.</p>
+<p><strong>Sources.</strong> Irakulis-Loitxate, I., Guanter, L., Maasakkers, J. D., Zavala-Araiza, D. and Aben, I. (2022). Satellites detect abatable super-emissions in one of the world’s largest methane hotspot regions. <em>Environmental Science &amp; Technology</em>, 56(4), 2143–2152. <a href="https://doi.org/10.1021/acs.est.1c04873">doi:10.1021/acs.est.1c04873</a>. Lorente, A. et al.&nbsp;(2021). Methane retrieved from TROPOMI: improvement of the data product and validation of the first 2 years of measurements. <em>Atmospheric Measurement Techniques</em>, 14(1), 665–684. <a href="https://doi.org/10.5194/amt-14-665-2021">doi:10.5194/amt-14-665-2021</a>.</p>
+<p><strong>Code.</strong> <a href="https://github.com/JackPhilpott/methane-s5p-explorer">methane-s5p-explorer</a>: the scripts, tests, Docker image, CI and the <a href="https://jackphilpott.github.io/methane-s5p-explorer/map.html">full-screen 2D map</a>.</p>
+    </div>
+  </details>
+  <details class="notes credits" id="credits">
+    <summary>Data and credits</summary>
+    <div class="notes-body">
+<p><strong>Methane.</strong> Sentinel-5P TROPOMI Level 3 offline product via Google Earth Engine, produced by the European Union/ESA/Copernicus, under the <a href="https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice">Copernicus Sentinel Data Terms and Conditions</a>. The maps and charts contain modified Copernicus Sentinel data 2023–2025, from the committed outputs of <a href="https://github.com/JackPhilpott/methane-s5p-explorer">methane-s5p-explorer</a>. Its land fractions use the MODIS land/water mask MOD44W v6 (NASA LP DAAC, <a href="https://doi.org/10.5067/MODIS/MOD44W.006">doi:10.5067/MODIS/MOD44W.006</a>).</p>
+<p><strong>Terrain.</strong> <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> on the Registry of Open Data on AWS, in Terrarium format, from Mapzen’s <a href="https://github.com/tilezen/joerd">joerd</a> (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">attribution</a>): SRTM and GMTED2010 terrain data courtesy of the U.S. Geological Survey; ETOPO1 global terrain data, U.S. National Oceanic and Atmospheric Administration. Used for the 3D map’s relief and the scatter’s elevations. No account or key.</p>
+<p><strong>Coastline and borders.</strong> Made with <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> 10&nbsp;m coastline and land boundary lines, v5.1.2 (public domain), as clipped for the explorer’s own map. Borders are not an endorsement of any boundary.</p>
+<p><strong>Code.</strong> <a href="https://github.com/maplibre/maplibre-gl-js">MapLibre GL JS</a> 6.23.0 (BSD-3-Clause), loaded from jsDelivr only when the 3D map is opened. Colours, legends and tooltips use this site’s house style. The page’s data file is built by <code>_scripts/build_methane_data.py</code> in this site’s repository.</p>
+    </div>
+  </details>
+</section>
+
+<div class="next-link">
+  <a href="index.html">← All work</a>
+  <a href="https://github.com/JackPhilpott/methane-s5p-explorer">The code on GitHub →</a>
+</div>
+
+<script type="module" src="methane/methane.js"></script>
+
+
+
 </main> <!-- /main -->
+<script>
+// Accessibility fix for markup Quarto generates, on every page: a navbar icon beside visible
+// text (the "CV" link) is decorative, but Quarto marks it role="img" with no name.
+document.querySelectorAll('.navbar a i.bi[role="img"]').forEach((icon) => {
+  if (icon.closest('a').textContent.trim()) {
+    icon.removeAttribute('role');
+    icon.setAttribute('aria-hidden', 'true');
+  }
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

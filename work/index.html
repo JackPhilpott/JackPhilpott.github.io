@@ -26,6 +26,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -46,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-9dbb7984bbc5de9583082d7c45a81538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-20edb7db21bb4e5f9215c0b8ae9c6b52.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3362599f13592c34041d46ed9874de04.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -89,42 +90,19 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <meta property="og:title" content="Work – Jack Philpott">
 <meta property="og:description" content="GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing.">
-<meta property="og:image" content="https://jackphilpott.github.io/images/og_card.jpg">
+<meta property="og:image" content="https://jackphilpott.github.io/images/og/work/index.jpg">
 <meta property="og:site_name" content="Jack Philpott">
 <meta property="og:image:height" content="627">
 <meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Preview card for “Work”: thumbnails of nine items from the Work gallery.">
+<meta name="twitter:title" content="Work – Jack Philpott">
+<meta name="twitter:description" content="GIS and data specialist for humanitarian research: household surveys, geospatial analysis and remote sensing.">
+<meta name="twitter:image" content="https://jackphilpott.github.io/images/og/work/index.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Preview card for “Work”: thumbnails of nine items from the Work gallery.">
 </head>
 
 <body class="nav-fixed page-work quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -361,7 +339,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-unnumbered"><div class="category" data-category="Q2FzZSUyMHN0dWR5">Case study</div><div class="category" data-category="Q29kZQ==">Code</div><div class="category" data-category="RGFzaGJvYXJk">Dashboard</div><div class="category" data-category="RXZhbHVhdGlvbg==">Evaluation</div><div class="category" data-category="TWFw">Map</div><div class="category" data-category="UmVtb3RlJTIwc2Vuc2luZw==">Remote sensing</div><div class="category" data-category="UmVwb3J0">Report</div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-unnumbered"><div class="category" data-category="Q2FzZSUyMHN0dWR5">Case study</div><div class="category" data-category="Q29kZQ==">Code</div><div class="category" data-category="RGFzaGJvYXJk">Dashboard</div><div class="category" data-category="RU8lMjAlMjYlMjBjbGltYXRl">EO &amp; climate</div><div class="category" data-category="RXZhbHVhdGlvbg==">Evaluation</div><div class="category" data-category="SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">IM &amp; displacement</div><div class="category" data-category="TWFw">Map</div><div class="category" data-category="UmVwb3J0">Report</div><div class="category" data-category="U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">Surveys &amp; statistics</div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
@@ -386,31 +364,105 @@ window.Quarto = {
 
 
 <p>Case studies, maps, reports, dashboards and code. Most items were published by IMPACT Initiatives (REACH) and FAO as team work; I produced or contributed to each.</p>
-<div class="type-filter" role="group" aria-label="Filter work by type">
-  <button type="button" data-cat="" aria-pressed="true">All</button>
-  <button type="button" data-cat="Case study" aria-pressed="false">Case studies</button>
-  <button type="button" data-cat="Map" aria-pressed="false">Maps</button>
-  <button type="button" data-cat="Report" aria-pressed="false">Reports</button>
-  <button type="button" data-cat="Dashboard" aria-pressed="false">Dashboards</button>
-  <button type="button" data-cat="Code" aria-pressed="false">Code</button>
+<div class="work-filters">
+  <div class="type-filter" role="group" aria-labelledby="filter-type-label">
+    <span class="filter-label" id="filter-type-label">Type</span>
+    <button type="button" data-group="type" data-cat="" aria-pressed="true">All types</button>
+    <button type="button" data-group="type" data-cat="Case study" aria-pressed="false">Case studies</button>
+    <button type="button" data-group="type" data-cat="Map" aria-pressed="false">Maps</button>
+    <button type="button" data-group="type" data-cat="Report" aria-pressed="false">Reports</button>
+    <button type="button" data-group="type" data-cat="Dashboard" aria-pressed="false">Dashboards</button>
+    <button type="button" data-group="type" data-cat="Code" aria-pressed="false">Code</button>
+  </div>
+  <div class="type-filter" role="group" aria-labelledby="filter-topic-label">
+    <span class="filter-label" id="filter-topic-label">Topic</span>
+    <button type="button" data-group="topic" data-cat="" aria-pressed="true">All topics</button>
+    <button type="button" data-group="topic" data-cat="IM &amp; displacement" aria-pressed="false">IM &amp; displacement</button>
+    <button type="button" data-group="topic" data-cat="EO &amp; climate" aria-pressed="false">EO &amp; climate</button>
+    <button type="button" data-group="topic" data-cat="Surveys &amp; statistics" aria-pressed="false">Surveys &amp; statistics</button>
+    <button type="button" data-group="topic" data-cat="Evaluation" aria-pressed="false">Evaluation</button>
+  </div>
+  <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
 </div>
 <script>
+// Type and topic filters. Both are categories in items.yml; a topic is a category named by a
+// topic button. The two combine (type AND topic). The address keeps the choice:
+// work/#category=Map&topic=EO%20%26%20climate (#category= alone still works, as before).
 (function () {
-  const buttons = Array.from(document.querySelectorAll('.type-filter button'));
-  const mark = (cat) => buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+  const buttons = Array.from(document.querySelectorAll('.work-filters button'));
+  const topics = buttons.filter(b => b.dataset.group === 'topic' && b.dataset.cat).map(b => b.dataset.cat);
+  const state = { type: '', topic: '' };
+  const status = document.getElementById('filter-status');
+  const list = () => (window['quarto-listings'] || {})['listing-work'];
+  const catsOf = (item) => {
+    const v = item.values().categories;
+    return v ? decodeURIComponent(atob(v)).split(',') : [];
+  };
+  function apply(push) {
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === state[b.dataset.group])));
+    const l = list();
+    if (l) {
+      if (!state.type && !state.topic) l.filter();
+      else l.filter(item => {
+        const c = catsOf(item);
+        return (!state.type || c.includes(state.type)) && (!state.topic || c.includes(state.topic));
+      });
+      const n = l.visibleItems.length, all = l.items.length;
+      status.textContent = (state.type || state.topic) ? `Showing ${n} of ${all} items` : '';
+    }
+    if (push) {
+      const parts = [];
+      if (state.type) parts.push('category=' + encodeURIComponent(state.type));
+      if (state.topic) parts.push('topic=' + encodeURIComponent(state.topic));
+      history.pushState(null, '', parts.length ? '#' + parts.join('&') : location.pathname + location.search);
+    }
+  }
+  function readHash() {
+    state.type = ''; state.topic = '';
+    location.hash.slice(1).split('&').forEach(kv => {
+      const [k, v] = kv.split('=');
+      if (v === undefined) return;
+      const val = decodeURIComponent(v);
+      if (k === 'topic' || (k === 'category' && topics.includes(val))) state.topic = val;
+      else if (k === 'category') state.type = val;
+    });
+  }
   buttons.forEach(b => b.addEventListener('click', () => {
-    const cat = b.dataset.cat;
-    if (window.quartoListingCategory) window.quartoListingCategory(btoa(encodeURIComponent(cat)));
-    mark(cat);
+    state[b.dataset.group] = b.dataset.cat;
+    apply(true);
   }));
-  // Reflect a category already in the address (e.g. work/#category=Map)
-  const m = decodeURIComponent(location.hash).match(/category=([^&]*)/);
-  if (m) mark(decodeURIComponent(m[1]));
+  // Category tags on the cards: route them to the matching group instead of Quarto's single filter.
+  window.quartoListingCategory = (b64) => {
+    const cat = decodeURIComponent(atob(b64));
+    state[topics.includes(cat) ? 'topic' : 'type'] = cat;
+    apply(true);
+  };
+  // Run after Quarto's listing has been built and has applied the address.
+  const prev = window['quarto-listing-loaded'];
+  window['quarto-listing-loaded'] = function () {
+    if (prev) prev.apply(this, arguments);
+    readHash(); apply(false);
+  };
+  window.addEventListener('hashchange', () => { readHash(); apply(false); });
+  window.addEventListener('popstate', () => { readHash(); apply(false); });
+  readHash(); apply(false);
+  // Once the page has loaded: the card images are decorative (each card's link text is its
+  // title), but Quarto leaves out an empty image-alt, so give them alt=""; and the card titles are
+  // h5 under the page's h1, so make them h2 to keep the heading levels in order.
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('#listing-work img.card-img:not([alt])').forEach(i => i.setAttribute('alt', ''));
+    document.querySelectorAll('#listing-work h5.card-title').forEach(h => {
+      const h2 = document.createElement('h2');
+      h2.className = h.className;
+      h2.innerHTML = h.innerHTML;
+      h.replaceWith(h2);
+    });
+  });
 })();
 </script>
 <div id="listing-work" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="Q2FzZSUyMHN0dWR5" data-listing-file-modified-sort="1797679214392" data-listing-reading-time-sort="2" data-listing-word-count-sort="381">
+<div class="g-col-1" data-index="0" data-categories="Q2FzZSUyMHN0dWR5JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3MlMkNJTSUyMCUyNiUyMGRpc3BsYWNlbWVudA==" data-listing-file-modified-sort="1797681645411" data-listing-reading-time-sort="2" data-listing-word-count-sort="381">
 <a href="../work/nigeria-msna.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -427,6 +479,10 @@ IMPACT Initiatives (REACH) · Nigeria · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FzZSUyMHN0dWR5'); return false;">Case study</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Sampling, daily monitoring and automated cleaning for the 2026 northern Nigeria MSNA, with 20+ partners.</p>
@@ -434,7 +490,7 @@ IMPACT Initiatives (REACH) · Nigeria · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="Q2FzZSUyMHN0dWR5" data-listing-file-modified-sort="1797679214392" data-listing-reading-time-sort="2" data-listing-word-count-sort="357">
+<div class="g-col-1" data-index="1" data-categories="Q2FzZSUyMHN0dWR5JTJDRU8lMjAlMjYlMjBjbGltYXRl" data-listing-file-modified-sort="1797681645411" data-listing-reading-time-sort="2" data-listing-word-count-sort="357">
 <a href="../work/south-sudan-climate.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -451,6 +507,8 @@ IMPACT Initiatives (REACH) · South Sudan · late 2019 – 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FzZSUyMHN0dWR5'); return false;">Case study</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>A Google Earth Engine monitoring system run for more than two years and checked on the ground.</p>
@@ -458,7 +516,7 @@ IMPACT Initiatives (REACH) · South Sudan · late 2019 – 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="RXZhbHVhdGlvbiUyQ1JlbW90ZSUyMHNlbnNpbmc=" data-listing-file-modified-sort="1797679214392" data-listing-reading-time-sort="13" data-listing-word-count-sort="2537">
+<div class="g-col-1" data-index="2" data-categories="RXZhbHVhdGlvbiUyQ0VPJTIwJTI2JTIwY2xpbWF0ZQ==" data-listing-file-modified-sort="1797681645411" data-listing-reading-time-sort="13" data-listing-word-count-sort="2537">
 <a href="../work/south-sudan-monitoring-review.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -475,7 +533,7 @@ Self-review · South Sudan · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('RXZhbHVhdGlvbg=='); return false;">Evaluation</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('UmVtb3RlJTIwc2Vuc2luZw=='); return false;">Remote sensing</div>
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
 
 </div>
 <div class="card-text listing-description">
@@ -484,7 +542,7 @@ Self-review · South Sudan · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="RGFzaGJvYXJk">
+<div class="g-col-1" data-index="3" data-categories="RGFzaGJvYXJkJTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://jackphilpott.shinyapps.io/msna-monitoring/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -501,6 +559,8 @@ Public demo · Nigeria · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGFzaGJvYXJk'); return false;">Dashboard</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>The dashboard used on the 2026 Nigeria MSNA, running on synthetic data. R Shiny.</p>
@@ -508,7 +568,7 @@ Public demo · Nigeria · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="4" data-categories="UmVwb3J0JTJDRU8lMjAlMjYlMjBjbGltYXRl">
 <a href="https://openknowledge.fao.org/items/b3f21d6d-bd6d-4e66-b8ca-63ce376560b5" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -525,6 +585,8 @@ FAO · Global · 2023
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>FAO’s global assessment of livestock emissions and mitigation options. I contributed GLEAM emissions analysis.</p>
@@ -532,7 +594,7 @@ FAO · Global · 2023
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="RGFzaGJvYXJk">
+<div class="g-col-1" data-index="5" data-categories="RGFzaGJvYXJkJTJDRU8lMjAlMjYlMjBjbGltYXRl">
 <a href="https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -549,6 +611,8 @@ FAO · Global · 2023–24
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGFzaGJvYXJk'); return false;">Dashboard</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>FAO’s public dashboard of livestock emissions results, which I built in R Shiny.</p>
@@ -556,7 +620,7 @@ FAO · Global · 2023–24
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="6" data-categories="TWFw">
+<div class="g-col-1" data-index="6" data-categories="TWFwJTJDRU8lMjAlMjYlMjBjbGltYXRl">
 <a href="https://repository.impact-initiatives.org/document/impact/c24a7620/REACH_SSD_Map_SMI_FloodFrequency2019_20_21_31JAN2022_A4-2.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -573,6 +637,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>How often each area flooded in 2019, 2020 and 2021, from VIIRS data analysed by UNOSAT. Shocks Monitoring Index.</p>
@@ -580,7 +646,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="7" data-categories="TWFw">
+<div class="g-col-1" data-index="7" data-categories="TWFwJTJDRU8lMjAlMjYlMjBjbGltYXRl">
 <a href="https://repository.impact-initiatives.org/document/impact/7deca445/REACH_SSD_Map_SMI_Eastern_Equatoria_Drought_JAN2022_A4.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -597,6 +663,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Drought severity mapping for Eastern Equatoria. Shocks Monitoring Index.</p>
@@ -604,7 +672,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="8" data-categories="TWFw">
+<div class="g-col-1" data-index="8" data-categories="TWFwJTJDRU8lMjAlMjYlMjBjbGltYXRl">
 <a href="https://repository.impact-initiatives.org/document/impact/13389b24/REACH_SSD_Map_Flood_Exposure_Bentiu_Rubkona_2019_2022.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -621,6 +689,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Flood exposure of infrastructure in Bentiu and Rubkona, 2019–2022.</p>
@@ -628,7 +698,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="9" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="9" data-categories="UmVwb3J0JTJDRU8lMjAlMjYlMjBjbGltYXRlJTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://repository.impact-initiatives.org/document/impact/3343d281/REACH_SSD_Profile_NBeG-Climate-Impact-Displacement_26Mar2021.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -645,6 +715,10 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Profile of climate impacts and displacement in Northern Bahr el Ghazal.</p>
@@ -652,7 +726,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="10" data-categories="TWFw">
+<div class="g-col-1" data-index="10" data-categories="TWFwJTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://repository.impact-initiatives.org/document/impact/d1fd7034/REACH_SSD_CountryRefMap_April2021_A0L.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -669,6 +743,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>The mission’s A0 country reference map.</p>
@@ -676,7 +752,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="11" data-categories="TWFw">
+<div class="g-col-1" data-index="11" data-categories="TWFwJTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://repository.impact-initiatives.org/document/impact/b6d0315b/REACH_SSD_WASH_Infra-IkotosTown_Infrastructure-Tyeps_November2021.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -693,6 +769,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Water, sanitation and hygiene infrastructure in Ikotos Town, mapped by type.</p>
@@ -700,7 +778,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="12" data-categories="TWFw">
+<div class="g-col-1" data-index="12" data-categories="TWFwJTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://repository.impact-initiatives.org/document/impact/1a683778/REACH_SSD_Map_AoK_Juba_City_Inter-Sectoral_Vulnerabilities_Participatory_05MAY2020_A2.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -717,6 +795,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2020
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Participatory mapping of inter-sectoral vulnerabilities across Juba City.</p>
@@ -724,7 +804,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2020
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="13" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="13" data-categories="UmVwb3J0JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://repository.impact-initiatives.org/document/impact/aea48452/REACH_SSD_Factsheet_Assessment-of-Hard-to-Reach-Areas-FSL_May2022-1.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -741,6 +821,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Monthly food security and livelihoods factsheet for hard-to-reach areas.</p>
@@ -748,7 +830,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="14" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="14" data-categories="UmVwb3J0JTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://repository.impact-initiatives.org/document/impact/f8a1e920/REACH_SDD_Factsheet_Akobo_PRM_May-2022.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -765,6 +847,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Arrivals, departures and cross-border returns from port and road monitoring.</p>
@@ -772,7 +856,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="15" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="15" data-categories="UmVwb3J0JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://repository.impact-initiatives.org/document/impact/0aeaed59/SSD_JMMI_Factsheet_February_2022.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -789,6 +873,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Monthly prices and market functionality across South Sudan.</p>
@@ -796,7 +882,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2022
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="16" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="16" data-categories="UmVwb3J0JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3MlMkNJTSUyMCUyNiUyMGRpc3BsYWNlbWVudA==">
 <a href="https://repository.impact-initiatives.org/document/impact/1853a2e8/REACH_SSD_Brief_Rapid_Assessment_Canal-Pigi_Oct2021.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -813,6 +899,10 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>A rapid multi-sector assessment brief.</p>
@@ -820,7 +910,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="17" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="17" data-categories="UmVwb3J0JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://repository.impact-initiatives.org/document/impact/defd2bf3/REACH_SSD_Raja_Rapid-Market-Assessment_Aug2021_final.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -837,6 +927,8 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Rapid assessment of markets in Raja.</p>
@@ -844,7 +936,7 @@ IMPACT Initiatives (REACH) · South Sudan · 2021
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="18" data-categories="UmVwb3J0">
+<div class="g-col-1" data-index="18" data-categories="UmVwb3J0JTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://repository.impact-initiatives.org/document/impact/96938933/AoKN-FINAL.pdf" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -861,6 +953,8 @@ IMPACT Initiatives (REACH) · South Sudan
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVwb3J0'); return false;">Report</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Settlement-level needs in hard-to-reach areas from key informants.</p>
@@ -868,7 +962,7 @@ IMPACT Initiatives (REACH) · South Sudan
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="19" data-categories="RGFzaGJvYXJk">
+<div class="g-col-1" data-index="19" data-categories="RGFzaGJvYXJkJTJDU3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M=">
 <a href="https://dashboards.impact-initiatives.org/ssd/jmmi/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -885,6 +979,8 @@ IMPACT Initiatives (REACH) · South Sudan
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGFzaGJvYXJk'); return false;">Dashboard</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Market monitoring dashboard for South Sudan. R Shiny.</p>
@@ -892,7 +988,7 @@ IMPACT Initiatives (REACH) · South Sudan
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="20" data-categories="RGFzaGJvYXJk">
+<div class="g-col-1" data-index="20" data-categories="RGFzaGJvYXJkJTJDSU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ=">
 <a href="https://dashboards.impact-initiatives.org/ssd/ints/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -909,6 +1005,8 @@ IMPACT Initiatives (REACH) · South Sudan
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGFzaGJvYXJk'); return false;">Dashboard</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('SU0lMjAlMjYlMjBkaXNwbGFjZW1lbnQ='); return false;">IM &amp; displacement</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Multi-sector needs tracking for South Sudan. Tableau.</p>
@@ -916,7 +1014,7 @@ IMPACT Initiatives (REACH) · South Sudan
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="21" data-categories="Q29kZQ==">
+<div class="g-col-1" data-index="21" data-categories="Q29kZSUyQ1N1cnZleXMlMjAlMjYlMjBzdGF0aXN0aWNz">
 <a href="https://github.com/JackPhilpott/msna-pipeline" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -933,6 +1031,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q29kZQ=='); return false;">Code</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>How the MSNA stages fit together, and how the public versions are built and checked.</p>
@@ -940,7 +1040,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="22" data-categories="Q29kZQ==">
+<div class="g-col-1" data-index="22" data-categories="Q29kZSUyQ1N1cnZleXMlMjAlMjYlMjBzdGF0aXN0aWNz">
 <a href="https://github.com/JackPhilpott/msna-sampling" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -957,6 +1057,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q29kZQ=='); return false;">Code</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Two-stage cluster sampling with resampling when clusters are unreachable.</p>
@@ -964,7 +1066,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="23" data-categories="Q29kZQ==">
+<div class="g-col-1" data-index="23" data-categories="Q29kZSUyQ1N1cnZleXMlMjAlMjYlMjBzdGF0aXN0aWNz">
 <a href="https://github.com/JackPhilpott/msna-monitoring" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -981,6 +1083,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q29kZQ=='); return false;">Code</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Field monitoring, cleaning checks with planted errors, and a Shiny dashboard.</p>
@@ -988,7 +1092,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="24" data-categories="Q29kZSUyQ01hcA==" data-listing-file-modified-sort="1797679214392" data-listing-reading-time-sort="1" data-listing-word-count-sort="161">
+<div class="g-col-1" data-index="24" data-categories="Q29kZSUyQ01hcCUyQ0VPJTIwJTI2JTIwY2xpbWF0ZQ==" data-listing-file-modified-sort="1797681645411" data-listing-reading-time-sort="11" data-listing-word-count-sort="2008">
 <a href="../work/methane-s5p.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -1007,6 +1111,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Sentinel-5P methane over western Turkmenistan, 2023–2025, with the Earth Engine Python API.</p>
@@ -1014,7 +1120,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="25" data-categories="Q29kZSUyQ01hcA==" data-listing-file-modified-sort="1797679214392" data-listing-reading-time-sort="1" data-listing-word-count-sort="181">
+<div class="g-col-1" data-index="25" data-categories="Q29kZSUyQ01hcCUyQ0VPJTIwJTI2JTIwY2xpbWF0ZQ==" data-listing-file-modified-sort="1797681645411" data-listing-reading-time-sort="1" data-listing-word-count-sort="181">
 <a href="../work/flood-drought-monitor.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -1033,6 +1139,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Monthly rainfall, vegetation and open-water indicators for South Sudan’s 79 counties, 2019–2025: an open-data rebuild of a system I ran at REACH.</p>
@@ -1040,7 +1148,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="26" data-categories="Q29kZSUyQ01hcA==" data-listing-file-modified-sort="1797679214393" data-listing-reading-time-sort="2" data-listing-word-count-sort="247">
+<div class="g-col-1" data-index="26" data-categories="Q29kZSUyQ01hcCUyQ0VPJTIwJTI2JTIwY2xpbWF0ZQ==" data-listing-file-modified-sort="1797681645412" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
 <a href="../work/valencia-2024-flood-mapping.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -1059,6 +1167,8 @@ GitHub · 2026
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWFw'); return false;">Map</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('RU8lMjAlMjYlMjBjbGltYXRl'); return false;">EO &amp; climate</div>
+
 </div>
 <div class="card-text listing-description">
 <p>Sentinel-1 flood extent of the October 2024 Valencia floods, validated against Copernicus EMS, with a recession series, building-model tests and a web map.</p>
@@ -1066,7 +1176,7 @@ GitHub · 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="27" data-categories="Q29kZQ==">
+<div class="g-col-1" data-index="27" data-categories="Q29kZSUyQ1N1cnZleXMlMjAlMjYlMjBzdGF0aXN0aWNz">
 <a href="https://github.com/JackPhilpott/south-sudan-aok-pipeline" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -1082,6 +1192,8 @@ GitHub · IMPACT Initiatives (REACH) · 2020
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q29kZQ=='); return false;">Code</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cyUyMCUyNiUyMHN0YXRpc3RpY3M='); return false;">Surveys &amp; statistics</div>
 
 </div>
 <div class="card-text listing-description">
@@ -1101,6 +1213,16 @@ Work for ICRC and for the current Nigeria assessment is internal or not yet publ
 
 
 </main> <!-- /main -->
+<script>
+// Accessibility fix for markup Quarto generates, on every page: a navbar icon beside visible
+// text (the "CV" link) is decorative, but Quarto marks it role="img" with no name.
+document.querySelectorAll('.navbar a i.bi[role="img"]').forEach((icon) => {
+  if (icon.closest('a').textContent.trim()) {
+    icon.removeAttribute('role');
+    icon.setAttribute('aria-hidden', 'true');
+  }
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
