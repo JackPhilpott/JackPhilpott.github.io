@@ -59,7 +59,7 @@ resources:
 ::::: {.g-text}
 ## Same kilo, up to 50 times the emissions
 
-Producing more with less, through better productivity and efficiency, is what FAO calls the most promising way to cut emissions.
+Better productivity and efficiency along the whole value chain is what FAO calls the most promising way to cut livestock emissions.
 :::::
 ::::: {.g-fig}
 ```{=html}
