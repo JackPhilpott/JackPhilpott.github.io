@@ -6,6 +6,8 @@ image: ../images/og/work/south-sudan-climate.jpg
 image-alt: "Preview card for “Flood and drought monitoring from satellite data”: a diagram of rainfall, vegetation and flood extent feeding monthly processing in Earth Engine."
 ---
 
+![Rainfall, vegetation and flood extent were processed each month in Google Earth Engine and turned into data, factsheets, a dashboard and maps.](../images/ssd_monitoring.webp){loading="lazy" fig-alt="Diagram: CHIRPS rainfall, NDVI vegetation and classified flood extent feed monthly processing in Google Earth Engine, producing monthly data, quarterly factsheets, a dashboard and maps. Field assessments ground-check the processing."}
+
 ```{=html}
 <dl class="dataplate">
   <div><dt>My role</dt><dd>Built and ran the system for more than two years</dd></div>
@@ -30,8 +32,6 @@ South Sudan had successive years of severe flooding from 2019 to 2021, with drou
 
 - Used by OCHA, the clusters and partners, and fed the mission's wider shocks monitoring.
 - Early-warning reports on long-term flood trends identified areas likely to flood again.
-
-![Rainfall, vegetation and flood extent were processed each month in Google Earth Engine and turned into data, factsheets, a dashboard and maps.](../images/ssd_monitoring.webp){loading="lazy" fig-alt="Diagram: CHIRPS rainfall, NDVI vegetation and classified flood extent feed monthly processing in Google Earth Engine, producing monthly data, quarterly factsheets, a dashboard and maps. Field assessments ground-check the processing."}
 
 ## Published examples
 
