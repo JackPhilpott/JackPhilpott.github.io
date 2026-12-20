@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Livestock emissions and mitigation with GLEAM – Jack Philpott</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-16db538b2ef1017a91ef9487759d17ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-283d7d484a646169fc3a6f81ec770138.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles/viz/jp-viz.css">
+<link rel="stylesheet" href="gleam/gleam.css">
+<meta property="og:title" content="Livestock emissions and mitigation with GLEAM">
+<meta property="og:description" content="What FAO’s GLEAM model found about livestock emissions, in 100 squares, and my part in the work.">
+<meta property="og:image" content="https://jackphilpott.github.io/images/og/work/gleam-livestock-emissions.jpg">
+<meta property="og:site_name" content="Jack Philpott">
+<meta property="og:image:height" content="627">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Preview card for “Livestock emissions, square by square”: a chart of 100 squares splitting livestock's 6.2 billion tonnes of emissions a year by animal.">
+<meta name="twitter:title" content="Livestock emissions and mitigation with GLEAM">
+<meta name="twitter:description" content="What FAO’s GLEAM model found about livestock emissions, in 100 squares, and my part in the work.">
+<meta name="twitter:image" content="https://jackphilpott.github.io/images/og/work/gleam-livestock-emissions.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Preview card for “Livestock emissions, square by square”: a chart of 100 squares splitting livestock's 6.2 billion tonnes of emissions a year by animal.">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Jack Philpott</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../work/index.html"> 
+<span class="menu-text">Work</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../files/CV_JackPhilpott.pdf"> <svg class="bi-svg bi-file-earmark-arrow-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" style="vertical-align:-.125em" aria-hidden="true" focusable="false"><path d="M8.5 6.5a.5.5 0 0 0-1 0v3.793L6.354 9.146a.5.5 0 1 0-.708.708l2 2a.5.5 0 0 0 .708 0l2-2a.5.5 0 0 0-.708-.708L8.5 10.293z"/><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5z"/></svg> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/JackPhilpott"> <svg class="bi-svg bi-github" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" style="vertical-align:-.125em" role="img" aria-label="GitHub"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/jackphilpottgis/"> <svg class="bi-svg bi-linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" style="vertical-align:-.125em" role="img" aria-label="LinkedIn"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Livestock emissions, square by square</h1>
+<p class="subtitle lead">What FAO’s GLEAM model found about livestock emissions, in 100 squares, and my part in the work.</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<figure class="g-hero column-page figure" id="units-fig" aria-labelledby="units-cap">
+  <div class="g-head">
+    <p class="g-big"><span class="g-num">6.2</span> <span class="g-big-unit">billion tonnes a year</span></p>
+    <p class="g-unit">of CO₂-equivalent from livestock agrifood systems in 2015, about 12% of all human-caused greenhouse gases. <span class="g-key"><i aria-hidden="true"></i>Each square is 1%.</span></p>
+  </div>
+  <div class="g-bar">
+    <div class="g-tabs" role="group" aria-label="Split the total by">
+      <button type="button" class="g-tab" data-view="animal" aria-pressed="true">Animal</button>
+      <button type="button" class="g-tab" data-view="product" aria-pressed="false">Product</button>
+      <button type="button" class="g-tab" data-view="source" aria-pressed="false">Stage</button>
+      <button type="button" class="g-tab" data-view="future" aria-pressed="false">2050</button>
+    </div>
+    <button type="button" class="g-play" id="units-play" aria-pressed="false"><span class="g-play-icon" aria-hidden="true"></span><span class="g-play-text">Play all</span></button>
+  </div>
+  <div class="g-units" id="units" aria-hidden="true"></div>
+  <p class="g-says" id="units-says" aria-live="polite">Cattle, for meat and milk, make up 62%: about 3.8 billion tonnes.</p>
+  <figcaption id="units-cap">Redrawn from FAO figures. Each view re-cuts the same total; squares aren't tracked between views.</figcaption>
+  <details class="g-table"><summary>The numbers as a table</summary>
+    <div class="g-table-body">
+      
+<table class="caption-top table">
+<caption>Livestock agrifood systems emissions, 2015, about 6.2 billion tonnes CO2-equivalent a year, split four ways</caption>
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">View</th>
+<th data-quarto-table-cell-role="th" scope="col">Group</th>
+<th data-quarto-table-cell-role="th" scope="col">Share or amount</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th rowspan="5" data-quarto-table-cell-role="th" scope="rowgroup">Animal</th>
+<td>Cattle (meat and milk)</td>
+<td>62%, about 3.8 billion tonnes</td>
+</tr>
+<tr class="even">
+<td>Pigs</td>
+<td>14%</td>
+</tr>
+<tr class="odd">
+<td>Chickens</td>
+<td>9%</td>
+</tr>
+<tr class="even">
+<td>Buffaloes</td>
+<td>8%</td>
+</tr>
+<tr class="odd">
+<td>Small ruminants (sheep and goats)</td>
+<td>7%</td>
+</tr>
+<tr class="even">
+<th rowspan="3" data-quarto-table-cell-role="th" scope="rowgroup">Product</th>
+<td>Meat</td>
+<td>about two-thirds</td>
+</tr>
+<tr class="odd">
+<td>Milk</td>
+<td>30%</td>
+</tr>
+<tr class="even">
+<td>Eggs</td>
+<td>the rest</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" scope="rowgroup">Stage</th>
+<td>Direct: methane from ruminants' digestion, nitrous oxide from manure</td>
+<td>60%</td>
+</tr>
+<tr class="even">
+<td>Feed, fertiliser, land-use change for feed, processing and transport</td>
+<td>the rest (40%)</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">2050</th>
+<td>Without interventions or productivity gains</td>
+<td>nearly 9.1 billion tonnes</td>
+</tr>
+</tbody>
+</table>
+
+    </div>
+  </details>
+</figure>
+<div id="gaps" class="g-step">
+<section id="same-kilo-up-to-50-times-the-emissions" class="level2 g-text">
+<h2 data-anchor-id="same-kilo-up-to-50-times-the-emissions">Same kilo, up to 50 times the emissions</h2>
+<p>Better productivity and efficiency along the whole value chain is what FAO calls the most promising way to cut livestock emissions.</p>
+</section>
+<div class="g-fig">
+<figure class="g-gaps figure" id="gaps-fig" aria-labelledby="gaps-cap">
+  <div class="gap-block" data-factor="20">
+    <p class="gap-k">Cattle milk, grassland systems</p>
+    <div class="gap-row"><span class="gap-l">Lowest</span><span class="gap-dots" data-n="1"></span></div>
+    <div class="gap-row"><span class="gap-l">Highest</span><span class="gap-dots" data-n="20"></span><span class="gap-x">×20</span></div>
+  </div>
+  <div class="gap-block" data-factor="50">
+    <p class="gap-k">Bovine meat, one study of smallholders in Kenya</p>
+    <div class="gap-row"><span class="gap-l">Lowest</span><span class="gap-dots" data-n="1"></span></div>
+    <div class="gap-row"><span class="gap-l">Highest</span><span class="gap-dots" data-n="50"></span><span class="gap-x">×50</span></div>
+  </div>
+  <figcaption id="gaps-cap">Emissions per kilo, as multiples of the lowest.</figcaption>
+</figure>
+</div>
+</div>
+<section class="g-step g-levers" id="levers" aria-labelledby="levers-h">
+  <h2 id="levers-h">Four levers, and their catches</h2>
+  <ul class="lever-cards">
+    <li class="lever">
+      <div class="lever-inner">
+        <div class="lever-face front">
+          <h3>Healthier animals</h3>
+          <p>Higher yields, so more food without bigger herds.</p>
+          <button type="button" class="lever-btn" aria-expanded="false">The catch</button>
+        </div>
+        <div class="lever-face back">
+          <p><strong>Catch:</strong> needs investment to narrow efficiency gaps.</p>
+          <button type="button" class="lever-btn back-btn">Back<span class="visually-hidden"> to healthier animals</span></button>
+        </div>
+      </div>
+    </li>
+    <li class="lever">
+      <div class="lever-inner">
+        <div class="lever-face front">
+          <h3>Breeding and feed</h3>
+          <p>Proven options, including new feed additives.</p>
+          <button type="button" class="lever-btn" aria-expanded="false">The catch</button>
+        </div>
+        <div class="lever-face back">
+          <p><strong>Catch:</strong> cost, safety and access limit where they fit, and grazing herds gain little from fixes for housed animals.</p>
+          <button type="button" class="lever-btn back-btn">Back<span class="visually-hidden"> to breeding and feed</span></button>
+        </div>
+      </div>
+    </li>
+    <li class="lever">
+      <div class="lever-inner">
+        <div class="lever-face front">
+          <h3>Trees and rotational grazing</h3>
+          <p>On all grasslands, they could store carbon worth nearly a third of today's yearly emissions.</p>
+          <div class="third" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+          <button type="button" class="lever-btn" aria-expanded="false">The catch</button>
+        </div>
+        <div class="lever-face back">
+          <p><strong>Catch:</strong> the economics may not work in the short to medium term.</p>
+          <button type="button" class="lever-btn back-btn">Back<span class="visually-hidden"> to trees and rotational grazing</span></button>
+        </div>
+      </div>
+    </li>
+    <li class="lever">
+      <div class="lever-inner">
+        <div class="lever-face front">
+          <h3>Eating fewer animal products</h3>
+          <button type="button" class="lever-btn" aria-expanded="false">The catch</button>
+        </div>
+        <div class="lever-face back">
+          <p><strong>Catch:</strong> the effect on emissions depends on what replaces them.</p>
+          <button type="button" class="lever-btn back-btn">Back<span class="visually-hidden"> to eating fewer animal products</span></button>
+        </div>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section class="g-step g-role" id="my-part" aria-labelledby="role-h">
+  <figure class="g-photo figure">
+    <img src="../images/jack_wff.webp" alt="Jack Philpott presenting the GLEAM dashboard at an FAO World Food Forum stand" width="576" height="720" loading="lazy" class="figure-img">
+    <figcaption>Presenting the dashboard at the World Food Forum, Rome, October 2023.</figcaption>
+  </figure>
+  <div class="g-role-text">
+    <p class="eyebrow">My part</p>
+    <h2 id="role-h">Analysis and the public dashboard</h2>
+    <p>At FAO I contributed analysis to this report and built the public GLEAM R Shiny dashboard.</p>
+    <dl class="dataplate">
+      <div><dt>Remit</dt><dd>Global, mainly East Africa</dd></div>
+      <div><dt>Scenarios</dt><dd>Mitigation scenarios presented to governments</dd></div>
+    </dl>
+    <div class="button-row">
+      <a class="btn-jp primary" href="https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/">Explore the dashboard</a>
+      <a class="btn-jp" href="https://doi.org/10.4060/cc9029en">Read the report</a>
+    </div>
+  </div>
+</section>
+
+<section class="g-footer" aria-label="About this page">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>FAO figures, redrawn</li><li>Plain JavaScript</li><li>FLIP animation</li><li>3D flip cards</li><li>R Shiny (the dashboard)</li>
+    </ul>
+  </div>
+  <details class="notes" id="notes">
+    <summary>Notes for the curious</summary>
+    <div class="notes-body">
+<p><strong>What GLEAM is.</strong> FAO’s <a href="https://www.fao.org/gleam/en">Global Livestock Environmental Assessment Model</a> applies a life cycle assessment approach and the IPCC Tier 2 methodology. It counts methane, nitrous oxide and carbon dioxide, from direct farm emissions and indirect emissions throughout the production chain, for buffalo, camels, cattle, goats, sheep, pigs and chickens. FAO’s release says the report’s figures are derived from GLEAM.</p>
+<p><strong>What the 6.2 billion tonnes covers.</strong> Livestock agrifood systems in 2015, “including on farm production activities and some key supply chain processes such as land use change related to feed, transport and input manufacturing”. That is around 12% of all human-caused greenhouse gas emissions, and about 40% of the emissions from agrifood systems, which FAO puts at about 16 billion tonnes. CO₂-equivalent adds the three gases together, weighted by how much each warms the climate.</p>
+<p><strong>How the squares are rounded.</strong> One square is 1% of the 2015 total, about 62 million tonnes. The release gives exact percentages for animals (62, 14, 9, 8 and 7, which sum to 100) and for direct emissions (60). Where it uses words, the squares round them: “two-thirds” for meat is drawn as 67 squares and “the rest” for eggs as 3; the rest of the chain after direct emissions is 40. “Nearly 9.1” billion tonnes in 2050 is 9.1 ÷ 6.2 ≈ 1.47 times the 2015 total, drawn as 147 squares, so the 47 extra squares are approximate.</p>
+<p><strong>Demand.</strong> The release also cites a projected 20% rise in demand for land-based animal products by 2050. It doesn’t give that projection’s base year, so the page doesn’t set it beside the rise in emissions from 2015.</p>
+<p><strong>A fifth lever.</strong> Feeding pigs household food waste can sharply cut nitrogen emissions, but needs infrastructure, policy and regulation to keep feed safe and avoid disease outbreaks such as African swine fever.</p>
+<p><strong>What’s not here.</strong> The report quantifies its mitigation options in more detail than its news release. Every number on this page is quoted from that release, so the page stays at the release’s level of detail. The table below also gives the report’s own page for each number found there.</p>
+<p><strong>Sources for every number.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 20%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Number on the page</th>
+<th>From</th>
+<th>Wording in the source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6.2 billion tonnes a year, 2015</td>
+<td>Release; report pp.&nbsp;x, xi, 4</td>
+<td>“In 2015, livestock agrifood systems … accounted for approximately 6.2 billion tonnes of CO2 equivalent emissions (GtCO2eq) per year”</td>
+</tr>
+<tr class="even">
+<td>About 12% of human-caused emissions</td>
+<td>Release; report pp.&nbsp;x, xi, 4</td>
+<td>“equal to around 12 percent of all anthropogenic GHG emissions”</td>
+</tr>
+<tr class="odd">
+<td>About 40% of agrifood emissions; about 16 billion tonnes (notes only)</td>
+<td>Release</td>
+<td>“about 40 percent of total emissions from agrifood systems, estimated by FAO at about 16 GtCO2eq”</td>
+</tr>
+<tr class="even">
+<td>Cattle 62%, 3.8 billion tonnes; pigs 14%; chickens 9%; buffaloes 8%; small ruminants 7%</td>
+<td>Release; report p.&nbsp;4</td>
+<td>“cattle - including meat and milk - contribute around 3.8 GtCO2 equivalent per year, or 62 percent of the livestock total, while 14 percent are attributed to pigs, 9 percent to chickens, 8 percent to buffaloes and 7 percent to small ruminants”</td>
+</tr>
+<tr class="odd">
+<td>Meat about two-thirds, milk 30%, eggs the rest</td>
+<td>Release; report p.&nbsp;4 (meat 67%, milk 30%, eggs 3%)</td>
+<td>“meat production accounts for two-thirds of the emissions, milk 30 percent and eggs the rest”</td>
+</tr>
+<tr class="even">
+<td>Direct 60%</td>
+<td>Release; report p.&nbsp;4</td>
+<td>“Direct emissions, including methane from enteric fermentation by ruminants and nitrous oxide from manure management systems, account for 60 percent of the sector’s total emissions”</td>
+</tr>
+<tr class="odd">
+<td>Nearly 9.1 billion tonnes by 2050</td>
+<td>Release; report p.&nbsp;14</td>
+<td>“Without interventions and productivity gains, meeting increased demand is likely to bring global livestock emissions to nearly 9.1 GtCO2eq by 2050”</td>
+</tr>
+<tr class="even">
+<td>×20 (milk), ×50 (meat)</td>
+<td>Release; report p.&nbsp;11 for ×20 (21 kg to more than 400 kg CO2eq per kg of milk protein). Report p.&nbsp;38 describes the Kenya study (20 to more than 1,000 kg CO2eq per kg of crude protein) without naming the product, so ×50 cites the release</td>
+<td>“The range of average emission intensity of cattle milk in grassland systems varies by a factor of 20, and in one study of smallholders in Kenya, by a factor of 50 for bovine meat”</td>
+</tr>
+<tr class="odd">
+<td>Nearly a third (trees and grazing)</td>
+<td>Release; report p.&nbsp;26</td>
+<td>“Adopting best practices - including agroforestry and optimized rotating grazing - on all grasslands globally could harness sequestration capacity enough to knock off nearly one-third of the livestock’s current annual emissions”</td>
+</tr>
+<tr class="even">
+<td>20% rise in demand (notes only)</td>
+<td>Release</td>
+<td>“a projected 20 percent increase in demand for terrestrial animal products by 2050”</td>
+</tr>
+<tr class="odd">
+<td>62 million tonnes per square; 147 squares; 47 more</td>
+<td>Derived</td>
+<td>1% of 6.2 billion tonnes; 9.1 ÷ 6.2 × 100</td>
+</tr>
+</tbody>
+</table>
+<p>The release is FAO Newsroom, “<a href="https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/">New FAO report maps pathways towards lower livestock emissions</a>”, Rome/Dubai, 8 December 2023. The levers and their catches paraphrase the same release.</p>
+    </div>
+  </details>
+  <details class="notes credits" id="credits">
+    <summary>Data and credits</summary>
+    <div class="notes-body">
+<p><strong>The report.</strong> FAO. 2023. <em>Pathways towards lower emissions: A global assessment of the greenhouse gas emissions and mitigation options from livestock agrifood systems.</em> Rome. <a href="https://doi.org/10.4060/cc9029en" class="uri">https://doi.org/10.4060/cc9029en</a>. © FAO, 2023. Licence: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/igo/">CC BY-NC-SA 3.0 IGO</a>. The figures on this page are redrawn from FAO’s <a href="https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/">news release</a> about the report, under FAO’s <a href="https://www.fao.org/contact-us/terms/en/">terms of use</a>; no FAO images are copied. This page is not an FAO product.</p>
+<p><strong>The model.</strong> <a href="https://www.fao.org/gleam/en">GLEAM</a>, FAO. The public <a href="https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/">GLEAM v3 dashboard</a> is hosted by FAO.</p>
+<p><strong>Code.</strong> Colours, type and the table pattern use this site’s house style. No chart library: the squares are HTML elements moved with the Web Animations API.</p>
+    </div>
+  </details>
+</section>
+
+<div class="next-link">
+  <a href="index.html">← All work</a>
+  <a href="https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/">The GLEAM dashboard →</a>
+</div>
+
+<script type="module" src="gleam/gleam.js"></script>
+
+
+
+</main> <!-- /main -->
+<script>
+// Accessibility fix for markup Quarto generates, on every page: a navbar icon beside visible
+// text (the "CV" link) is decorative, but Quarto marks it role="img" with no name.
+document.querySelectorAll('.navbar a i.bi[role="img"]').forEach((icon) => {
+  if (icon.closest('a').textContent.trim()) {
+    icon.removeAttribute('role');
+    icon.setAttribute('aria-hidden', 'true');
+  }
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jackphilpott\.github\.io");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Jack Philpott</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/jackphilpottgis/">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/JackPhilpott">
+<p>GitHub</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

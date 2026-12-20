@@ -1,39 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jackphilpott.github.io/index.html</loc>
-    <lastmod>2026-12-20T11:55:22.387Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/index.html</loc>
-    <lastmod>2026-12-20T11:55:22.388Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
-    <lastmod>2026-12-20T11:55:22.388Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
-    <lastmod>2026-12-20T11:55:22.389Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/about.html</loc>
-    <lastmod>2026-12-20T11:55:22.375Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/flood-drought-monitor.html</loc>
-    <lastmod>2026-12-20T11:55:22.387Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
-    <lastmod>2026-12-20T11:55:22.388Z</lastmod>
+    <loc>https://jackphilpott.github.io/work/gleam-livestock-emissions.html</loc>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/south-sudan-monitoring-review.html</loc>
-    <lastmod>2026-12-20T11:55:22.388Z</lastmod>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
-    <lastmod>2026-12-20T11:55:22.388Z</lastmod>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/index.html</loc>
+    <lastmod>2026-12-20T17:28:16.719Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/about.html</loc>
+    <lastmod>2026-12-20T17:28:16.709Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
+    <lastmod>2026-12-20T17:28:16.721Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/flood-drought-monitor.html</loc>
+    <lastmod>2026-12-20T17:28:16.719Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/index.html</loc>
+    <lastmod>2026-12-20T17:28:16.720Z</lastmod>
   </url>
 </urlset>
