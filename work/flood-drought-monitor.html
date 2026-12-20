@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-ce0a06fbeb4b0612081ceebfb42d8e4f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8377d1dcf8f5e07fd6c948f1638cecb6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-dark-c7175f25f50bfabd996b00c133512dd1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/bootstrap/bootstrap-ce0a06fbeb4b0612081ceebfb42d8e4f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
@@ -335,8 +335,26 @@ ul.task-list li input[type="checkbox"] {
 
 <p>From late 2019 to 2022 I designed and ran a flood and drought monitoring system for IMPACT Initiatives (REACH) in South Sudan (<a href="../work/south-sudan-climate.html">case study</a>). This is an open-data rebuild of its monitoring part: monthly rainfall, vegetation and open-water indicators for each of the 79 counties, 2019–2025, from open satellite data with the Google Earth Engine Python API. Against JRC’s Landsat water maps for 2019–2021 it has a recall of 0.565 and a precision of 0.363, and its flood flag caught 93 of 168 OCHA-listed flood-affected county-years, against 70.4 expected by chance: better than chance, but modest. It maps open water only, so flooding under vegetation isn’t detected.</p>
 <figure class="map-embed dashboard-embed column-page figure">
-  <iframe src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html" title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025" loading="lazy"></iframe>
+  <iframe id="ssd-dashboard" data-src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html" title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025" loading="lazy" hidden=""></iframe>
+  <noscript><iframe src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html" title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025" loading="lazy"></iframe></noscript>
 </figure>
+<script>
+// The dashboard follows this page's light or dark mode (Quarto marks <body> quarto-light or quarto-dark):
+// it opens in it through theme= in its address, then a message tells it each change, without a reload.
+(function () {
+  var frame = document.getElementById("ssd-dashboard"), src = frame.getAttribute("data-src");
+  var origin = new URL(src).origin;
+  function mode() { return document.body.classList.contains("quarto-dark") ? "dark" : "light"; }
+  var sent = mode();
+  function post() { frame.contentWindow.postMessage({ type: "jp-theme", theme: sent }, origin); }
+  frame.hidden = false;
+  frame.src = src + "#theme=" + sent;
+  frame.addEventListener("load", post);
+  new MutationObserver(function () {
+    if (mode() !== sent) { sent = mode(); post(); }
+  }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+})();
+</script>
 <section id="links" class="level2">
 <h2 data-anchor-id="links">Links</h2>
 <ul>
