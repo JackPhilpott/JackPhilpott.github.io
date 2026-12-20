@@ -1,43 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jackphilpott.github.io/work/gleam-livestock-emissions.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/south-sudan-monitoring-review.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
-  </url>
-  <url>
     <loc>https://jackphilpott.github.io/index.html</loc>
-    <lastmod>2026-12-20T18:32:56.733Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/about.html</loc>
-    <lastmod>2026-12-20T18:32:56.723Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
-    <lastmod>2026-12-20T18:32:56.735Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jackphilpott.github.io/work/flood-drought-monitor.html</loc>
-    <lastmod>2026-12-20T18:32:56.733Z</lastmod>
+    <lastmod>2026-12-20T18:49:28.800Z</lastmod>
   </url>
   <url>
     <loc>https://jackphilpott.github.io/work/index.html</loc>
-    <lastmod>2026-12-20T18:32:56.734Z</lastmod>
+    <lastmod>2026-12-20T18:49:28.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/south-sudan-monitoring-review.html</loc>
+    <lastmod>2026-12-20T18:49:28.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/gleam-livestock-emissions.html</loc>
+    <lastmod>2026-12-20T18:49:28.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/valencia-2024-flood-mapping.html</loc>
+    <lastmod>2026-12-20T18:49:28.803Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/about.html</loc>
+    <lastmod>2026-12-20T18:49:28.789Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/flood-drought-monitor.html</loc>
+    <lastmod>2026-12-20T18:49:28.800Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/methane-s5p.html</loc>
+    <lastmod>2026-12-20T18:49:28.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/nigeria-msna.html</loc>
+    <lastmod>2026-12-20T18:49:28.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/food-security-early-warning.html</loc>
+    <lastmod>2026-12-20T18:49:28.800Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jackphilpott.github.io/work/south-sudan-climate.html</loc>
+    <lastmod>2026-12-20T18:49:28.802Z</lastmod>
   </url>
 </urlset>
