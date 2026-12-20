@@ -232,6 +232,8 @@ The design assumed that satellites see the ground often enough, that users act o
 <h3>Evaluation matrix</h3>
 ```
 
+::: {.table-scroll tabindex="0" role="region" aria-label="Evaluation matrix"}
+
 | Criterion | Question | Evidence | Source |
 |---|---|---|---|
 | Relevance | Did it meet users' need for timely information on shocks? | Purpose and design; uptake by response actors | SMI terms of reference (2021); my records |
@@ -240,6 +242,8 @@ The design assumed that satellites see the ground often enough, that users act o
 | Efficiency | Was the cost proportionate? | Staff time; data and tool costs | My records |
 | Impact | Did it change response decisions? | Response after the Canal-Pigi assessment | My account; no counterfactual |
 | Sustainability | Did it outlast its builder? | Handover; open rebuild | My records; GitHub |
+
+:::
 
 ```{=html}
 <h3>Findings</h3>

@@ -265,6 +265,19 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
     background-attachment: local, local, scroll, scroll;
   }
   .next-link { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  // A table wrapped in a named region (.table-scroll, with tabindex="0") scrolls in the wrapper instead,
+  // so keyboard users can reach it and screen readers can name it. Same shadows as above.
+  main .table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    background:
+      linear-gradient(to right, var(--jp-bg) 30%, transparent) left center / 40px 100% no-repeat,
+      linear-gradient(to left, var(--jp-bg) 30%, transparent) right center / 40px 100% no-repeat,
+      linear-gradient(to right, rgba(var(--bs-body-color-rgb), 0.16), transparent) left center / 14px 100% no-repeat,
+      linear-gradient(to left, rgba(var(--bs-body-color-rgb), 0.16), transparent) right center / 14px 100% no-repeat;
+    background-attachment: local, local, scroll, scroll;
+  }
+  main .table-scroll > table { display: table; max-width: none; overflow: visible; background: none; }
 }
 
 // ---------- Published work and code ----------
