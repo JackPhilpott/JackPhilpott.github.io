@@ -120,6 +120,12 @@ PAGES = {
         "caption": "Contains modified Copernicus Sentinel data (2023-2024)",
         "alt": "Sentinel-1 radar of the Valencia area before and after the floods, with the detected flood extent",
     },
+    "work/food-security-early-warning.qmd": {
+        "eyebrow": "Early warning · South Sudan · 2026",
+        "visual": {"kind": "image", "src": "images/thumbs/food-security-early-warning.webp"},
+        "caption": "Historical backtest, not a current forecast",
+        "alt": "a map of South Sudan's counties shaded by the model's chance of entering phase 4+, June 2024 round (historical backtest)",
+    },
 }
 
 

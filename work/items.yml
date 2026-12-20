@@ -1,3 +1,13 @@
+- title: Can open data see a food crisis coming?
+  subtitle: Early warning · South Sudan · 2026
+  description: Which South Sudan counties will slide into a food-security emergency next? A backtested model from open data, scored against FEWS NET.
+  categories:
+  - Case study
+  - EO & climate
+  - Surveys & statistics
+  path: food-security-early-warning.qmd
+  image: ../images/thumbs/food-security-early-warning.webp
+  image-alt: ''
 - title: A 30,000-household needs assessment under access constraints
   subtitle: IMPACT Initiatives (REACH) · Nigeria · 2026
   description: Sampling, daily monitoring and automated cleaning for the 2026 northern Nigeria MSNA, with 20+ partners.
