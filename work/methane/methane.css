@@ -331,6 +331,7 @@ body.quarto-dark .hero-map .maplibregl-ctrl-attrib-button { filter: invert(1); }
 details.notes { margin: 0.8rem 0; background: var(--jp-surface); border: 1px solid var(--jp-rule); border-radius: 6px; scroll-margin-top: 4.5rem; }
 details.notes > summary { padding: 0.75rem 1rem; cursor: pointer; font-family: var(--jp-head); font-stretch: 87.5%; font-weight: 650; font-size: 1.1rem; }
 details.notes[open] > summary { border-bottom: 1px solid var(--jp-rule); }
+details.notes.m-context { margin-top: 2.4rem; } /* the folded Context note, between the steps */
 .notes-body { padding: 0.6rem 1.1rem 1rem; font-size: 0.95rem; overflow-wrap: anywhere; }
 .notes-body > :first-child { margin-top: 0.4rem; }
 .credits .notes-body { font-size: 0.9rem; color: var(--jp-muted); }

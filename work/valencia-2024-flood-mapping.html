@@ -43,9 +43,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-16db538b2ef1017a91ef9487759d17ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-283d7d484a646169fc3a6f81ec770138.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6218320d3d9c9e37ba07c8eb3bd6e8d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a983f965fda5f2b6d3c4603424a74b82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3d3ca9767823e89ea94a118fa05e744d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-a983f965fda5f2b6d3c4603424a74b82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -333,7 +333,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>On 29 October 2024 a cut-off low, locally called a DANA, brought torrential rain to Valencia province (<a href="https://doi.org/10.5194/hess-29-6715-2025">Rombeek, Hrachowitz &amp; Uijlenhoet, 2025</a>), and flash floods swept through L’Horta Sud and the Ribera, south and west of Valencia city. At least 232 people died, according to the official count of the judge leading the court investigation (<a href="https://en.ara.cat/society/the-judge-of-the-dana-raises-to-232-the-number-of-deaths-in-the-catastrophe_1_5839154.html">Ara, September 2026</a>), and homes, roads and businesses were destroyed. Using the Google Earth Engine Python API, I mapped the flood extent in the first Sentinel-1 radar pass after the event (31 October, 19:02 local time) with rules fixed in advance, and validated it against the Copernicus Emergency Management Service (CEMS) delineations: outside built-up areas almost everything it flags is flooded in CEMS’s Sentinel-2 mapping (precision 0.993), but it finds about half of that area (recall 0.481), and the towns show little, because much of the water there had drained and radar cannot see water among buildings. The results show flood extent at image time, not damage.</p>
 <figure class="ab-compare figure" id="radar-compare" style="--pos: 50%">
   <div class="ab-frame">
     <img class="ab-after figure-img" src="../images/valencia/s1_after.webp" width="800" height="1103" loading="lazy" alt="Sentinel-1 radar image of the study area on 31 October 2024, after the floods: large dark, smooth areas surround the Albufera lake and run south along the coast.">
@@ -369,7 +368,7 @@ ul.task-list li input[type="checkbox"] {
   set(+input.value);
 })();
 </script>
-
+<p>On 29 October 2024 a cut-off low, locally called a DANA, brought torrential rain to Valencia province (<a href="https://doi.org/10.5194/hess-29-6715-2025">Rombeek, Hrachowitz &amp; Uijlenhoet, 2025</a>), and flash floods swept through L’Horta Sud and the Ribera, south and west of Valencia city. At least 232 people died, according to the official count of the judge leading the court investigation (<a href="https://en.ara.cat/society/the-judge-of-the-dana-raises-to-232-the-number-of-deaths-in-the-catastrophe_1_5839154.html">Ara, September 2026</a>), and homes, roads and businesses were destroyed. Using the Google Earth Engine Python API, I mapped the flood extent in the first Sentinel-1 radar pass after the event (31 October, 19:02 local time) with rules fixed in advance, and validated it against the Copernicus Emergency Management Service (CEMS) delineations: outside built-up areas almost everything it flags is flooded in CEMS’s Sentinel-2 mapping (precision 0.993), but it finds about half of that area (recall 0.481), and the towns show little, because much of the water there had drained and radar cannot see water among buildings. The results show flood extent at image time, not damage.</p>
 <figure class="map-embed webmap-embed column-page figure">
   <iframe src="https://jackphilpott.github.io/valencia-2024-flood-mapping/" title="Interactive map of Sentinel-1 radar before and after the 29 October 2024 Valencia floods, with the detected flood extent and the Copernicus EMS outline" loading="lazy"></iframe>
 </figure>
@@ -380,6 +379,15 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping">valencia-2024-flood-mapping</a>: the code, method, validation, recession series, building-model tests and limitations</li>
 <li><a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/flood_map_sheet.pdf">A4 map sheet (PDF)</a> and <a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/analyst_brief.pdf">one-page analyst brief (PDF)</a>, both marked as portfolio demonstrations, not official products</li>
 </ul>
+<section class="built-footer" aria-label="About this page">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Python</li><li>Earth Engine API</li><li>Sentinel-1 change detection</li><li>numpy</li><li>Validation against CEMS</li><li>PyTorch</li><li>Leaflet</li><li>pytest</li><li>GitHub Actions CI</li>
+    </ul>
+  </div>
+</section>
+
 <div class="next-link">
   <a href="index.html">← All work</a>
 </div>
