@@ -107,6 +107,13 @@ PAGES = {
         "caption": "Contains modified Copernicus Sentinel data 2023-2025",
         "alt": "a map of the methane column over western Turkmenistan relative to the regional median",
     },
+    "work/gleam-livestock-emissions.qmd": {
+        "eyebrow": "Emissions modelling · FAO · 2023–24",
+        "line": "FAO's 2023 findings on livestock emissions in 100 squares, and my part in the work.",
+        "visual": {"kind": "image", "src": "images/thumbs/gleam-emissions.webp"},
+        "caption": "Redrawn from FAO figures, 2023",
+        "alt": "a chart of 100 squares splitting livestock's 6.2 billion tonnes of emissions a year by animal",
+    },
     "work/valencia-2024-flood-mapping.qmd": {
         "eyebrow": "Earth Engine · Spain · 2026",
         "visual": {"kind": "image", "src": "images/thumbs/valencia-flood.webp"},

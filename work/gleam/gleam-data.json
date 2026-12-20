@@ -1,0 +1,151 @@
+{
+  "about": "Figures for work/gleam-livestock-emissions.qmd. Every number is from FAO's news release on the report 'Pathways towards lower emissions' (FAO, 2023), which states that the figures come from GLEAM. 'squares' is how many of the chart's squares a group gets: 1 square = 1% of the 2015 total. Squares marked derived are rounded from the quoted wording (see the page's notes).",
+  "sources": {
+    "release": {
+      "title": "New FAO report maps pathways towards lower livestock emissions",
+      "publisher": "FAO Newsroom",
+      "date": "2023-12-08",
+      "url": "https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/"
+    },
+    "report": {
+      "title": "Pathways towards lower emissions: a global assessment of the greenhouse gas emissions and mitigation options from livestock agrifood systems",
+      "publisher": "FAO",
+      "year": 2023,
+      "url": "https://doi.org/10.4060/cc9029en"
+    }
+  },
+  "total": {
+    "gt": 6.2,
+    "year": 2015,
+    "share_of_human_emissions_pct": 12,
+    "source": "release"
+  },
+  "views": [
+    {
+      "id": "animal",
+      "says": "Cattle, for meat and milk, make up 62%: about 3.8 billion tonnes.",
+      "groups": [
+        {
+          "key": "cattle",
+          "label": "Cattle",
+          "value": "62%",
+          "sub": "meat and milk · 3.8 billion tonnes",
+          "squares": 62,
+          "source": "release"
+        },
+        {
+          "key": "pigs",
+          "label": "Pigs",
+          "value": "14%",
+          "squares": 14,
+          "source": "release"
+        },
+        {
+          "key": "chickens",
+          "label": "Chickens",
+          "value": "9%",
+          "squares": 9,
+          "source": "release"
+        },
+        {
+          "key": "buffaloes",
+          "label": "Buffaloes",
+          "value": "8%",
+          "squares": 8,
+          "source": "release"
+        },
+        {
+          "key": "small-ruminants",
+          "label": "Small ruminants",
+          "value": "7%",
+          "sub": "sheep and goats",
+          "squares": 7,
+          "source": "release"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "says": "Meat makes up about two-thirds, milk 30% and eggs the rest.",
+      "groups": [
+        {
+          "key": "meat",
+          "label": "Meat",
+          "value": "about ⅔",
+          "squares": 67,
+          "derived": true,
+          "source": "release"
+        },
+        {
+          "key": "milk",
+          "label": "Milk",
+          "value": "30%",
+          "squares": 30,
+          "source": "release"
+        },
+        {
+          "key": "eggs",
+          "label": "Eggs",
+          "value": "the rest",
+          "squares": 3,
+          "derived": true,
+          "source": "release"
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "says": "60% comes straight from the animals: methane from digestion and nitrous oxide from manure. The rest comes from feed and the supply chain.",
+      "groups": [
+        {
+          "key": "direct",
+          "label": "Direct",
+          "value": "60%",
+          "sub": "digestion and manure",
+          "squares": 60,
+          "source": "release"
+        },
+        {
+          "key": "chain",
+          "label": "Feed and supply chain",
+          "value": "40%",
+          "sub": "feed, fertiliser, land-use change, processing, transport",
+          "squares": 40,
+          "derived": true,
+          "source": "release"
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "says": "Without interventions or productivity gains, meeting demand in 2050 would likely mean nearly 9.1 billion tonnes: about 47 more squares.",
+      "groups": [
+        {
+          "key": "2050",
+          "label": "2050, without action",
+          "value": "nearly 9.1 billion tonnes",
+          "squares": 147,
+          "base": 100,
+          "derived": true,
+          "source": "release"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "key": "milk",
+      "label": "Cattle milk, grassland systems",
+      "what": "average emissions per kilo, lowest to highest",
+      "factor": 20,
+      "source": "release"
+    },
+    {
+      "key": "meat",
+      "label": "Bovine meat, one study of smallholders in Kenya",
+      "what": "emissions per kilo, lowest to highest",
+      "factor": 50,
+      "source": "release"
+    }
+  ]
+}
