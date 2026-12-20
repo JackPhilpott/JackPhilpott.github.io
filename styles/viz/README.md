@@ -22,7 +22,8 @@ ramps change lightness evenly from end to end.
   and dark to light on the dark page. `water-4` is the fill for a single series, and it
   clears 3:1 contrast on both page colours.
 - **Diverging** (`rain-1` to `rain-7`, `veg-1` to `veg-7`): drier or browner below the grey
-  midpoint (step 4), wetter or greener above it.
+  midpoint (step 4), wetter or greener above it. The greener side of `veg` leans blue-green, so
+  readers with red-green colour blindness can still tell it from the browner side.
 - **Page and text**: `surface`, `ink`, `ink-2`, `grid`, `axis`, `border`, `faded` (context that
   is switched off) and `nodata`.
 

@@ -43,9 +43,9 @@ body {
   --viz-veg-2: #c17e3e;
   --viz-veg-3: #ddb689;
   --viz-veg-4: #e1e3e1;
-  --viz-veg-5: #a8ca96;
-  --viz-veg-6: #66a159;
-  --viz-veg-7: #357339;
+  --viz-veg-5: #80cfc5;
+  --viz-veg-6: #00a699;
+  --viz-veg-7: #00766b;
   --viz-font: "Source Sans 3", "Source Sans Pro", "Segoe UI", Roboto, Arial, sans-serif;
   --viz-font-head: "Archivo", "Arial Narrow", Arial, sans-serif;
   --viz-font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
@@ -85,9 +85,9 @@ body.quarto-dark {
   --viz-veg-2: #c28246;
   --viz-veg-3: #8c5c3a;
   --viz-veg-4: #3b3e3b;
-  --viz-veg-5: #467748;
-  --viz-veg-6: #69a45c;
-  --viz-veg-7: #9fce85;
+  --viz-veg-5: #087a70;
+  --viz-veg-6: #00a99c;
+  --viz-veg-7: #5cd5c7;
 }
 
 /* ---- shared pieces ---- */
