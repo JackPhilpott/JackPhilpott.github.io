@@ -136,7 +136,7 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
     <div class="body">
       <p class="eyebrow">Emissions modelling · FAO · 2023–24</p>
       <h3><a href="work/gleam-livestock-emissions.html">Livestock emissions and mitigation with GLEAM</a></h3>
-      <p>Country, regional and global emissions analysis, including methane, and the public GLEAM dashboard.</p>
+      <p>FAO's 2023 report on livestock emissions, which I contributed analysis to, and the public GLEAM dashboard I built.</p>
       <div class="links"><a href="work/gleam-livestock-emissions.html">Case study</a><a href="https://openknowledge.fao.org/items/b3f21d6d-bd6d-4e66-b8ca-63ce376560b5">FAO report</a><a href="https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/">Dashboard</a></div>
     </div>
   </article>
