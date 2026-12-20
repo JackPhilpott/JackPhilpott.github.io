@@ -458,3 +458,45 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
 .about-photo { float: right; width: 230px; margin: 0.35rem 0 1rem 1.8rem; }
 .about-photo img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--jp-rule); }
 @media (max-width: 640px) { .about-photo { float: none; width: 100%; max-width: 300px; margin: 0 0 1.2rem; } }
+
+// ---------- Home: project strip under the lead line, and folded panels ----------
+// The three remote-sensing cards sit in the hero, under the lead line, so project pictures are in
+// the first screen. Up to 900 px they form one row that scrolls sideways and snaps to each card,
+// with the next card showing at the edge: the hero stays short on phones.
+.hero .rs-head { margin-top: 1.5rem; }
+.hero .rs-head h2 { font-size: 1.2rem; }
+.hero .rs-strip { margin-top: 0.7rem; }
+.hero .rs-strip + p { margin-top: 1.5rem; }
+@media (max-width: 900px) {
+  .feature-grid.rs-strip {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(82%, 20rem);
+    gap: 0.9rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.4rem;
+  }
+  .rs-strip > .feature { scroll-snap-align: start; }
+}
+
+// Experience and Skills fold into closed panels, in the style of the folded notes on the case studies
+details.fold { margin-top: 2.2rem; background: var(--jp-surface); border: 1px solid var(--jp-rule); border-radius: 6px; }
+details.fold + details.fold { margin-top: 0.8rem; }
+details.fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.85rem 1.1rem; cursor: pointer; list-style: none; border-radius: 6px; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary h2 { margin: 0; font-size: 1.3rem; }
+@media (hover: hover) { details.fold > summary:hover h2 { color: var(--jp-accent); } }
+// a chevron that points down when closed and up when open
+details.fold > summary::after {
+  content: ""; flex: none; width: 0.6rem; height: 0.6rem; margin-right: 0.25rem;
+  border-right: 2px solid var(--jp-accent); border-bottom: 2px solid var(--jp-accent);
+  transform: translateY(-0.15rem) rotate(45deg); transition: transform .15s ease;
+}
+details.fold[open] > summary { border-bottom: 1px solid var(--jp-rule); border-radius: 6px 6px 0 0; }
+details.fold[open] > summary::after { transform: translateY(0.15rem) rotate(-135deg); }
+.fold-body { padding: 0.8rem 1.1rem 1.1rem; }
+.fold-body .fold-link { margin: 0; text-align: right; font-weight: 600; }
+.fold-body .cv-list { margin-top: 0.5rem; }
+.fold-body .skill-groups { margin-top: 0.3rem; }

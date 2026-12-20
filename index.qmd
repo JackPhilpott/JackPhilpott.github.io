@@ -22,8 +22,6 @@ page-layout: article
 
 <p class="lead">I design and run the data behind humanitarian decisions: household surveys, geospatial analysis and remote sensing.</p>
 
-Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, South Sudan and on global programmes. I'm currently a Senior Research Officer with IMPACT Initiatives (REACH), leading the 2026 needs assessment for northern Nigeria from Dakar.
-
 ```{=html}
 <div class="button-row">
   <a class="btn-jp primary" href="files/CV_JackPhilpott.pdf"><i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download CV (PDF)</a>
@@ -32,6 +30,51 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
   <a class="btn-jp" href="https://github.com/JackPhilpott"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
 </div>
 ```
+
+```{=html}
+<div class="section-head rs-head">
+  <h2 id="remote-sensing">Remote sensing</h2>
+  <a href="work/index.html#category=Code">All code →</a>
+</div>
+
+<div class="feature-grid rs-strip">
+  <article class="feature">
+    <a class="thumb" href="work/flood-drought-monitor.html" tabindex="-1" aria-hidden="true">
+      <img src="images/thumbs/flood-monitor.webp" alt="">
+    </a>
+    <div class="body">
+      <h3><a href="work/flood-drought-monitor.html">Flood and drought indicators for South Sudan's 79 counties</a></h3>
+      <p>Monthly rainfall, vegetation and open-water indicators, 2019–2025, from open satellite data: an open-data rebuild of a system I ran at REACH.</p>
+      <div class="links"><a href="work/flood-drought-monitor.html">Results</a><a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">Code</a><a href="work/south-sudan-climate.html">The original system</a></div>
+    </div>
+  </article>
+
+  <article class="feature">
+    <a class="thumb" href="work/methane-s5p.html" tabindex="-1" aria-hidden="true">
+      <img src="images/thumbs/methane.webp" alt="">
+    </a>
+    <div class="body">
+      <h3><a href="work/methane-s5p.html">Methane over western Turkmenistan from Sentinel-5P</a></h3>
+      <p>Three years of Sentinel-5P methane, 2023–2025, mapped against the regional median with the Earth Engine Python API.</p>
+      <div class="links"><a href="work/methane-s5p.html">Is it real?</a><a href="https://github.com/JackPhilpott/methane-s5p-explorer">Code</a></div>
+    </div>
+  </article>
+
+  <article class="feature">
+    <a class="thumb" href="work/valencia-2024-flood-mapping.html" tabindex="-1" aria-hidden="true">
+      <img src="images/thumbs/valencia-flood.webp" alt="">
+    </a>
+    <div class="body">
+      <h3><a href="work/valencia-2024-flood-mapping.html">Flood extent of the October 2024 Valencia floods from Sentinel-1</a></h3>
+      <p>The flood extent in the first radar pass after the floods, validated against Copernicus EMS, with a recession series and tests of building-extraction models.</p>
+      <div class="links"><a href="work/valencia-2024-flood-mapping.html">Interactive map</a><a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping">Code</a></div>
+    </div>
+  </article>
+</div>
+```
+
+Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, South Sudan and on global programmes. I'm currently a Senior Research Officer with IMPACT Initiatives (REACH), leading the 2026 needs assessment for northern Nigeria from Dakar.
+
 :::
 
 :::
@@ -43,49 +86,6 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
   <div><dt>Countries</dt><dd>Nigeria · Senegal · Ukraine · South Sudan · Italy</dd></div>
   <div><dt>Languages</dt><dd>English (native) · Spanish (basic) · French (beginner)</dd></div>
 </dl>
-
-<div class="section-head">
-  <h2 id="remote-sensing">Remote sensing</h2>
-  <a href="work/index.html#category=Code">All code →</a>
-</div>
-
-<div class="feature-grid">
-  <article class="feature">
-    <a class="thumb" href="work/flood-drought-monitor.html" tabindex="-1" aria-hidden="true">
-      <img src="images/thumbs/flood-monitor.webp" alt="" loading="lazy">
-    </a>
-    <div class="body">
-      <p class="eyebrow">Earth Engine · South Sudan · 2026</p>
-      <h3><a href="work/flood-drought-monitor.html">Flood and drought indicators for South Sudan's 79 counties</a></h3>
-      <p>Monthly rainfall, vegetation and open-water indicators, 2019–2025, from open satellite data: an open-data rebuild of a system I ran at REACH.</p>
-      <div class="links"><a href="work/flood-drought-monitor.html">Results</a><a href="https://github.com/JackPhilpott/south-sudan-flood-drought-monitor">Code</a><a href="work/south-sudan-climate.html">The original system</a></div>
-    </div>
-  </article>
-
-  <article class="feature">
-    <a class="thumb" href="work/methane-s5p.html" tabindex="-1" aria-hidden="true">
-      <img src="images/thumbs/methane.webp" alt="" loading="lazy">
-    </a>
-    <div class="body">
-      <p class="eyebrow">Earth Engine · Turkmenistan · 2026</p>
-      <h3><a href="work/methane-s5p.html">Methane over western Turkmenistan from Sentinel-5P</a></h3>
-      <p>Three years of Sentinel-5P methane, 2023–2025, mapped against the regional median with the Earth Engine Python API.</p>
-      <div class="links"><a href="work/methane-s5p.html">Is it real?</a><a href="https://github.com/JackPhilpott/methane-s5p-explorer">Code</a></div>
-    </div>
-  </article>
-
-  <article class="feature">
-    <a class="thumb" href="work/valencia-2024-flood-mapping.html" tabindex="-1" aria-hidden="true">
-      <img src="images/thumbs/valencia-flood.webp" alt="" loading="lazy">
-    </a>
-    <div class="body">
-      <p class="eyebrow">Earth Engine · Spain · 2026</p>
-      <h3><a href="work/valencia-2024-flood-mapping.html">Flood extent of the October 2024 Valencia floods from Sentinel-1</a></h3>
-      <p>The flood extent in the first radar pass after the floods, validated against Copernicus EMS, with a recession series and tests of building-extraction models.</p>
-      <div class="links"><a href="work/valencia-2024-flood-mapping.html">Interactive map</a><a href="https://github.com/JackPhilpott/valencia-2024-flood-mapping">Code</a></div>
-    </div>
-  </article>
-</div>
 
 <div class="section-head">
   <h2 id="selected-work">Selected work</h2>
@@ -142,43 +142,49 @@ Seven years with IMPACT Initiatives (REACH), ICRC and FAO, in Nigeria, Ukraine, 
   </article>
 </div>
 
-<div class="section-head">
-  <h2 id="experience">Experience</h2>
-  <a href="files/CV_JackPhilpott.pdf">Full CV (PDF) →</a>
-</div>
-<ul class="cv-list">
-  <li><span class="when">2026 – now</span><span class="what"><strong>Senior Research Officer</strong>, IMPACT Initiatives (REACH)<span class="where">Nigeria mission, based in Dakar, Senegal</span></span></li>
-  <li><span class="when">2025 – 2026</span><span class="what"><strong>GIS &amp; Data Specialist</strong>, International Committee of the Red Cross (ICRC)<span class="where">Kyiv, Ukraine</span></span></li>
-  <li><span class="when">2023 – 2024</span><span class="what"><strong>Geospatial Analyst</strong>, Food and Agriculture Organization of the UN (FAO)<span class="where">Rome, Italy</span></span></li>
-  <li><span class="when">2019 – 2022</span><span class="what"><strong>Junior GIS Officer to GIS Specialist</strong>, IMPACT Initiatives (REACH)<span class="where">Juba, South Sudan</span></span></li>
-  <li><span class="when">2018 – 2019</span><span class="what"><strong>GIS Intern</strong>, IMPACT Initiatives (REACH)<span class="where">Kyiv, Ukraine</span></span></li>
-</ul>
+<details class="fold" id="experience-panel">
+  <summary><h2 id="experience">Experience</h2></summary>
+  <div class="fold-body">
+    <p class="fold-link"><a href="files/CV_JackPhilpott.pdf">Full CV (PDF) →</a></p>
+    <ul class="cv-list">
+      <li><span class="when">2026 – now</span><span class="what"><strong>Senior Research Officer</strong>, IMPACT Initiatives (REACH)<span class="where">Nigeria mission, based in Dakar, Senegal</span></span></li>
+      <li><span class="when">2025 – 2026</span><span class="what"><strong>GIS &amp; Data Specialist</strong>, International Committee of the Red Cross (ICRC)<span class="where">Kyiv, Ukraine</span></span></li>
+      <li><span class="when">2023 – 2024</span><span class="what"><strong>Geospatial Analyst</strong>, Food and Agriculture Organization of the UN (FAO)<span class="where">Rome, Italy</span></span></li>
+      <li><span class="when">2019 – 2022</span><span class="what"><strong>Junior GIS Officer to GIS Specialist</strong>, IMPACT Initiatives (REACH)<span class="where">Juba, South Sudan</span></span></li>
+      <li><span class="when">2018 – 2019</span><span class="what"><strong>GIS Intern</strong>, IMPACT Initiatives (REACH)<span class="where">Kyiv, Ukraine</span></span></li>
+    </ul>
+  </div>
+</details>
 
-<h2 id="skills">Skills</h2>
-<div class="skill-groups">
-  <section>
-    <h3>Research and surveys</h3>
-    <ul class="chips"><li>Needs assessments (MSNA)</li><li>Sampling design</li><li>Questionnaire design</li><li>KoboToolbox</li><li>Data quality assurance</li><li>IPC and Cadre Harmonisé</li></ul>
-  </section>
-  <section>
-    <h3>Data and code</h3>
-    <ul class="chips"><li>R (primary)</li><li>Python</li><li>SQL</li><li>PostgreSQL and PostGIS</li><li>Google BigQuery</li><li>Git</li></ul>
-  </section>
-  <section>
-    <h3>GIS and remote sensing</h3>
-    <ul class="chips"><li>ArcGIS Pro</li><li>QGIS</li><li>Google Earth Engine</li><li>FME</li><li>Satellite image classification</li></ul>
-  </section>
-  <section>
-    <h3>Dashboards and maps</h3>
-    <ul class="chips"><li>R Shiny</li><li>Power BI</li><li>Tableau</li><li>ArcGIS Dashboards and StoryMaps</li><li>Cartographic design</li></ul>
-  </section>
-  <section>
-    <h3>Ways of working</h3>
-    <ul class="chips"><li>Team leadership</li><li>Partner coordination</li><li>Training</li><li>AI-assisted development</li></ul>
-  </section>
-  <section>
-    <h3>Education</h3>
-    <ul class="plain"><li><strong>MSc Geographic Information Science</strong> (Merit), UCL, 2018</li><li><strong>BSc Physical Geography</strong>, Swansea University, 2016</li></ul>
-  </section>
-</div>
+<details class="fold" id="skills-panel">
+  <summary><h2 id="skills">Skills</h2></summary>
+  <div class="fold-body">
+    <div class="skill-groups">
+      <section>
+        <h3>Research and surveys</h3>
+        <ul class="chips"><li>Needs assessments (MSNA)</li><li>Sampling design</li><li>Questionnaire design</li><li>KoboToolbox</li><li>Data quality assurance</li><li>IPC and Cadre Harmonisé</li></ul>
+      </section>
+      <section>
+        <h3>Data and code</h3>
+        <ul class="chips"><li>R (primary)</li><li>Python</li><li>SQL</li><li>PostgreSQL and PostGIS</li><li>Google BigQuery</li><li>Git</li></ul>
+      </section>
+      <section>
+        <h3>GIS and remote sensing</h3>
+        <ul class="chips"><li>ArcGIS Pro</li><li>QGIS</li><li>Google Earth Engine</li><li>FME</li><li>Satellite image classification</li></ul>
+      </section>
+      <section>
+        <h3>Dashboards and maps</h3>
+        <ul class="chips"><li>R Shiny</li><li>Power BI</li><li>Tableau</li><li>ArcGIS Dashboards and StoryMaps</li><li>Cartographic design</li></ul>
+      </section>
+      <section>
+        <h3>Ways of working</h3>
+        <ul class="chips"><li>Team leadership</li><li>Partner coordination</li><li>Training</li><li>AI-assisted development</li></ul>
+      </section>
+      <section>
+        <h3>Education</h3>
+        <ul class="plain"><li><strong>MSc Geographic Information Science</strong> (Merit), UCL, 2018</li><li><strong>BSc Physical Geography</strong>, Swansea University, 2016</li></ul>
+      </section>
+    </div>
+  </div>
+</details>
 ```
