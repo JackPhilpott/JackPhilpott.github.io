@@ -19,7 +19,7 @@ image-alt: "Preview card for “A 30,000-household needs assessment under access
 
 ## The challenge
 
-A Multi-Sector Needs Assessment (MSNA) is a large household survey whose findings help decide where humanitarian aid goes. In 2026 the northern Nigeria MSNA had to reach displaced people, refugees and host communities across 11 states, where insecurity put large areas out of reach, with 22 partners collecting more than 1,000 interviews a day at peak.
+This household survey helps decide where humanitarian aid goes. It had to reach displaced people, refugees and host communities across 11 states, where insecurity put large areas out of reach.
 
 ## What I did
 

@@ -19,7 +19,7 @@ image-alt: "Preview card for “Flood and drought monitoring from satellite data
 
 ## The challenge
 
-South Sudan had successive years of severe flooding from 2019 to 2021, with drought in other parts of the country. Much of the affected area was hard to reach on the ground, and partners needed regular, consistent information on where flooding and drought were happening and where they were likely to strike again.
+South Sudan had severe flooding from 2019 to 2021, and drought elsewhere, often in areas hard to reach on the ground. Partners needed regular information on where both were happening and likely to strike again.
 
 ## What I did
 
