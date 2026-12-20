@@ -44,6 +44,15 @@ From late 2019 to 2022 I designed and ran a flood and drought monitoring system 
 - [Did it work?](south-sudan-monitoring-review.qmd): a retrospective review of the original system against the OECD-DAC criteria
 
 ```{=html}
+<section class="built-footer" aria-label="About this page">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Python</li><li>Earth Engine API</li><li>Sentinel-1 and Sentinel-2</li><li>CHIRPS</li><li>MODIS NDVI</li><li>numpy</li><li>Leaflet</li><li>pytest</li><li>GitHub Actions CI</li>
+    </ul>
+  </div>
+</section>
+
 <div class="next-link">
   <a href="index.html">← All work</a>
 </div>

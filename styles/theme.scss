@@ -238,6 +238,14 @@ th { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.06em; te
 
 .next-link { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--jp-rule); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-weight: 600; }
 
+// "How I built this" line at the foot of a work page (work/flood-drought-monitor.qmd,
+// work/valencia-2024-flood-mapping.qmd). Same look as the methane and review pages, which
+// style their own copy in methane.css and ssd-review.css.
+.built-footer { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--jp-rule); }
+.built-footer .built { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.7rem; }
+.built-footer .built-k { font-family: var(--jp-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--jp-muted); }
+.built-footer .built .chips li { font-size: 0.85rem; }
+
 // Phones only:
 // - a table wider than the column scrolls inside its own box, so the page does not scroll sideways.
 //   A faint shadow marks each side that has more to scroll: the two covers (page background) move

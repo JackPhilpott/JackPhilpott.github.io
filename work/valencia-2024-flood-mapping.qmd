@@ -63,6 +63,15 @@ On 29 October 2024 a cut-off low, locally called a DANA, brought torrential rain
 - [A4 map sheet (PDF)](https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/flood_map_sheet.pdf) and [one-page analyst brief (PDF)](https://github.com/JackPhilpott/valencia-2024-flood-mapping/blob/main/outputs/products/analyst_brief.pdf), both marked as portfolio demonstrations, not official products
 
 ```{=html}
+<section class="built-footer" aria-label="About this page">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Python</li><li>Earth Engine API</li><li>Sentinel-1 change detection</li><li>numpy</li><li>Validation against CEMS</li><li>PyTorch</li><li>Leaflet</li><li>pytest</li><li>GitHub Actions CI</li>
+    </ul>
+  </div>
+</section>
+
 <div class="next-link">
   <a href="index.html">← All work</a>
 </div>
