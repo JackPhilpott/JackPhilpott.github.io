@@ -6,6 +6,8 @@ image: ../images/og/work/nigeria-msna.jpg
 image-alt: "Preview card for “A 30,000-household needs assessment under access constraints”: a map of sampled, replacement and inaccessible clusters (synthetic data)."
 ---
 
+![The monitoring dashboard's progress page, as used on the real survey, running on synthetic data.](../images/dashboard_progress.webp){loading="lazy" fig-alt="Dashboard page with progress totals, a daily submissions chart and progress by region and partner. Synthetic data."}
+
 ```{=html}
 <dl class="dataplate">
   <div><dt>My role</dt><dd>Research lead for the assessment; led and supported a team of three</dd></div>
@@ -30,8 +32,6 @@ A Multi-Sector Needs Assessment (MSNA) is a large household survey whose finding
 
 - Findings presented to Nigeria's Cadre Harmonisé food security analysis, to 30+ partner organisations in a half-day workshop, and to donors (November 2026).
 - Each stage rebuilt as a public, runnable repository on synthetic data, so the methods can be seen without exposing survey data.
-
-![The monitoring dashboard's progress page, as used on the real survey, running on synthetic data.](../images/dashboard_progress.webp){loading="lazy" fig-alt="Dashboard page with progress totals, a daily submissions chart and progress by region and partner. Synthetic data."}
 
 ::: {.light-content}
 ![The sample after two rounds of resampling: sampled, replacement and inaccessible clusters. Synthetic data, not real findings.](../images/map_sample_light.webp){loading="lazy" fig-alt="Map of the 11 states with sampled, replacement and inaccessible clusters. Synthetic data."}
