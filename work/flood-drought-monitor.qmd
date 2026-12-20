@@ -10,10 +10,30 @@ From late 2019 to 2022 I designed and ran a flood and drought monitoring system 
 
 ```{=html}
 <figure class="map-embed dashboard-embed column-page">
-  <iframe src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html"
+  <iframe id="ssd-dashboard" data-src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html"
           title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025"
-          loading="lazy"></iframe>
+          loading="lazy" hidden></iframe>
+  <noscript><iframe src="https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html"
+          title="Interactive dashboard of monthly flood, rainfall and vegetation indicators for South Sudan's counties, 2019–2025"
+          loading="lazy"></iframe></noscript>
 </figure>
+<script>
+// The dashboard follows this page's light or dark mode (Quarto marks <body> quarto-light or quarto-dark):
+// it opens in it through theme= in its address, then a message tells it each change, without a reload.
+(function () {
+  var frame = document.getElementById("ssd-dashboard"), src = frame.getAttribute("data-src");
+  var origin = new URL(src).origin;
+  function mode() { return document.body.classList.contains("quarto-dark") ? "dark" : "light"; }
+  var sent = mode();
+  function post() { frame.contentWindow.postMessage({ type: "jp-theme", theme: sent }, origin); }
+  frame.hidden = false;
+  frame.src = src + "#theme=" + sent;
+  frame.addEventListener("load", post);
+  new MutationObserver(function () {
+    if (mode() !== sent) { sent = mode(); post(); }
+  }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+})();
+</script>
 ```
 
 ## Links
