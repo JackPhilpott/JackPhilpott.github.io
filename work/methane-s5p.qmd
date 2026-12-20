@@ -170,11 +170,18 @@ Rough terrain and water fail the quality filter, so some places have almost no r
 :::::
 ::::::
 
-::: {#context .m-step .m-quiet}
-[Context]{.eyebrow}
+```{=html}
+<details class="notes m-context" id="context">
+  <summary>Context</summary>
+  <div class="notes-body">
+```
 
 The band is consistent with oil and gas production areas, and coincides with the highest density of point sources found by [Irakulis-Loitxate et&nbsp;al. (2022)](https://doi.org/10.1021/acs.est.1c04873). That's a coincidence of place, not proof of source.
-:::
+
+```{=html}
+  </div>
+</details>
+```
 
 :::::: {#rising .m-step}
 ::::: {.m-text}
