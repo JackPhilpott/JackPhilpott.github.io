@@ -126,6 +126,12 @@ PAGES = {
         "caption": "Historical backtest, not a current forecast",
         "alt": "a map of South Sudan's counties shaded by the model's chance of entering phase 4+, June 2024 round (historical backtest)",
     },
+    "work/displacement-corridors.qmd": {
+        "eyebrow": "Displacement · Sahel, Lake Chad and Darfur · 2026",
+        "visual": {"kind": "image", "src": "images/thumbs/displacement-corridors.webp"},
+        "caption": "Year-end stocks, no routes",
+        "alt": "a map of arcs from Sudan to the countries where people from Sudan were living at the end of 2025, Chad in orange",
+    },
 }
 
 

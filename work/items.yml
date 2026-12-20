@@ -1,3 +1,14 @@
+- title: Sudan in every direction
+  subtitle: Displacement · Sahel, Lake Chad and Darfur · 2026
+  description: "Where people displaced from seven countries were living at each year's end, 2010 to 2025: one war, the floods that moved no one abroad, and a creep to the coast."
+  categories:
+  - Case study
+  - Map
+  - IM & displacement
+  - Code
+  path: displacement-corridors.qmd
+  image: ../images/thumbs/displacement-corridors.webp
+  image-alt: ''
 - title: Can open data see a food crisis coming?
   subtitle: Early warning · South Sudan · 2026
   description: Which South Sudan counties will slide into a food-security emergency next? A backtested model from open data, scored against FEWS NET.

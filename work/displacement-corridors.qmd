@@ -1,0 +1,174 @@
+---
+title: "Sudan in every direction"
+subtitle: "Where people displaced from the Sahel, Lake Chad and Darfur were living at each year's end, 2010 to 2025. Open data, year-end stocks, no routes."
+pagetitle: "Sudan in every direction: displacement across the Sahel, Lake Chad and Darfur, 2010 to 2025"
+image: ../images/og/work/displacement-corridors.jpg
+image-alt: "Preview card for “Sudan in every direction”: a map of arcs from Sudan to the countries where people from Sudan were living at the end of 2025, Chad in orange."
+page-layout: article
+format:
+  closeread-html:
+    # closeread's format does not inherit _quarto.yml's html options: these repeat them.
+    theme:
+      light: [cosmo, ../styles/theme.scss]
+      dark: [cosmo, ../styles/theme.scss, ../styles/theme-dark.scss]
+    respect-user-color-scheme: true
+    lang: en-GB
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    anchor-sections: false
+    css:
+      - ../styles/viz/jp-viz.css
+      - displacement-corridors/viz-modules.css
+      - displacement-corridors/case_study.css
+    include-in-header:
+      - text: |
+          <script src="https://cdn.jsdelivr.net/npm/deck.gl@9.4.2/dist.min.js" integrity="sha384-oJyBrWbHADg6XmcHj3WGQzUa7uBMe9iAcQAUngbIjH/RrtPGtAkvid7x/cRga7fk" crossorigin="anonymous"></script>
+    include-after-body:
+      - ../_includes/a11y-fixes.html
+      - text: |
+          <script type="module" src="displacement-corridors/case_study.js"></script>
+cr-section:
+  layout: sidebar-left
+cr-style:
+  section-background-color: transparent
+  narrative-background-color-sidebar: transparent
+  narrative-font-family: var(--bs-body-font-family)
+  narrative-font-size: 1.12rem
+resources:
+  - displacement-corridors/case_study.js
+  - displacement-corridors/viz/arcs.js
+  - displacement-corridors/viz/association.js
+  - displacement-corridors/viz/burkina.js
+  - displacement-corridors/viz/common.js
+  - displacement-corridors/viz/hidden.js
+  - displacement-corridors/viz/lakechad.js
+  - displacement-corridors/viz/returns.js
+  - displacement-corridors/viz/timeline.js
+  - displacement-corridors/viz/units.js
+  - displacement-corridors/data/arcs.json
+  - displacement-corridors/data/association.json
+  - displacement-corridors/data/burkina.json
+  - displacement-corridors/data/countries.json
+  - displacement-corridors/data/hidden.json
+  - displacement-corridors/data/lakechad.json
+  - displacement-corridors/data/returns.json
+  - displacement-corridors/data/timeline.json
+  - displacement-corridors/data/README.md
+  - ../styles/viz/jp-viz.js
+---
+
+```{=html}
+<p class="spoiler"><strong>Short answer:</strong> one war. Sudan accounts for two thirds of the rise since 2010 in people abroad from these seven countries, nearly all of it since 2022. The 2024 floods caused 3.7 million displacements inside Niger, Chad and Nigeria and barely moved the numbers abroad.</p>
+
+<figure class="cs-hero" id="hero">
+  <div id="hero-arcs"></div>
+  <figcaption>People from Sudan living in each host country at the year's end, 2022 to 2025. Chad in orange. These are where people were counted at each year's end, not routes.</figcaption>
+</figure>
+```
+
+:::::{.cr-section}
+
+:::{#cr-hidden}
+```{=html}
+<div class="stage"><div id="story-hidden"></div></div>
+```
+:::
+
+:::{#cr-burkina}
+```{=html}
+<div class="stage"><div id="story-burkina"></div></div>
+```
+:::
+
+:::{#cr-lakechad}
+```{=html}
+<div class="stage"><div id="story-lakechad"></div></div>
+```
+:::
+
+:::{#cr-assoc}
+```{=html}
+<div class="stage"><div id="story-assoc"></div></div>
+```
+:::
+
+:::{#cr-timeline}
+```{=html}
+<div class="stage"><div id="story-timeline"></div></div>
+```
+:::
+
+::::{.progress-block}
+
+:::{focus-on="cr-hidden" .story-step mode="floods"}
+**What the arcs hide.** In 2024, floods caused 3.7 million new displacements inside Niger, Chad and Nigeria. The number of people abroad rose by about 82,000 in all: about one more person abroad for every 45 displacements at home.
+:::
+
+:::{focus-on="cr-hidden" .story-step mode="sudan"}
+**Sudan's war moved both.** Six million displacements inside in 2023, and the number abroad nearly doubled. Six of the seven countries hold several displaced people inside for every one abroad. Mali is the exception.
+:::
+
+:::{focus-on="cr-burkina" .story-step}
+**Burkina Faso turns south, and sideways.** The coastal states hosted almost no one from the Sahel before 2022. By 2024 they held 19%, nearly all from Burkina Faso. The bigger moves of 2025 were sideways: to Mali, and from Mali to Mauritania.
+:::
+
+:::{focus-on="cr-lakechad" .story-step}
+**Lake Chad.** Nigerians abroad: Cameroon has been flat since 2020. Niger keeps rising.
+:::
+
+:::{focus-on="cr-assoc" .story-step}
+**An association, not a cause.** Years with more new conflict displacement, or more battle deaths, tend to be years when more people are counted abroad. Disaster displacement shows no such pattern.
+:::
+
+:::{focus-on="cr-timeline" .story-step}
+**Context, dated.** Eight events, each with a source. They sit beside the numbers. They do not explain them.
+:::
+
+::::
+
+:::::
+
+```{=html}
+<section class="cs-after" aria-label="The same war, seen from the south">
+  <div class="cs-panel">
+    <p class="step-lead">The same war, seen from the south</p>
+    <p>In 2023, 386,793 South Sudanese refugees returned from Sudan. That was the wave my <a href="https://github.com/JackPhilpott/south-sudan-food-security-early-warning">South Sudan food-security backtest</a> never saw: its open-data model missed the June 2024 round while the analysts, who knew about the returnees, did not.</p>
+  </div>
+  <div class="cs-panel">
+    <div id="after-returns"></div>
+  </div>
+</section>
+
+<section class="cs-foot" aria-label="How this was built">
+  <div class="built">
+    <span class="built-k">How I built this:</span>
+    <ul class="chips">
+      <li>Python</li><li>DuckDB</li><li>GeoParquet</li><li>pytest</li><li>bootstrap intervals</li><li>deck.gl arcs</li><li>hand-written SVG and JavaScript</li><li>house chart style</li><li>Quarto</li><li>closeread</li>
+    </ul>
+  </div>
+  <details class="notes" id="notes">
+    <summary>Notes for the curious</summary>
+    <div class="notes-body">
+```
+
+**The question.** Where were people displaced from Mali, Burkina Faso, Niger, Nigeria, Chad, Cameroon and Sudan living at the end of each year from 2010 to 2025, and how did that compare with displacement inside those countries? Six hypotheses were written down before the data came in (coastal shift, Lake Chad plateau, Sudan's scale, inside against abroad, floods against conflict) and each has a verdict in the repo's [findings](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/docs/findings_day2.md).
+
+**What a number means.** Every arc and every host figure is UNHCR's year-end stock of refugees and asylum-seekers from one origin living in one host. It is where people were counted on 31 December, not how they got there: the arcs are drawn between country centroids and say nothing about routes. Refugees alone is given as a second column in every table. The change from one year-end to the next mixes arrivals, departures, recognitions, returns and registration catching up. IDMC's "new displacements" count movements, not people, within a year: one person displaced twice is counted twice; its year-end stock counts people. The per-1,000 rates use the host's population in the same year.
+
+**Checks.** The UNHCR download matches UNHCR's per-country copies on HDX row for row (4,249 of 4,249 rows; a consistency check, since both come from one database). The IDMC files match all 18 headline figures printed in IDMC's GRID 2026 report at the report's precision. The full list, including every mismatch between IDMC's file and UNHCR's republication of it, is in [checks](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/docs/checks.md). Two figures were read by hand from the Refugee Data Finder, which does not answer scripts.
+
+**The one statistic.** Spearman's rank correlation between a country-year's change in people abroad and, in turn, the same year's new conflict displacements, new disaster displacements and UCDP battle deaths, over seven countries and 2011 to 2025; the interval is a 95% percentile bootstrap from 2,000 resamples of the country-years. It is a description of two series moving together across country-years. It is not a model and it does not say what caused what.
+
+**Data and licences.** [UNHCR Refugee Population Statistics Database](https://www.unhcr.org/refugee-statistics/) ([terms of use](https://www.unhcr.org/terms-use-datasets); CC BY 4.0 except where otherwise provided): refugees, asylum-seekers and returned refugees by origin, host and year. [IDMC Global Internal Displacement Database](https://www.internal-displacement.org/database/displacement-data/), GRID 2026 release, via HDX: new and total internal displacements by conflict and by disaster, licensed **CC BY-NC-SA 3.0 IGO**; the paired bars, the association chart and the files behind them are IDMC-derived and carry that licence. [UCDP Georeferenced Event Dataset 26.1](https://ucdp.uu.se/downloads/) (CC BY 4.0): battle-related deaths, aggregated to country and year, never shown as points. [World Bank WDI](https://data.worldbank.org/indicator/SP.POP.TOTL) population (CC BY 4.0). [Natural Earth](https://www.naturalearthdata.com/) 1:50m countries (public domain), simplified; the boundaries shown do not imply any position on their status. Timeline events are from UN News, OCHA and UNHCR, one link per event. No IOM DTM data (its terms on HDX forbid derivative works) and no ACLED.
+
+**Limitations.** Year-end stocks hide everything that happens within a year. Asylum-seeker counts depend on each host's registration, so the same movement can look large in one host and absent in another; Libya's Sudanese count rose from 31,103 (2023) to 639,166 (2025), which reads as registration catching up as much as arrivals. Burkina Faso's IDMC conflict stock is one figure (2,062,534) carried from 2023 to 2025. Nigeria's 2013 IDMC stock differs between IDMC's file (3.3 million) and UNHCR's copy of it (1.03 million). UNHCR's 2025 United States row with origin "unknown" is excluded from every comparison. Seven countries and fifteen years give about 95 country-years for the correlation: enough for a rank, not for anything finer. Nothing here is a forecast.
+
+**Everything else.** The [decision log](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/docs/decisions.md) (every choice with its date and reason), the [data notes](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/data/README.md) and the [code](https://github.com/JackPhilpott/displacement-corridors-africa), which downloads every file by script with a SHA-256 manifest and loads it into DuckDB. The arcs use [deck.gl](https://deck.gl/) 9.4.2 (MIT), loaded from a CDN at a fixed version with an integrity hash; the scroll layout is [closeread](https://github.com/qmd-lab/closeread) 1.0.1 (MIT); the other charts are hand-written SVG and JavaScript in the house chart style of this site. Built with AI-assisted development, reviewed and tested by me.
+
+```{=html}
+    </div>
+  </details>
+</section>
+```
