@@ -64,7 +64,7 @@ A month gives each cell only 4 to 23 valid readings on average. Three years give
 <figure class="m-chart" id="bars-fig" aria-labelledby="bars-cap">
   <p class="m-chart-title" id="bars-cap">Valid readings per cell, each month</p>
   <div class="m-chart-body" id="bars"></div>
-  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="bars-table"></div></details>
+  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="bars-table" tabindex="0" role="region" aria-label="Valid readings per cell, each month: table"></div></details>
   <p class="m-placeholder" id="slider-placeholder">Coming next: a slider that averages 1 to 36 monthly maps.</p>
 </figure>
 ```
@@ -195,7 +195,7 @@ The regional average rose about 24&nbsp;ppb in two years. Not a trend estimate: 
   <p class="m-chart-title" id="steps-cap">Regional mean methane column, ppb</p>
   <div class="m-legend" id="steps-legend"></div>
   <div class="m-chart-body" id="steps"></div>
-  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="steps-table"></div></details>
+  <details class="m-table"><summary>The chart as a table</summary><div class="m-table-body" id="steps-table" tabindex="0" role="region" aria-label="Regional mean methane column, ppb: table"></div></details>
 </figure>
 ```
 :::::

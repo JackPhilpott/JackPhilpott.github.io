@@ -10,6 +10,10 @@ $jp-accent-soft: #17323A;
 $jp-rule: #24393F;
 $jp-on-accent: #0E181C;
 
+// Inline code: a lifted violet on a dark chip (6.2:1 on the chip, 6.9:1 or more on the page and surfaces).
+$code-color: #D2A8FF;
+$code-bg: #24393F;
+
 /*-- scss:rules --*/
 
 // The flood dashboard paints its own dark page; until it has loaded, its frame matches the dark site.
