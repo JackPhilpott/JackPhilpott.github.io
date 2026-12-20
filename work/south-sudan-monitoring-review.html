@@ -78,9 +78,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-16db538b2ef1017a91ef9487759d17ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3c9e3de8f8f416c3e3ac7ff25931c884.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-a4a934566c961342e33b89326bffe327.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f2c6b0d25e0f53ff826d5d2796b9d1fc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-a4a934566c961342e33b89326bffe327.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-5e812b84996bd1132d68475e86d3ee97.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-33eb11e3df5bb7b2f28aa1dd0509d829.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-5e812b84996bd1132d68475e86d3ee97.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
 <script src="../site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
 <script src="../site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
@@ -360,10 +360,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-font-size: 1.12rem;
---cr-narrative-font-family: var(–bs-body-font-family);
---cr-narrative-background-color-sidebar: transparent;
+          --cr-narrative-font-family: var(–bs-body-font-family);
 --cr-section-background-color: transparent;
+--cr-narrative-font-size: 1.12rem;
+--cr-narrative-background-color-sidebar: transparent;
         }
       </style>
     
@@ -575,6 +575,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>It later fed REACH’s Shocks Monitoring Index (SMI) and Integrated Needs Tracking (INT), which flagged areas of concern for the inter-agency Needs Analysis Working Group.</p>
 <p>The design assumed that satellites see the ground often enough, that users act on early flags, and that county-level results are fine-grained enough to target a response.</p>
 <h3>Evaluation matrix</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Evaluation matrix">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -629,6 +630,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
+</div>
 <h3>Findings</h3>
 <div id="finding-relevance" class="finding">
 <p><strong>Relevance (strong evidence).</strong> The system filled a gap REACH had identified: its 2021 terms of reference noted that no analytical system in South Sudan brought multiple data sources together to monitor the severity and frequency of shocks. OCHA, the clusters and partners used it for flood preparedness, response planning and early-warning reports.</p>
@@ -702,7 +704,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <a href="index.html">All work →</a>
 </div>
 <div class="cell hidden">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="351" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 350;"><span id="cb1-351"><a href="#cb1-351" aria-hidden="true" tabindex="-1"></a>ssdReview <span class="op">=</span> <span class="im">import</span>(<span class="kw">new</span> <span class="fu">URL</span>(<span class="st">"ssd-review/ssd-review.js"</span><span class="op">,</span> <span class="bu">document</span><span class="op">.</span><span class="at">baseURI</span>)<span class="op">.</span><span class="at">href</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="355" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 354;"><span id="cb1-355"><a href="#cb1-355" aria-hidden="true" tabindex="-1"></a>ssdReview <span class="op">=</span> <span class="im">import</span>(<span class="kw">new</span> <span class="fu">URL</span>(<span class="st">"ssd-review/ssd-review.js"</span><span class="op">,</span> <span class="bu">document</span><span class="op">.</span><span class="at">baseURI</span>)<span class="op">.</span><span class="at">href</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display hidden">
 <div id="ojs-cell-1" data-nodetype="declaration">
 
@@ -710,7 +712,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div class="cell hidden">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="357" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 356;"><span id="cb2-357"><a href="#cb2-357" aria-hidden="true" tabindex="-1"></a>ssdReview<span class="op">.</span><span class="fu">setStep</span>(crTriggerIndex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="361" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 360;"><span id="cb2-361"><a href="#cb2-361" aria-hidden="true" tabindex="-1"></a>ssdReview<span class="op">.</span><span class="fu">setStep</span>(crTriggerIndex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display hidden">
 <div id="ojs-cell-2" data-nodetype="expression">
 
