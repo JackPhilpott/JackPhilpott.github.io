@@ -9,9 +9,9 @@ image-alt: "Preview card for “Flood extent of the October 2024 Valencia floods
 ```{=html}
 <figure class="ab-compare" id="radar-compare" style="--pos: 50%">
   <div class="ab-frame">
-    <img class="ab-after" src="../images/valencia/s1_after.webp" width="800" height="1103" loading="lazy"
+    <img class="ab-after" draggable="false" src="../images/valencia/s1_after.webp" width="800" height="1103" loading="lazy"
          alt="Sentinel-1 radar image of the study area on 31 October 2024, after the floods: large dark, smooth areas surround the Albufera lake and run south along the coast.">
-    <img class="ab-before" src="../images/valencia/s1_before.webp" width="800" height="1103" loading="lazy"
+    <img class="ab-before" draggable="false" src="../images/valencia/s1_before.webp" width="800" height="1103" loading="lazy"
          alt="Sentinel-1 radar image of the study area before the floods, median of 25 September to 19 October 2024: mostly grey land, with the Albufera lake as the one large dark area.">
     <div class="ab-divider" aria-hidden="true"></div>
     <p class="ab-tag ab-tag-before" aria-hidden="true">Before</p>
