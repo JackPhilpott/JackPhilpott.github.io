@@ -27,6 +27,15 @@
   path: south-sudan-monitoring-review.qmd
   image: ../images/thumbs/ssd-review.webp
   image-alt: ''
+- title: Livestock emissions, square by square
+  subtitle: FAO · Global · 2023–24
+  description: FAO's 2023 findings on livestock emissions in 100 squares. I contributed analysis to the report and built the public GLEAM R Shiny dashboard.
+  categories:
+  - Case study
+  - EO & climate
+  path: gleam-livestock-emissions.qmd
+  image: ../images/thumbs/gleam-emissions.webp
+  image-alt: ''
 - title: Survey monitoring dashboard (public demo)
   subtitle: Public demo · Nigeria · 2026
   description: The dashboard used on the 2026 Nigeria MSNA, running on synthetic data. R Shiny.
