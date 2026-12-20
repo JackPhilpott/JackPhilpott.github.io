@@ -181,21 +181,21 @@ Better productivity and efficiency along the whole value chain is what FAO calls
 
 **A fifth lever.** Feeding pigs household food waste can sharply cut nitrogen emissions, but needs infrastructure, policy and regulation to keep feed safe and avoid disease outbreaks such as African swine fever.
 
-**What's not here.** The report quantifies its mitigation options in more detail than its news release. Every number on this page comes from that release, so the page stays at the release's level of detail.
+**What's not here.** The report quantifies its mitigation options in more detail than its news release. Every number on this page is quoted from that release, so the page stays at the release's level of detail. The table below also gives the report's own page for each number found there.
 
 **Sources for every number.**
 
 | Number on the page | From | Wording in the source |
 |----------------------------|--------------------|----------------------------------------------------|
-| 6.2 billion tonnes a year, 2015 | Release | "In 2015, livestock agrifood systems … accounted for approximately 6.2 billion tonnes of CO2 equivalent emissions (GtCO2eq) per year" |
-| About 12% of human-caused emissions | Release | "equal to around 12 percent of all anthropogenic GHG emissions" |
+| 6.2 billion tonnes a year, 2015 | Release; report pp. x, xi, 4 | "In 2015, livestock agrifood systems … accounted for approximately 6.2 billion tonnes of CO2 equivalent emissions (GtCO2eq) per year" |
+| About 12% of human-caused emissions | Release; report pp. x, xi, 4 | "equal to around 12 percent of all anthropogenic GHG emissions" |
 | About 40% of agrifood emissions; about 16 billion tonnes (notes only) | Release | "about 40 percent of total emissions from agrifood systems, estimated by FAO at about 16 GtCO2eq" |
-| Cattle 62%, 3.8 billion tonnes; pigs 14%; chickens 9%; buffaloes 8%; small ruminants 7% | Release | "cattle - including meat and milk - contribute around 3.8 GtCO2 equivalent per year, or 62 percent of the livestock total, while 14 percent are attributed to pigs, 9 percent to chickens, 8 percent to buffaloes and 7 percent to small ruminants" |
-| Meat about two-thirds, milk 30%, eggs the rest | Release | "meat production accounts for two-thirds of the emissions, milk 30 percent and eggs the rest" |
-| Direct 60% | Release | "Direct emissions, including methane from enteric fermentation by ruminants and nitrous oxide from manure management systems, account for 60 percent of the sector's total emissions" |
-| Nearly 9.1 billion tonnes by 2050 | Release | "Without interventions and productivity gains, meeting increased demand is likely to bring global livestock emissions to nearly 9.1 GtCO2eq by 2050" |
-| ×20 (milk), ×50 (meat) | Release | "The range of average emission intensity of cattle milk in grassland systems varies by a factor of 20, and in one study of smallholders in Kenya, by a factor of 50 for bovine meat" |
-| Nearly a third (trees and grazing) | Release | "Adopting best practices - including agroforestry and optimized rotating grazing - on all grasslands globally could harness sequestration capacity enough to knock off nearly one-third of the livestock's current annual emissions" |
+| Cattle 62%, 3.8 billion tonnes; pigs 14%; chickens 9%; buffaloes 8%; small ruminants 7% | Release; report p. 4 | "cattle - including meat and milk - contribute around 3.8 GtCO2 equivalent per year, or 62 percent of the livestock total, while 14 percent are attributed to pigs, 9 percent to chickens, 8 percent to buffaloes and 7 percent to small ruminants" |
+| Meat about two-thirds, milk 30%, eggs the rest | Release; report p. 4 (meat 67%, milk 30%, eggs 3%) | "meat production accounts for two-thirds of the emissions, milk 30 percent and eggs the rest" |
+| Direct 60% | Release; report p. 4 | "Direct emissions, including methane from enteric fermentation by ruminants and nitrous oxide from manure management systems, account for 60 percent of the sector's total emissions" |
+| Nearly 9.1 billion tonnes by 2050 | Release; report p. 14 | "Without interventions and productivity gains, meeting increased demand is likely to bring global livestock emissions to nearly 9.1 GtCO2eq by 2050" |
+| ×20 (milk), ×50 (meat) | Release; report p. 11 for ×20 (21 kg to more than 400 kg CO2eq per kg of milk protein). Report p. 38 describes the Kenya study (20 to more than 1,000 kg CO2eq per kg of crude protein) without naming the product, so ×50 cites the release | "The range of average emission intensity of cattle milk in grassland systems varies by a factor of 20, and in one study of smallholders in Kenya, by a factor of 50 for bovine meat" |
+| Nearly a third (trees and grazing) | Release; report p. 26 | "Adopting best practices - including agroforestry and optimized rotating grazing - on all grasslands globally could harness sequestration capacity enough to knock off nearly one-third of the livestock's current annual emissions" |
 | 20% rise in demand (notes only) | Release | "a projected 20 percent increase in demand for terrestrial animal products by 2050" |
 | 62 million tonnes per square; 147 squares; 47 more | Derived | 1% of 6.2 billion tonnes; 9.1 ÷ 6.2 × 100 |
 
@@ -209,7 +209,7 @@ The release is FAO Newsroom, "[New FAO report maps pathways towards lower livest
     <div class="notes-body">
 ```
 
-**The report.** FAO. 2023. *Pathways towards lower emissions: a global assessment of the greenhouse gas emissions and mitigation options from livestock agrifood systems.* Rome. [doi:10.4060/cc9029en](https://doi.org/10.4060/cc9029en). © FAO, 2023, released under a Creative Commons licence (see its copyright page). The figures on this page are redrawn from FAO's [news release](https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/) about the report, under FAO's [terms of use](https://www.fao.org/contact-us/terms/en/); no FAO images are copied. This page is not an FAO product.
+**The report.** FAO. 2023. *Pathways towards lower emissions: A global assessment of the greenhouse gas emissions and mitigation options from livestock agrifood systems.* Rome. <https://doi.org/10.4060/cc9029en>. © FAO, 2023. Licence: [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/). The figures on this page are redrawn from FAO's [news release](https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/) about the report, under FAO's [terms of use](https://www.fao.org/contact-us/terms/en/); no FAO images are copied. This page is not an FAO product.
 
 **The model.** [GLEAM](https://www.fao.org/gleam/en), FAO. The public [GLEAM v3 dashboard](https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/) is hosted by FAO.
 
