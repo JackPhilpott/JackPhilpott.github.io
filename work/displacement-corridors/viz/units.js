@@ -108,6 +108,14 @@ export function createUnits(host, { unit = UNIT } = {}) {
     }
     current = rows;
   }
-  new ResizeObserver(() => current && show(current, { animate: false })).observe(host);
+  // Re-lay the dots only when the width changes. show() sets the host's height, which also fires the
+  // observer; re-showing on that would cancel the re-deal one frame after it starts (B26).
+  let lastW = host.clientWidth;
+  new ResizeObserver(() => {
+    const w = host.clientWidth;
+    if (w === lastW || !current) return;
+    lastW = w;
+    show(current, { animate: false });
+  }).observe(host);
   return { show, unit };
 }

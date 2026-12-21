@@ -72,31 +72,31 @@ resources:
 
 :::{#cr-hidden}
 ```{=html}
-<div class="stage"><div id="story-hidden"></div></div>
+<div class="stage"><div id="story-hidden" role="region" aria-label="Step visual: the 2024 floods and Sudan's 2023, as dots"></div></div>
 ```
 :::
 
 :::{#cr-burkina}
 ```{=html}
-<div class="stage"><div id="story-burkina"></div></div>
+<div class="stage"><div id="story-burkina" role="region" aria-label="Step visual: Burkina Faso's refugees by host country"></div></div>
 ```
 :::
 
 :::{#cr-lakechad}
 ```{=html}
-<div class="stage"><div id="story-lakechad"></div></div>
+<div class="stage"><div id="story-lakechad" role="region" aria-label="Step visual: Nigerians abroad in the Lake Chad hosts"></div></div>
 ```
 :::
 
 :::{#cr-assoc}
 ```{=html}
-<div class="stage"><div id="story-assoc"></div></div>
+<div class="stage"><div id="story-assoc" role="region" aria-label="Step visual: the association chart"></div></div>
 ```
 :::
 
 :::{#cr-timeline}
 ```{=html}
-<div class="stage"><div id="story-timeline"></div></div>
+<div class="stage"><div id="story-timeline" role="region" aria-label="Step visual: the timeline of events"></div></div>
 ```
 :::
 
@@ -153,7 +153,7 @@ resources:
     <div class="notes-body">
 ```
 
-**The question.** Where were people displaced from Mali, Burkina Faso, Niger, Nigeria, Chad, Cameroon and Sudan living at the end of each year from 2010 to 2025, and how did that compare with displacement inside those countries? Six hypotheses were written down before the data came in (coastal shift, Lake Chad plateau, Sudan's scale, inside against abroad, floods against conflict) and each has a verdict in the repo's [findings](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/docs/findings_day2.md).
+**The question.** Where were people displaced from Mali, Burkina Faso, Niger, Nigeria, Chad, Cameroon and Sudan living at the end of each year from 2010 to 2025, and how did that compare with displacement inside those countries? Six hypotheses were written down before the data came in. Five were tested (coastal shift, Lake Chad plateau, Sudan's scale, inside against abroad, floods against conflict) and each has a verdict in the repo's [findings](https://github.com/JackPhilpott/displacement-corridors-africa/blob/main/docs/findings_day2.md); the sixth, food security where people arrive, was dropped before testing.
 
 **What a number means.** Every arc and every host figure is UNHCR's year-end stock of refugees and asylum-seekers from one origin living in one host. It is where people were counted on 31 December, not how they got there: the arcs are drawn between country centroids and say nothing about routes. Refugees alone is given as a second column in every table. The change from one year-end to the next mixes arrivals, departures, recognitions, returns and registration catching up. IDMC's "new displacements" count movements, not people, within a year: one person displaced twice is counted twice; its year-end stock counts people. The per-1,000 rates use the host's population in the same year.
 

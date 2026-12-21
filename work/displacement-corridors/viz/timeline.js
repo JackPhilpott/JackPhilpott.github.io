@@ -18,11 +18,14 @@ export async function mountTimeline(root, opts = {}) {
   const m = 24;
   const x = (f) => m + ((f - y0) / (y1 - y0)) * (W - 2 * m);
   const lane = el("div", "lane");
-  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" });
+  // The lane is exposed, not hidden: its marks take focus, so a hidden lane would hide focusable content
+  // from screen readers (B26). The axis and its year labels are decoration; each mark carries its label.
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "group" });
+  svg.setAttribute("aria-label", `Timeline lane, ${y0} to ${y1 - 1}: ${ev.length} numbered marks, one per event; each highlights its entry in the list below.`);
   svg.append(svgEl("line", { x1: m, x2: W - m, y1: 40, y2: 40, class: "axis" }));
   for (let y = y0; y <= y1; y++) {
     svg.append(svgEl("line", { x1: x(y), x2: x(y), y1: 36, y2: 44, class: "axis" }));
-    if (y % 2 === 1 && y < y1) svg.append(svgText({ x: x(y), y: 62, class: "mono", "text-anchor": "middle" }, String(y)));
+    if (y % 2 === 1 && y < y1) svg.append(svgText({ x: x(y), y: 62, class: "mono", "text-anchor": "middle", "aria-hidden": "true" }, String(y)));
   }
   const marks = [];
   ev.forEach((e, i) => {
@@ -32,7 +35,7 @@ export async function mountTimeline(root, opts = {}) {
     g.setAttribute("aria-label", `${fmtDate(e.date)}: ${e.label}`);
     g.append(svgEl("line", { x1: cx, x2: cx, y1: 40, y2: up ? 22 : 40, stroke: "var(--viz-highlight)", "stroke-width": 1.5 }));
     g.append(svgEl("circle", { cx, cy: up ? 16 : 40, r: 9, fill: "var(--viz-surface)", stroke: "var(--viz-highlight)", "stroke-width": 2 }));
-    g.append(svgText({ x: cx, y: (up ? 16 : 40) + 4, class: "mono", "text-anchor": "middle", "font-weight": 600 }, String(i + 1)));
+    g.append(svgText({ x: cx, y: (up ? 16 : 40) + 4, class: "mono", "text-anchor": "middle", "font-weight": 600, "aria-hidden": "true" }, String(i + 1)));
     g.style.cursor = "pointer";
     svg.append(g);
     marks.push(g);
