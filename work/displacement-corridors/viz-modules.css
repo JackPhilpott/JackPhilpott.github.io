@@ -167,6 +167,7 @@
 .jpv .udot.key { position: static; display: inline-block; width: 9px; height: 9px; vertical-align: middle; }
 .jpv .ulabel { position: absolute; left: 0; top: 0; font-size: 0.82rem; line-height: 1.2; color: var(--viz-ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .jpv .ulabel b { color: var(--viz-ink); font-weight: 650; }
+.jpv .ulabel.count:not(.out) { white-space: normal; line-height: 1.15; }
 .jpv .ulabel.who { font-size: 0.95rem; }
 .jpv .ulabel.who small { display: block; font-family: var(--viz-font-mono); font-size: 0.7rem; letter-spacing: 0.04em; }
 .jpv .udiv { position: absolute; left: 0; top: 0; width: 0; border-left: 1.5px dashed var(--viz-axis); }

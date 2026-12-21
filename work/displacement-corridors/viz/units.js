@@ -46,7 +46,7 @@ export function createUnits(host, { unit = UNIT } = {}) {
       for (let k = 0; k < nOut; k++) slots.set(`${r.key}:out:${k}`, { x: x0 + (k % g.outCols) * g.step, y: top + Math.floor(k / g.outCols) * g.step, cls: `out${r.abroad < unit / 2 ? " part" : ""}` });
       const h = Math.max(rowsIn, rowsOut, 1) * g.step;
       labels.push({ r, top, h, x0, nIn, nOut });
-      y = top + h + 26;
+      y = top + h + (g.wide ? 26 : 40); // a narrow frame wraps the inside count label to two lines (B28)
     }
     return { slots, labels, height: y };
   }
@@ -97,6 +97,7 @@ export function createUnits(host, { unit = UNIT } = {}) {
       who.style.width = g.wide ? `${g.labelW - 10}px` : `${g.W}px`;
       const inL = html("div", "ulabel count", `<b>${num(r.inside)}</b> ${r.insideLabel}${nIn ? "" : ""}`);
       inL.style.transform = `translate(${g.labelW}px, ${top + h + 2}px)`;
+      inL.style.maxWidth = `${g.inCols * g.step - 2}px`; // stays under its block, wrapping if it must (B28)
       const outL = html("div", "ulabel count out", `<b>${signed(r.abroad)}</b> abroad${nOut === 0 ? "" : ""}`);
       outL.style.transform = `translate(${x0}px, ${top + h + 2}px)`;
       const div = el("div", "udiv");
